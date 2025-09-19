@@ -1,0 +1,48 @@
+/**
+ * Enhanced styles for pinned timers
+ * This CSS ensures pinned timers always have a blue border
+ */
+
+/* Base styles for pinned timers */
+.timer-item.pinned,
+.timer-item[data-pinned="true"],
+.pinned-timer {
+    border: 3px solid #007bff !important;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5) !important;
+    background-color: rgba(0, 123, 255, 0.05) !important;
+    transform: scale(1.02) !important;
+    z-index: 10 !important;
+    position: relative !important;
+}
+
+/* Make sure pin icon is blue when timer is pinned */
+.timer-item.pinned .pin-icon,
+.timer-item[data-pinned="true"] .pin-icon,
+.pinned-timer .pin-icon {
+    color: #007bff !important;
+    opacity: 1 !important;
+    transform: scale(1.1) !important;
+}
+
+/* Optional pulse effect for pinned timers */
+@keyframes subtle-pulse {
+    0% { box-shadow: 0 0 10px rgba(0, 123, 255, 0.3); }
+    50% { box-shadow: 0 0 15px rgba(0, 123, 255, 0.6); }
+    100% { box-shadow: 0 0 10px rgba(0, 123, 255, 0.3); }
+}
+
+/* Apply the animation to pinned timers */
+.timer-item.pinned,
+.timer-item[data-pinned="true"],
+.pinned-timer {
+    animation: subtle-pulse 3s infinite;
+}
+
+/* Additional mobile styling for pinned timers */
+@media (max-width: 768px) {
+    .timer-item.pinned,
+    .timer-item[data-pinned="true"],
+    .pinned-timer {
+        border-width: 2px !important; /* Thinner border on mobile */
+    }
+}

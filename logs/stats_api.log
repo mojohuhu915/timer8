@@ -1,0 +1,2670 @@
+[2025-04-22 13:42:13] Fetching statistics data...
+[2025-04-22 13:42:13] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:42:13] Fetched 2 days of earnings data.
+[2025-04-22 13:42:13] Fetched 2 days of spending data.
+[2025-04-22 13:42:34] Fetching statistics data...
+[2025-04-22 13:42:34] Period: month, Days: 30, Start Date: 2025-03-23
+[2025-04-22 13:42:34] Fetched 2 days of earnings data.
+[2025-04-22 13:42:34] Fetched 2 days of spending data.
+[2025-04-22 13:42:37] Fetching statistics data...
+[2025-04-22 13:42:37] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:42:37] Fetched 2 days of earnings data.
+[2025-04-22 13:42:37] Fetched 2 days of spending data.
+[2025-04-22 13:43:04] Fetching statistics data...
+[2025-04-22 13:43:04] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:43:04] Fetched 2 days of earnings data.
+[2025-04-22 13:43:04] Fetched 2 days of spending data.
+[2025-04-22 13:43:55] Stats API request received
+[2025-04-22 13:43:55] Fetching statistics data...
+[2025-04-22 13:43:55] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:43:55] Fetched 2 days of earnings data.
+[2025-04-22 13:43:55] Fetched 2 days of spending data.
+[2025-04-22 13:43:55] Successfully generated stats response
+[2025-04-22 13:45:05] Stats API request received
+[2025-04-22 13:45:05] Fetching statistics data...
+[2025-04-22 13:45:05] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:45:05] Fetched 2 days of earnings data.
+[2025-04-22 13:45:05] Fetched 2 days of spending data.
+[2025-04-22 13:45:05] Successfully generated stats response
+[2025-04-22 13:46:13] Stats API request received
+[2025-04-22 13:46:13] Fetching statistics data...
+[2025-04-22 13:46:13] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:13] Fetched 2 days of earnings data.
+[2025-04-22 13:46:13] Fetched 2 days of spending data.
+[2025-04-22 13:46:13] Successfully generated stats response
+[2025-04-22 13:46:15] Stats API request received
+[2025-04-22 13:46:15] Fetching statistics data...
+[2025-04-22 13:46:15] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:15] Fetched 2 days of earnings data.
+[2025-04-22 13:46:15] Fetched 2 days of spending data.
+[2025-04-22 13:46:15] Successfully generated stats response
+[2025-04-22 13:46:39] Stats API request received
+[2025-04-22 13:46:39] Fetching statistics data...
+[2025-04-22 13:46:39] Period: day, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:39] Fetched 2 days of earnings data.
+[2025-04-22 13:46:39] Fetched 2 days of spending data.
+[2025-04-22 13:46:39] Successfully generated stats response
+[2025-04-22 13:46:45] Stats API request received
+[2025-04-22 13:46:45] Fetching statistics data...
+[2025-04-22 13:46:45] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:45] Fetched 2 days of earnings data.
+[2025-04-22 13:46:45] Fetched 2 days of spending data.
+[2025-04-22 13:46:45] Successfully generated stats response
+[2025-04-22 13:46:46] Stats API request received
+[2025-04-22 13:46:46] Fetching statistics data...
+[2025-04-22 13:46:46] Period: day, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:46] Fetched 2 days of earnings data.
+[2025-04-22 13:46:46] Fetched 2 days of spending data.
+[2025-04-22 13:46:46] Successfully generated stats response
+[2025-04-22 13:46:46] Stats API request received
+[2025-04-22 13:46:46] Fetching statistics data...
+[2025-04-22 13:46:46] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:46] Fetched 2 days of earnings data.
+[2025-04-22 13:46:46] Fetched 2 days of spending data.
+[2025-04-22 13:46:46] Successfully generated stats response
+[2025-04-22 13:46:48] Stats API request received
+[2025-04-22 13:46:48] Fetching statistics data...
+[2025-04-22 13:46:48] Period: day, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:48] Fetched 2 days of earnings data.
+[2025-04-22 13:46:48] Fetched 2 days of spending data.
+[2025-04-22 13:46:48] Successfully generated stats response
+[2025-04-22 13:46:49] Stats API request received
+[2025-04-22 13:46:49] Fetching statistics data...
+[2025-04-22 13:46:49] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:49] Fetched 2 days of earnings data.
+[2025-04-22 13:46:49] Fetched 2 days of spending data.
+[2025-04-22 13:46:49] Successfully generated stats response
+[2025-04-22 13:46:50] Stats API request received
+[2025-04-22 13:46:50] Fetching statistics data...
+[2025-04-22 13:46:50] Period: day, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:46:50] Fetched 2 days of earnings data.
+[2025-04-22 13:46:50] Fetched 2 days of spending data.
+[2025-04-22 13:46:50] Successfully generated stats response
+[2025-04-22 13:47:21] Stats API request received
+[2025-04-22 13:47:21] Fetching statistics data...
+[2025-04-22 13:47:21] Period: day, Days: 1, Start Date: 2025-04-21 13:47:21
+[2025-04-22 13:47:21] Fetched 17 periods of earnings data.
+[2025-04-22 13:47:21] Fetched 14 periods of spending data.
+[2025-04-22 13:47:21] Successfully generated stats response
+[2025-04-22 13:47:24] Stats API request received
+[2025-04-22 13:47:24] Fetching statistics data...
+[2025-04-22 13:47:24] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:47:24] Fetched 2 periods of earnings data.
+[2025-04-22 13:47:24] Fetched 2 periods of spending data.
+[2025-04-22 13:47:24] Successfully generated stats response
+[2025-04-22 13:47:25] Stats API request received
+[2025-04-22 13:47:25] Fetching statistics data...
+[2025-04-22 13:47:25] Period: day, Days: 1, Start Date: 2025-04-21 13:47:25
+[2025-04-22 13:47:25] Fetched 17 periods of earnings data.
+[2025-04-22 13:47:25] Fetched 14 periods of spending data.
+[2025-04-22 13:47:25] Successfully generated stats response
+[2025-04-22 13:47:30] Stats API request received
+[2025-04-22 13:47:30] Fetching statistics data...
+[2025-04-22 13:47:30] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:47:30] Fetched 2 periods of earnings data.
+[2025-04-22 13:47:30] Fetched 2 periods of spending data.
+[2025-04-22 13:47:30] Successfully generated stats response
+[2025-04-22 13:47:31] Stats API request received
+[2025-04-22 13:47:31] Fetching statistics data...
+[2025-04-22 13:47:31] Period: day, Days: 1, Start Date: 2025-04-21 13:47:31
+[2025-04-22 13:47:31] Fetched 17 periods of earnings data.
+[2025-04-22 13:47:31] Fetched 14 periods of spending data.
+[2025-04-22 13:47:31] Successfully generated stats response
+[2025-04-22 13:47:35] Stats API request received
+[2025-04-22 13:47:35] Fetching statistics data...
+[2025-04-22 13:47:35] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:47:35] Fetched 2 periods of earnings data.
+[2025-04-22 13:47:35] Fetched 2 periods of spending data.
+[2025-04-22 13:47:35] Successfully generated stats response
+[2025-04-22 13:47:36] Stats API request received
+[2025-04-22 13:47:36] Fetching statistics data...
+[2025-04-22 13:47:36] Period: day, Days: 1, Start Date: 2025-04-21 13:47:36
+[2025-04-22 13:47:36] Fetched 17 periods of earnings data.
+[2025-04-22 13:47:36] Fetched 14 periods of spending data.
+[2025-04-22 13:47:36] Successfully generated stats response
+[2025-04-22 13:47:46] Stats API request received
+[2025-04-22 13:47:46] Fetching statistics data...
+[2025-04-22 13:47:46] Period: day, Days: 1, Start Date: 2025-04-21 13:47:46
+[2025-04-22 13:47:46] Fetched 17 periods of earnings data.
+[2025-04-22 13:47:46] Fetched 14 periods of spending data.
+[2025-04-22 13:47:46] Successfully generated stats response
+[2025-04-22 13:48:03] Stats API request received
+[2025-04-22 13:48:03] Fetching statistics data...
+[2025-04-22 13:48:03] Period: day, Days: 1, Start Date: 2025-04-21 13:48:03
+[2025-04-22 13:48:03] Fetched 17 periods of earnings data.
+[2025-04-22 13:48:03] Fetched 14 periods of spending data.
+[2025-04-22 13:48:03] Successfully generated stats response
+[2025-04-22 13:49:38] Stats API request received
+[2025-04-22 13:49:38] Fetching statistics data...
+[2025-04-22 13:49:38] Period: day, Days: 1, Start Date: 2025-04-21 13:49:38
+[2025-04-22 13:49:38] Fetched 17 periods of earnings data.
+[2025-04-22 13:49:38] Fetched 14 periods of spending data.
+[2025-04-22 13:49:38] Successfully generated stats response
+[2025-04-22 13:49:43] Stats API request received
+[2025-04-22 13:49:43] Fetching statistics data...
+[2025-04-22 13:49:43] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:49:43] Fetched 2 periods of earnings data.
+[2025-04-22 13:49:43] Fetched 2 periods of spending data.
+[2025-04-22 13:49:43] Successfully generated stats response
+[2025-04-22 13:49:45] Stats API request received
+[2025-04-22 13:49:45] Fetching statistics data...
+[2025-04-22 13:49:45] Period: day, Days: 1, Start Date: 2025-04-21 13:49:45
+[2025-04-22 13:49:45] Fetched 17 periods of earnings data.
+[2025-04-22 13:49:45] Fetched 14 periods of spending data.
+[2025-04-22 13:49:45] Successfully generated stats response
+[2025-04-22 13:50:52] Stats API request received
+[2025-04-22 13:50:52] Fetching statistics data...
+[2025-04-22 13:50:52] Period: day, Days: 1, Start Date: 2025-04-21 13:50:52
+[2025-04-22 13:50:52] Fetched 17 periods of earnings data.
+[2025-04-22 13:50:52] Fetched 14 periods of spending data.
+[2025-04-22 13:50:52] Successfully generated stats response
+[2025-04-22 13:51:09] Stats API request received
+[2025-04-22 13:51:09] Fetching statistics data...
+[2025-04-22 13:51:09] Period: day, Days: 1, Start Date: 2025-04-21 13:51:09
+[2025-04-22 13:51:09] Fetched 17 periods of earnings data.
+[2025-04-22 13:51:09] Fetched 14 periods of spending data.
+[2025-04-22 13:51:09] Successfully generated stats response
+[2025-04-22 13:51:20] Stats API request received
+[2025-04-22 13:51:20] Fetching statistics data...
+[2025-04-22 13:51:20] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:51:20] Fetched 2 periods of earnings data.
+[2025-04-22 13:51:20] Fetched 2 periods of spending data.
+[2025-04-22 13:51:20] Successfully generated stats response
+[2025-04-22 13:51:24] Stats API request received
+[2025-04-22 13:51:24] Fetching statistics data...
+[2025-04-22 13:51:24] Period: day, Days: 1, Start Date: 2025-04-21 13:51:24
+[2025-04-22 13:51:24] Fetched 17 periods of earnings data.
+[2025-04-22 13:51:24] Fetched 14 periods of spending data.
+[2025-04-22 13:51:24] Successfully generated stats response
+[2025-04-22 13:51:24] Stats API request received
+[2025-04-22 13:51:24] Fetching statistics data...
+[2025-04-22 13:51:24] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:51:24] Fetched 2 periods of earnings data.
+[2025-04-22 13:51:24] Fetched 2 periods of spending data.
+[2025-04-22 13:51:24] Successfully generated stats response
+[2025-04-22 13:51:25] Stats API request received
+[2025-04-22 13:51:25] Fetching statistics data...
+[2025-04-22 13:51:25] Period: day, Days: 1, Start Date: 2025-04-21 13:51:25
+[2025-04-22 13:51:25] Fetched 17 periods of earnings data.
+[2025-04-22 13:51:25] Fetched 14 periods of spending data.
+[2025-04-22 13:51:25] Successfully generated stats response
+[2025-04-22 13:52:09] Stats API request received
+[2025-04-22 13:52:09] Fetching statistics data...
+[2025-04-22 13:52:09] Period: day, Days: 1, Start Date: 2025-04-21 13:52:09
+[2025-04-22 13:52:09] Fetched 17 periods of earnings data.
+[2025-04-22 13:52:09] Fetched 14 periods of spending data.
+[2025-04-22 13:52:09] Successfully generated stats response
+[2025-04-22 13:53:04] Stats API request received
+[2025-04-22 13:53:04] Fetching statistics data...
+[2025-04-22 13:53:04] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:53:04] Fetched 2 periods of earnings data.
+[2025-04-22 13:53:04] Fetched 2 periods of spending data.
+[2025-04-22 13:53:04] Successfully generated stats response
+[2025-04-22 13:53:11] Stats API request received
+[2025-04-22 13:53:11] Fetching statistics data...
+[2025-04-22 13:53:11] Period: day, Days: 1, Start Date: 2025-04-21 13:53:11
+[2025-04-22 13:53:11] Fetched 17 periods of earnings data.
+[2025-04-22 13:53:11] Fetched 14 periods of spending data.
+[2025-04-22 13:53:11] Successfully generated stats response
+[2025-04-22 13:53:29] Stats API request received
+[2025-04-22 13:53:29] Fetching statistics data...
+[2025-04-22 13:53:29] Period: day, Days: 1, Start Date: 2025-04-21 13:53:29
+[2025-04-22 13:53:29] Fetched 17 periods of earnings data.
+[2025-04-22 13:53:29] Fetched 14 periods of spending data.
+[2025-04-22 13:53:29] Successfully generated stats response
+[2025-04-22 13:54:07] Stats API request received
+[2025-04-22 13:54:07] Fetching statistics data...
+[2025-04-22 13:54:07] Period: day, Days: 1, Start Date: 2025-04-21 13:54:07
+[2025-04-22 13:54:07] Fetched 17 periods of earnings data.
+[2025-04-22 13:54:07] Fetched 14 periods of spending data.
+[2025-04-22 13:54:07] Successfully generated stats response
+[2025-04-22 13:54:54] Stats API request received
+[2025-04-22 13:54:54] Fetching statistics data...
+[2025-04-22 13:54:54] Period: day, Days: 1, Start Date: 2025-04-21 13:54:54
+[2025-04-22 13:54:54] Fetched 17 periods of earnings data.
+[2025-04-22 13:54:54] Fetched 14 periods of spending data.
+[2025-04-22 13:54:54] Successfully generated stats response
+[2025-04-22 13:55:05] Stats API request received
+[2025-04-22 13:55:05] Fetching statistics data...
+[2025-04-22 13:55:05] Period: day, Days: 1, Start Date: 2025-04-21 13:55:05
+[2025-04-22 13:55:05] Fetched 17 periods of earnings data.
+[2025-04-22 13:55:05] Fetched 14 periods of spending data.
+[2025-04-22 13:55:05] Successfully generated stats response
+[2025-04-22 13:56:23] Stats API request received
+[2025-04-22 13:56:23] Fetching statistics data...
+[2025-04-22 13:56:23] Period: day, Days: 1, Start Date: 2025-04-21 13:56:23
+[2025-04-22 13:56:23] Fetched 17 periods of earnings data.
+[2025-04-22 13:56:23] Fetched 14 periods of spending data.
+[2025-04-22 13:56:23] Successfully generated stats response
+[2025-04-22 13:56:31] Stats API request received
+[2025-04-22 13:56:31] Fetching statistics data...
+[2025-04-22 13:56:31] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:56:31] Fetched 2 periods of earnings data.
+[2025-04-22 13:56:31] Fetched 2 periods of spending data.
+[2025-04-22 13:56:31] Successfully generated stats response
+[2025-04-22 13:56:33] Stats API request received
+[2025-04-22 13:56:33] Fetching statistics data...
+[2025-04-22 13:56:33] Period: day, Days: 1, Start Date: 2025-04-21 13:56:33
+[2025-04-22 13:56:33] Fetched 17 periods of earnings data.
+[2025-04-22 13:56:33] Fetched 14 periods of spending data.
+[2025-04-22 13:56:33] Successfully generated stats response
+[2025-04-22 13:56:37] Stats API request received
+[2025-04-22 13:56:37] Fetching statistics data...
+[2025-04-22 13:56:37] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:56:37] Fetched 2 periods of earnings data.
+[2025-04-22 13:56:37] Fetched 2 periods of spending data.
+[2025-04-22 13:56:37] Successfully generated stats response
+[2025-04-22 13:56:40] Stats API request received
+[2025-04-22 13:56:40] Fetching statistics data...
+[2025-04-22 13:56:40] Period: day, Days: 1, Start Date: 2025-04-21 13:56:40
+[2025-04-22 13:56:40] Fetched 17 periods of earnings data.
+[2025-04-22 13:56:40] Fetched 14 periods of spending data.
+[2025-04-22 13:56:40] Successfully generated stats response
+[2025-04-22 13:58:57] Stats API request received
+[2025-04-22 13:58:57] Fetching statistics data...
+[2025-04-22 13:58:57] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 13:58:57] Fetched 2 periods of earnings data.
+[2025-04-22 13:58:57] Fetched 2 periods of spending data.
+[2025-04-22 13:58:57] Successfully generated stats response
+[2025-04-22 13:58:58] Stats API request received
+[2025-04-22 13:58:58] Fetching statistics data...
+[2025-04-22 13:58:58] Period: day, Days: 1, Start Date: 2025-04-21 13:58:58
+[2025-04-22 13:58:58] Fetched 17 periods of earnings data.
+[2025-04-22 13:58:58] Fetched 14 periods of spending data.
+[2025-04-22 13:58:58] Successfully generated stats response
+[2025-04-22 13:59:19] Stats API request received
+[2025-04-22 13:59:19] Fetching statistics data...
+[2025-04-22 13:59:19] Period: day, Days: 1, Start Date: 2025-04-21 13:59:19
+[2025-04-22 13:59:19] Fetched 17 periods of earnings data.
+[2025-04-22 13:59:19] Fetched 14 periods of spending data.
+[2025-04-22 13:59:19] Successfully generated stats response
+[2025-04-22 13:59:24] Stats API request received
+[2025-04-22 13:59:24] Fetching statistics data...
+[2025-04-22 13:59:24] Period: day, Days: 1, Start Date: 2025-04-21 13:59:24
+[2025-04-22 13:59:24] Fetched 17 periods of earnings data.
+[2025-04-22 13:59:24] Fetched 14 periods of spending data.
+[2025-04-22 13:59:24] Successfully generated stats response
+[2025-04-22 13:59:58] Stats API request received
+[2025-04-22 13:59:58] Fetching statistics data...
+[2025-04-22 13:59:58] Period: day, Days: 1, Start Date: 2025-04-21 13:59:58
+[2025-04-22 13:59:58] Fetched 17 periods of earnings data.
+[2025-04-22 13:59:58] Fetched 14 periods of spending data.
+[2025-04-22 13:59:58] Successfully generated stats response
+[2025-04-22 14:44:33] Stats API request received
+[2025-04-22 14:44:33] Fetching statistics data...
+[2025-04-22 14:44:33] Period: day, Days: 1, Start Date: 2025-04-21 14:44:33
+[2025-04-22 14:44:33] Fetched 18 periods of earnings data.
+[2025-04-22 14:44:33] Fetched 13 periods of spending data.
+[2025-04-22 14:44:33] Successfully generated stats response
+[2025-04-22 14:44:37] Stats API request received
+[2025-04-22 14:44:37] Fetching statistics data...
+[2025-04-22 14:44:37] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 14:44:37] Fetched 2 periods of earnings data.
+[2025-04-22 14:44:37] Fetched 2 periods of spending data.
+[2025-04-22 14:44:37] Successfully generated stats response
+[2025-04-22 14:44:39] Stats API request received
+[2025-04-22 14:44:39] Fetching statistics data...
+[2025-04-22 14:44:39] Period: day, Days: 1, Start Date: 2025-04-21 14:44:39
+[2025-04-22 14:44:39] Fetched 18 periods of earnings data.
+[2025-04-22 14:44:39] Fetched 13 periods of spending data.
+[2025-04-22 14:44:39] Successfully generated stats response
+[2025-04-22 14:46:00] Stats API request received
+[2025-04-22 14:46:00] Fetching statistics data...
+[2025-04-22 14:46:00] Period: day, Days: 1, Start Date: 2025-04-21 14:46:00
+[2025-04-22 14:46:00] Fetched 18 periods of earnings data.
+[2025-04-22 14:46:00] Fetched 13 periods of spending data.
+[2025-04-22 14:46:00] Successfully generated stats response
+[2025-04-22 14:46:03] Stats API request received
+[2025-04-22 14:46:03] Fetching statistics data...
+[2025-04-22 14:46:03] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 14:46:03] Fetched 2 periods of earnings data.
+[2025-04-22 14:46:03] Fetched 2 periods of spending data.
+[2025-04-22 14:46:03] Successfully generated stats response
+[2025-04-22 14:46:04] Stats API request received
+[2025-04-22 14:46:04] Fetching statistics data...
+[2025-04-22 14:46:04] Period: day, Days: 1, Start Date: 2025-04-21 14:46:04
+[2025-04-22 14:46:04] Fetched 18 periods of earnings data.
+[2025-04-22 14:46:04] Fetched 13 periods of spending data.
+[2025-04-22 14:46:04] Successfully generated stats response
+[2025-04-22 14:46:06] Stats API request received
+[2025-04-22 14:46:06] Fetching statistics data...
+[2025-04-22 14:46:06] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 14:46:06] Fetched 2 periods of earnings data.
+[2025-04-22 14:46:06] Fetched 2 periods of spending data.
+[2025-04-22 14:46:06] Successfully generated stats response
+[2025-04-22 15:16:45] Stats API request received
+[2025-04-22 15:16:45] Fetching statistics data...
+[2025-04-22 15:16:45] Period: day, Days: 1, Start Date: 2025-04-21 15:16:45
+[2025-04-22 15:16:45] Fetched 17 periods of earnings data.
+[2025-04-22 15:16:45] Fetched 14 periods of spending data.
+[2025-04-22 15:16:45] Successfully generated stats response
+[2025-04-22 15:16:55] Stats API request received
+[2025-04-22 15:16:55] Fetching statistics data...
+[2025-04-22 15:16:55] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 15:16:55] Fetched 2 periods of earnings data.
+[2025-04-22 15:16:55] Fetched 2 periods of spending data.
+[2025-04-22 15:16:55] Successfully generated stats response
+[2025-04-22 15:26:17] Stats API request received
+[2025-04-22 15:26:17] Fetching statistics data...
+[2025-04-22 15:26:17] Period: day, Days: 1, Start Date: 2025-04-21 15:26:17
+[2025-04-22 15:26:17] Fetched 17 periods of earnings data.
+[2025-04-22 15:26:17] Fetched 14 periods of spending data.
+[2025-04-22 15:26:17] Successfully generated stats response
+[2025-04-22 22:40:00] Stats API request received
+[2025-04-22 22:40:00] Fetching statistics data...
+[2025-04-22 22:40:00] Period: day, Days: 1, Start Date: 2025-04-21 22:40:00
+[2025-04-22 22:40:00] Fetched 17 periods of earnings data.
+[2025-04-22 22:40:00] Fetched 14 periods of spending data.
+[2025-04-22 22:40:00] Successfully generated stats response
+[2025-04-22 22:42:14] Stats API request received
+[2025-04-22 22:42:14] Fetching statistics data...
+[2025-04-22 22:42:14] Period: day, Days: 1, Start Date: 2025-04-21 22:42:14
+[2025-04-22 22:42:14] Fetched 17 periods of earnings data.
+[2025-04-22 22:42:14] Fetched 14 periods of spending data.
+[2025-04-22 22:42:14] Successfully generated stats response
+[2025-04-22 22:48:12] Stats API request received
+[2025-04-22 22:48:12] Fetching statistics data...
+[2025-04-22 22:48:12] Period: day, Days: 1, Start Date: 2025-04-21 22:48:12
+[2025-04-22 22:48:12] Fetched 17 periods of earnings data.
+[2025-04-22 22:48:12] Fetched 15 periods of spending data.
+[2025-04-22 22:48:12] Successfully generated stats response
+[2025-04-22 22:48:15] Stats API request received
+[2025-04-22 22:48:15] Fetching statistics data...
+[2025-04-22 22:48:15] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 22:48:15] Fetched 2 periods of earnings data.
+[2025-04-22 22:48:15] Fetched 2 periods of spending data.
+[2025-04-22 22:48:15] Successfully generated stats response
+[2025-04-22 22:48:19] Stats API request received
+[2025-04-22 22:48:19] Fetching statistics data...
+[2025-04-22 22:48:19] Period: day, Days: 1, Start Date: 2025-04-21 22:48:19
+[2025-04-22 22:48:19] Fetched 17 periods of earnings data.
+[2025-04-22 22:48:19] Fetched 15 periods of spending data.
+[2025-04-22 22:48:19] Successfully generated stats response
+[2025-04-22 22:48:25] Stats API request received
+[2025-04-22 22:48:25] Fetching statistics data...
+[2025-04-22 22:48:25] Period: week, Days: 7, Start Date: 2025-04-15
+[2025-04-22 22:48:25] Fetched 2 periods of earnings data.
+[2025-04-22 22:48:25] Fetched 2 periods of spending data.
+[2025-04-22 22:48:25] Successfully generated stats response
+[2025-04-23 05:02:01] Stats API request received
+[2025-04-23 05:02:01] Fetching statistics data...
+[2025-04-23 05:02:01] Period: day, Days: 1, Start Date: 2025-04-22 05:02:01
+[2025-04-23 05:02:01] Fetched 13 periods of earnings data.
+[2025-04-23 05:02:01] Fetched 11 periods of spending data.
+[2025-04-23 05:02:01] Successfully generated stats response
+[2025-04-23 07:49:43] Stats API request received
+[2025-04-23 07:49:43] Fetching statistics data...
+[2025-04-23 07:49:43] Period: day, Days: 1, Start Date: 2025-04-22 07:49:43
+[2025-04-23 07:49:43] Fetched 12 periods of earnings data.
+[2025-04-23 07:49:43] Fetched 10 periods of spending data.
+[2025-04-23 07:49:43] Successfully generated stats response
+[2025-04-23 07:49:53] Stats API request received
+[2025-04-23 07:49:53] Fetching statistics data...
+[2025-04-23 07:49:53] Period: week, Days: 7, Start Date: 2025-04-16
+[2025-04-23 07:49:53] Fetched 3 periods of earnings data.
+[2025-04-23 07:49:53] Fetched 3 periods of spending data.
+[2025-04-23 07:49:53] Successfully generated stats response
+[2025-04-23 07:49:56] Stats API request received
+[2025-04-23 07:49:56] Fetching statistics data...
+[2025-04-23 07:49:56] Period: day, Days: 1, Start Date: 2025-04-22 07:49:56
+[2025-04-23 07:49:56] Fetched 12 periods of earnings data.
+[2025-04-23 07:49:56] Fetched 10 periods of spending data.
+[2025-04-23 07:49:56] Successfully generated stats response
+[2025-04-23 08:21:40] Stats API request received
+[2025-04-23 08:21:40] Fetching statistics data...
+[2025-04-23 08:21:40] Period: week, Days: 7, Start Date: 2025-04-16
+[2025-04-23 08:21:40] Fetched 3 periods of earnings data.
+[2025-04-23 08:21:40] Fetched 3 periods of spending data.
+[2025-04-23 08:21:40] Successfully generated stats response
+[2025-04-23 08:21:43] Stats API request received
+[2025-04-23 08:21:43] Fetching statistics data...
+[2025-04-23 08:21:43] Period: day, Days: 1, Start Date: 2025-04-22 08:21:43
+[2025-04-23 08:21:43] Fetched 13 periods of earnings data.
+[2025-04-23 08:21:43] Fetched 10 periods of spending data.
+[2025-04-23 08:21:43] Successfully generated stats response
+[2025-04-23 08:24:11] Stats API request received
+[2025-04-23 08:24:11] Fetching statistics data...
+[2025-04-23 08:24:11] Period: day, Days: 1, Start Date: 2025-04-22 08:24:11
+[2025-04-23 08:24:11] Fetched 13 periods of earnings data.
+[2025-04-23 08:24:11] Fetched 10 periods of spending data.
+[2025-04-23 08:24:11] Successfully generated stats response
+[2025-04-23 08:24:18] Stats API request received
+[2025-04-23 08:24:18] Fetching statistics data...
+[2025-04-23 08:24:18] Period: day, Days: 1, Start Date: 2025-04-22 08:24:18
+[2025-04-23 08:24:18] Fetched 13 periods of earnings data.
+[2025-04-23 08:24:18] Fetched 10 periods of spending data.
+[2025-04-23 08:24:18] Successfully generated stats response
+[2025-04-23 08:28:17] Stats API request received
+[2025-04-23 08:28:17] Fetching statistics data...
+[2025-04-23 08:28:17] Period: day, Days: 1, Start Date: 2025-04-22 08:28:17
+[2025-04-23 08:28:17] Fetched 13 periods of earnings data.
+[2025-04-23 08:28:17] Fetched 10 periods of spending data.
+[2025-04-23 08:28:17] Successfully generated stats response
+[2025-04-23 08:28:26] Stats API request received
+[2025-04-23 08:28:26] Fetching statistics data...
+[2025-04-23 08:28:26] Period: week, Days: 7, Start Date: 2025-04-16
+[2025-04-23 08:28:26] Fetched 3 periods of earnings data.
+[2025-04-23 08:28:26] Fetched 3 periods of spending data.
+[2025-04-23 08:28:26] Successfully generated stats response
+[2025-04-23 08:28:29] Stats API request received
+[2025-04-23 08:28:29] Fetching statistics data...
+[2025-04-23 08:28:29] Period: day, Days: 1, Start Date: 2025-04-22 08:28:29
+[2025-04-23 08:28:29] Fetched 13 periods of earnings data.
+[2025-04-23 08:28:29] Fetched 10 periods of spending data.
+[2025-04-23 08:28:29] Successfully generated stats response
+[2025-04-23 08:28:59] Stats API request received
+[2025-04-23 08:28:59] Fetching statistics data...
+[2025-04-23 08:28:59] Period: day, Days: 1, Start Date: 2025-04-22 08:28:59
+[2025-04-23 08:28:59] Fetched 13 periods of earnings data.
+[2025-04-23 08:28:59] Fetched 10 periods of spending data.
+[2025-04-23 08:28:59] Successfully generated stats response
+[2025-04-23 08:29:53] Stats API request received
+[2025-04-23 08:29:53] Fetching statistics data...
+[2025-04-23 08:29:53] Period: day, Days: 1, Start Date: 2025-04-22 08:29:53
+[2025-04-23 08:29:53] Fetched 13 periods of earnings data.
+[2025-04-23 08:29:53] Fetched 10 periods of spending data.
+[2025-04-23 08:29:53] Successfully generated stats response
+[2025-04-23 08:31:01] Stats API request received
+[2025-04-23 08:31:01] Fetching statistics data...
+[2025-04-23 08:31:01] Period: day, Days: 1, Start Date: 2025-04-22 08:31:01
+[2025-04-23 08:31:01] Fetched 13 periods of earnings data.
+[2025-04-23 08:31:01] Fetched 10 periods of spending data.
+[2025-04-23 08:31:01] Successfully generated stats response
+[2025-04-23 08:32:19] Stats API request received
+[2025-04-23 08:32:19] Fetching statistics data...
+[2025-04-23 08:32:19] Period: day, Days: 1, Start Date: 2025-04-22 08:32:19
+[2025-04-23 08:32:19] Fetched 13 periods of earnings data.
+[2025-04-23 08:32:19] Fetched 10 periods of spending data.
+[2025-04-23 08:32:19] Successfully generated stats response
+[2025-04-23 08:32:26] Stats API request received
+[2025-04-23 08:32:26] Fetching statistics data...
+[2025-04-23 08:32:26] Period: week, Days: 7, Start Date: 2025-04-16
+[2025-04-23 08:32:26] Fetched 3 periods of earnings data.
+[2025-04-23 08:32:26] Fetched 3 periods of spending data.
+[2025-04-23 08:32:26] Successfully generated stats response
+[2025-04-23 08:32:31] Stats API request received
+[2025-04-23 08:32:31] Fetching statistics data...
+[2025-04-23 08:32:31] Period: day, Days: 1, Start Date: 2025-04-22 08:32:31
+[2025-04-23 08:32:31] Fetched 13 periods of earnings data.
+[2025-04-23 08:32:31] Fetched 10 periods of spending data.
+[2025-04-23 08:32:31] Successfully generated stats response
+[2025-04-23 08:33:38] Stats API request received
+[2025-04-23 08:33:38] Fetching statistics data...
+[2025-04-23 08:33:38] Period: day, Days: 1, Start Date: 2025-04-22 08:33:38
+[2025-04-23 08:33:38] Fetched 13 periods of earnings data.
+[2025-04-23 08:33:38] Fetched 10 periods of spending data.
+[2025-04-23 08:33:38] Successfully generated stats response
+[2025-04-23 08:34:05] Stats API request received
+[2025-04-23 08:34:05] Fetching statistics data...
+[2025-04-23 08:34:05] Period: day, Days: 1, Start Date: 2025-04-22 08:34:05
+[2025-04-23 08:34:05] Fetched 13 periods of earnings data.
+[2025-04-23 08:34:05] Fetched 10 periods of spending data.
+[2025-04-23 08:34:05] Successfully generated stats response
+[2025-04-23 08:34:42] Stats API request received
+[2025-04-23 08:34:42] Fetching statistics data...
+[2025-04-23 08:34:42] Period: day, Days: 1, Start Date: 2025-04-22 08:34:42
+[2025-04-23 08:34:42] Fetched 13 periods of earnings data.
+[2025-04-23 08:34:42] Fetched 10 periods of spending data.
+[2025-04-23 08:34:42] Successfully generated stats response
+[2025-04-23 08:35:06] Stats API request received
+[2025-04-23 08:35:06] Fetching statistics data...
+[2025-04-23 08:35:06] Period: day, Days: 1, Start Date: 2025-04-22 08:35:06
+[2025-04-23 08:35:06] Fetched 13 periods of earnings data.
+[2025-04-23 08:35:06] Fetched 10 periods of spending data.
+[2025-04-23 08:35:06] Successfully generated stats response
+[2025-04-23 08:36:06] Stats API request received
+[2025-04-23 08:36:06] Fetching statistics data...
+[2025-04-23 08:36:06] Period: day, Days: 1, Start Date: 2025-04-22 08:36:06
+[2025-04-23 08:36:06] Fetched 13 periods of earnings data.
+[2025-04-23 08:36:06] Fetched 10 periods of spending data.
+[2025-04-23 08:36:06] Successfully generated stats response
+[2025-04-23 08:37:09] Stats API request received
+[2025-04-23 08:37:09] Fetching statistics data...
+[2025-04-23 08:37:09] Period: day, Days: 1, Start Date: 2025-04-22 08:37:09
+[2025-04-23 08:37:09] Fetched 13 periods of earnings data.
+[2025-04-23 08:37:09] Fetched 10 periods of spending data.
+[2025-04-23 08:37:09] Successfully generated stats response
+[2025-04-23 08:37:23] Stats API request received
+[2025-04-23 08:37:23] Fetching statistics data...
+[2025-04-23 08:37:23] Period: day, Days: 1, Start Date: 2025-04-22 08:37:23
+[2025-04-23 08:37:23] Fetched 13 periods of earnings data.
+[2025-04-23 08:37:23] Fetched 10 periods of spending data.
+[2025-04-23 08:37:23] Successfully generated stats response
+[2025-04-23 08:38:30] Stats API request received
+[2025-04-23 08:38:30] Fetching statistics data...
+[2025-04-23 08:38:30] Period: day, Days: 1, Start Date: 2025-04-22 08:38:30
+[2025-04-23 08:38:30] Fetched 13 periods of earnings data.
+[2025-04-23 08:38:30] Fetched 10 periods of spending data.
+[2025-04-23 08:38:30] Successfully generated stats response
+[2025-04-23 08:40:17] Stats API request received
+[2025-04-23 08:40:17] Fetching statistics data...
+[2025-04-23 08:40:17] Period: day, Days: 1, Start Date: 2025-04-22 08:40:17
+[2025-04-23 08:40:17] Fetched 13 periods of earnings data.
+[2025-04-23 08:40:17] Fetched 10 periods of spending data.
+[2025-04-23 08:40:17] Successfully generated stats response
+[2025-04-23 08:40:39] Stats API request received
+[2025-04-23 08:40:39] Fetching statistics data...
+[2025-04-23 08:40:39] Period: day, Days: 1, Start Date: 2025-04-22 08:40:39
+[2025-04-23 08:40:39] Fetched 13 periods of earnings data.
+[2025-04-23 08:40:39] Fetched 10 periods of spending data.
+[2025-04-23 08:40:39] Successfully generated stats response
+[2025-04-23 08:41:51] Stats API request received
+[2025-04-23 08:41:51] Fetching statistics data...
+[2025-04-23 08:41:51] Period: day, Days: 1, Start Date: 2025-04-22 08:41:51
+[2025-04-23 08:41:51] Fetched 13 periods of earnings data.
+[2025-04-23 08:41:51] Fetched 10 periods of spending data.
+[2025-04-23 08:41:51] Successfully generated stats response
+[2025-04-23 08:43:13] Stats API request received
+[2025-04-23 08:43:13] Fetching statistics data...
+[2025-04-23 08:43:13] Period: day, Days: 1, Start Date: 2025-04-22 08:43:13
+[2025-04-23 08:43:13] Fetched 13 periods of earnings data.
+[2025-04-23 08:43:13] Fetched 10 periods of spending data.
+[2025-04-23 08:43:13] Successfully generated stats response
+[2025-04-23 08:43:29] Stats API request received
+[2025-04-23 08:43:29] Fetching statistics data...
+[2025-04-23 08:43:29] Period: day, Days: 1, Start Date: 2025-04-22 08:43:29
+[2025-04-23 08:43:29] Fetched 13 periods of earnings data.
+[2025-04-23 08:43:29] Fetched 10 periods of spending data.
+[2025-04-23 08:43:29] Successfully generated stats response
+[2025-04-23 08:43:49] Stats API request received
+[2025-04-23 08:43:49] Fetching statistics data...
+[2025-04-23 08:43:49] Period: week, Days: 7, Start Date: 2025-04-16
+[2025-04-23 08:43:49] Fetched 3 periods of earnings data.
+[2025-04-23 08:43:49] Fetched 3 periods of spending data.
+[2025-04-23 08:43:49] Successfully generated stats response
+[2025-04-23 08:43:51] Stats API request received
+[2025-04-23 08:43:51] Fetching statistics data...
+[2025-04-23 08:43:51] Period: day, Days: 1, Start Date: 2025-04-22 08:43:51
+[2025-04-23 08:43:51] Fetched 13 periods of earnings data.
+[2025-04-23 08:43:51] Fetched 10 periods of spending data.
+[2025-04-23 08:43:51] Successfully generated stats response
+[2025-04-23 08:44:29] Stats API request received
+[2025-04-23 08:44:29] Fetching statistics data...
+[2025-04-23 08:44:29] Period: day, Days: 1, Start Date: 2025-04-22 08:44:29
+[2025-04-23 08:44:29] Fetched 13 periods of earnings data.
+[2025-04-23 08:44:29] Fetched 10 periods of spending data.
+[2025-04-23 08:44:29] Successfully generated stats response
+[2025-04-23 08:45:45] Stats API request received
+[2025-04-23 08:45:45] Fetching statistics data...
+[2025-04-23 08:45:45] Period: day, Days: 1, Start Date: 2025-04-22 08:45:45
+[2025-04-23 08:45:45] Fetched 13 periods of earnings data.
+[2025-04-23 08:45:45] Fetched 10 periods of spending data.
+[2025-04-23 08:45:45] Successfully generated stats response
+[2025-04-23 08:55:26] Stats API request received
+[2025-04-23 08:55:26] Fetching statistics data...
+[2025-04-23 08:55:26] Period: day, Days: 1, Start Date: 2025-04-22 08:55:26, Hourly: Yes
+[2025-04-23 08:55:26] Fetched 13 periods of earnings/hours data.
+[2025-04-23 08:55:26] Fetched 10 periods of spending data.
+[2025-04-23 08:55:26] Successfully generated stats response. Data points: 25
+[2025-04-23 08:56:36] Stats API request received
+[2025-04-23 08:56:36] Fetching statistics data...
+[2025-04-23 08:56:36] Period: day, Days: 1, Start Date: 2025-04-22 08:56:36, Hourly: Yes
+[2025-04-23 08:56:36] Fetched 13 periods of earnings/hours data.
+[2025-04-23 08:56:36] Fetched 10 periods of spending data.
+[2025-04-23 08:56:36] Successfully generated stats response. Data points: 25
+[2025-04-23 08:56:37] Stats API request received
+[2025-04-23 08:56:37] Fetching statistics data...
+[2025-04-23 08:56:37] Period: day, Days: 1, Start Date: 2025-04-22 08:56:37, Hourly: Yes
+[2025-04-23 08:56:37] Fetched 13 periods of earnings/hours data.
+[2025-04-23 08:56:37] Fetched 10 periods of spending data.
+[2025-04-23 08:56:37] Successfully generated stats response. Data points: 25
+[2025-04-23 08:59:37] Stats API request received
+[2025-04-23 08:59:37] Fetching statistics data...
+[2025-04-23 08:59:37] Period: day, Days: 1, Start Date: 2025-04-22 08:59:37, Hourly: Yes
+[2025-04-23 08:59:37] Fetched 12 periods of earnings/hours data.
+[2025-04-23 08:59:37] Fetched 10 periods of spending data.
+[2025-04-23 08:59:37] Successfully generated stats response. Data points: 25
+[2025-04-23 08:59:49] Stats API request received
+[2025-04-23 08:59:49] Fetching statistics data...
+[2025-04-23 08:59:49] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 08:59:49] Fetched 3 periods of earnings/hours data.
+[2025-04-23 08:59:49] Fetched 3 periods of spending data.
+[2025-04-23 08:59:49] Successfully generated stats response. Data points: 7
+[2025-04-23 08:59:59] Stats API request received
+[2025-04-23 08:59:59] Fetching statistics data...
+[2025-04-23 08:59:59] Period: day, Days: 1, Start Date: 2025-04-22 08:59:59, Hourly: Yes
+[2025-04-23 08:59:59] Fetched 12 periods of earnings/hours data.
+[2025-04-23 08:59:59] Fetched 10 periods of spending data.
+[2025-04-23 08:59:59] Successfully generated stats response. Data points: 25
+[2025-04-23 09:05:45] Stats API request received
+[2025-04-23 09:05:45] Fetching statistics data...
+[2025-04-23 09:05:45] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:05:45] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:05:45] Fetched 3 periods of spending data.
+[2025-04-23 09:05:45] Successfully generated stats response. Data points: 7
+[2025-04-23 09:05:47] Stats API request received
+[2025-04-23 09:05:47] Fetching statistics data...
+[2025-04-23 09:05:47] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:05:47] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:05:47] Fetched 3 periods of spending data.
+[2025-04-23 09:05:47] Successfully generated stats response. Data points: 30
+[2025-04-23 09:05:55] Stats API request received
+[2025-04-23 09:05:55] Fetching statistics data...
+[2025-04-23 09:05:55] Period: year, Days: 365, Start Date: 2024-04-24, Hourly: No
+[2025-04-23 09:05:55] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:05:55] Fetched 3 periods of spending data.
+[2025-04-23 09:05:55] Successfully generated stats response. Data points: 365
+[2025-04-23 09:06:00] Stats API request received
+[2025-04-23 09:06:00] Fetching statistics data...
+[2025-04-23 09:06:00] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:06:00] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:06:00] Fetched 3 periods of spending data.
+[2025-04-23 09:06:00] Successfully generated stats response. Data points: 30
+[2025-04-23 09:06:05] Stats API request received
+[2025-04-23 09:06:05] Fetching statistics data...
+[2025-04-23 09:06:05] Period: day, Days: 1, Start Date: 2025-04-22 09:06:05, Hourly: Yes
+[2025-04-23 09:06:05] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:06:05] Fetched 10 periods of spending data.
+[2025-04-23 09:06:05] Successfully generated stats response. Data points: 25
+[2025-04-23 09:06:12] Stats API request received
+[2025-04-23 09:06:12] Fetching statistics data...
+[2025-04-23 09:06:12] Period: day, Days: 1, Start Date: 2025-04-22 09:06:12, Hourly: Yes
+[2025-04-23 09:06:12] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:06:12] Fetched 10 periods of spending data.
+[2025-04-23 09:06:12] Successfully generated stats response. Data points: 25
+[2025-04-23 09:07:56] Stats API request received
+[2025-04-23 09:07:56] Fetching statistics data...
+[2025-04-23 09:07:56] Period: day, Days: 1, Start Date: 2025-04-22 09:07:56, Hourly: Yes
+[2025-04-23 09:07:56] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:07:56] Fetched 10 periods of spending data.
+[2025-04-23 09:07:56] Successfully generated stats response. Data points: 25
+[2025-04-23 09:10:15] Stats API request received
+[2025-04-23 09:10:15] Fetching statistics data...
+[2025-04-23 09:10:15] Period: day, Days: 1, Start Date: 2025-04-22 09:10:15, Hourly: Yes
+[2025-04-23 09:10:15] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:10:15] Fetched 10 periods of spending data.
+[2025-04-23 09:10:15] Successfully generated stats response. Data points: 25
+[2025-04-23 09:11:28] Stats API request received
+[2025-04-23 09:11:28] Fetching statistics data...
+[2025-04-23 09:11:28] Period: day, Days: 1, Start Date: 2025-04-22 09:11:28, Hourly: Yes
+[2025-04-23 09:11:28] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:11:28] Fetched 10 periods of spending data.
+[2025-04-23 09:11:28] Successfully generated stats response. Data points: 25
+[2025-04-23 09:16:33] Stats API request received
+[2025-04-23 09:16:33] Fetching statistics data...
+[2025-04-23 09:16:33] Period: day, Days: 1, Start Date: 2025-04-22 09:16:33, Hourly: Yes
+[2025-04-23 09:16:33] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:16:33] Fetched 10 periods of spending data.
+[2025-04-23 09:16:33] Successfully generated stats response. Data points: 25
+[2025-04-23 09:19:31] Stats API request received
+[2025-04-23 09:19:31] Fetching statistics data...
+[2025-04-23 09:19:31] Period: day, Days: 1, Start Date: 2025-04-22 09:19:31, Hourly: Yes
+[2025-04-23 09:19:31] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:19:31] Fetched 10 periods of spending data.
+[2025-04-23 09:19:31] Successfully generated stats response. Data points: 25
+[2025-04-23 09:19:43] Stats API request received
+[2025-04-23 09:19:43] Fetching statistics data...
+[2025-04-23 09:19:43] Period: day, Days: 1, Start Date: 2025-04-22 09:19:43, Hourly: Yes
+[2025-04-23 09:19:43] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:19:43] Fetched 10 periods of spending data.
+[2025-04-23 09:19:43] Successfully generated stats response. Data points: 25
+[2025-04-23 09:19:45] Stats API request received
+[2025-04-23 09:19:45] Fetching statistics data...
+[2025-04-23 09:19:45] Period: day, Days: 1, Start Date: 2025-04-22 09:19:45, Hourly: Yes
+[2025-04-23 09:19:45] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:19:45] Fetched 10 periods of spending data.
+[2025-04-23 09:19:45] Successfully generated stats response. Data points: 25
+[2025-04-23 09:22:11] Stats API request received
+[2025-04-23 09:22:11] Fetching statistics data...
+[2025-04-23 09:22:11] Period: day, Days: 1, Start Date: 2025-04-22 09:22:11, Hourly: Yes
+[2025-04-23 09:22:11] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:22:11] Fetched 10 periods of spending data.
+[2025-04-23 09:22:11] Successfully generated stats response. Data points: 25
+[2025-04-23 09:22:43] Stats API request received
+[2025-04-23 09:22:43] Fetching statistics data...
+[2025-04-23 09:22:43] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:22:43] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:22:43] Fetched 1 periods of spending data.
+[2025-04-23 09:22:43] Successfully generated stats response. Data points: 12
+[2025-04-23 09:22:52] Stats API request received
+[2025-04-23 09:22:52] Fetching statistics data...
+[2025-04-23 09:22:52] Period: day, Days: 1, Start Date: 2025-04-22 09:22:52, Hourly: Yes
+[2025-04-23 09:22:52] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:22:52] Fetched 10 periods of spending data.
+[2025-04-23 09:22:52] Successfully generated stats response. Data points: 25
+[2025-04-23 09:23:59] Stats API request received
+[2025-04-23 09:23:59] Fetching statistics data...
+[2025-04-23 09:23:59] Period: day, Days: 1, Start Date: 2025-04-22 09:23:59, Hourly: Yes
+[2025-04-23 09:23:59] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:23:59] Fetched 10 periods of spending data.
+[2025-04-23 09:23:59] Successfully generated stats response. Data points: 25
+[2025-04-23 09:24:02] Stats API request received
+[2025-04-23 09:24:02] Fetching statistics data...
+[2025-04-23 09:24:02] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:24:02] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:02] Fetched 1 periods of spending data.
+[2025-04-23 09:24:05] Stats API request received
+[2025-04-23 09:24:05] Fetching statistics data...
+[2025-04-23 09:24:05] Period: day, Days: 1, Start Date: 2025-04-22 09:24:05, Hourly: Yes
+[2025-04-23 09:24:05] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:24:05] Fetched 10 periods of spending data.
+[2025-04-23 09:24:05] Successfully generated stats response. Data points: 25
+[2025-04-23 09:24:07] Stats API request received
+[2025-04-23 09:24:07] Fetching statistics data...
+[2025-04-23 09:24:07] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:24:07] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:07] Fetched 1 periods of spending data.
+[2025-04-23 09:24:07] Stats API request received
+[2025-04-23 09:24:07] Fetching statistics data...
+[2025-04-23 09:24:07] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:24:07] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:07] Fetched 1 periods of spending data.
+[2025-04-23 09:24:08] Stats API request received
+[2025-04-23 09:24:08] Fetching statistics data...
+[2025-04-23 09:24:08] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:24:08] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:08] Fetched 1 periods of spending data.
+[2025-04-23 09:24:08] Successfully generated stats response. Data points: 12
+[2025-04-23 09:24:09] Stats API request received
+[2025-04-23 09:24:09] Fetching statistics data...
+[2025-04-23 09:24:09] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:24:09] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:09] Fetched 1 periods of spending data.
+[2025-04-23 09:24:09] Stats API request received
+[2025-04-23 09:24:09] Fetching statistics data...
+[2025-04-23 09:24:09] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:24:09] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:24:09] Fetched 1 periods of spending data.
+[2025-04-23 09:25:57] Stats API request received
+[2025-04-23 09:25:57] Fetching statistics data...
+[2025-04-23 09:25:57] Period: day, Days: 1, Start Date: 2025-04-22 09:25:57, Hourly: Yes
+[2025-04-23 09:25:57] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:25:57] Fetched 10 periods of spending data.
+[2025-04-23 09:25:57] Successfully generated stats response. Data points: 25
+[2025-04-23 09:25:58] Stats API request received
+[2025-04-23 09:25:58] Fetching statistics data...
+[2025-04-23 09:25:58] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:25:58] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:25:58] Fetched 3 periods of spending data.
+[2025-04-23 09:25:58] Successfully generated stats response. Data points: 7
+[2025-04-23 09:25:59] Stats API request received
+[2025-04-23 09:25:59] Fetching statistics data...
+[2025-04-23 09:25:59] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:25:59] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:25:59] Fetched 3 periods of spending data.
+[2025-04-23 09:25:59] Successfully generated stats response. Data points: 30
+[2025-04-23 09:26:00] Stats API request received
+[2025-04-23 09:26:00] Fetching statistics data...
+[2025-04-23 09:26:00] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:26:00] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:00] Fetched 3 periods of spending data.
+[2025-04-23 09:26:00] Successfully generated stats response. Data points: 7
+[2025-04-23 09:26:01] Stats API request received
+[2025-04-23 09:26:01] Fetching statistics data...
+[2025-04-23 09:26:01] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:26:01] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:01] Fetched 3 periods of spending data.
+[2025-04-23 09:26:01] Successfully generated stats response. Data points: 30
+[2025-04-23 09:26:02] Stats API request received
+[2025-04-23 09:26:02] Fetching statistics data...
+[2025-04-23 09:26:02] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:26:02] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:02] Fetched 3 periods of spending data.
+[2025-04-23 09:26:02] Successfully generated stats response. Data points: 7
+[2025-04-23 09:26:03] Stats API request received
+[2025-04-23 09:26:03] Fetching statistics data...
+[2025-04-23 09:26:03] Period: day, Days: 1, Start Date: 2025-04-22 09:26:03, Hourly: Yes
+[2025-04-23 09:26:03] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:26:03] Fetched 10 periods of spending data.
+[2025-04-23 09:26:03] Successfully generated stats response. Data points: 25
+[2025-04-23 09:26:04] Stats API request received
+[2025-04-23 09:26:04] Fetching statistics data...
+[2025-04-23 09:26:04] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:26:04] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:04] Fetched 3 periods of spending data.
+[2025-04-23 09:26:04] Successfully generated stats response. Data points: 7
+[2025-04-23 09:26:07] Stats API request received
+[2025-04-23 09:26:07] Fetching statistics data...
+[2025-04-23 09:26:07] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:26:07] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:07] Fetched 3 periods of spending data.
+[2025-04-23 09:26:07] Successfully generated stats response. Data points: 30
+[2025-04-23 09:26:08] Stats API request received
+[2025-04-23 09:26:08] Fetching statistics data...
+[2025-04-23 09:26:08] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:26:08] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:26:08] Fetched 1 periods of spending data.
+[2025-04-23 09:26:08] Successfully generated stats response. Data points: 12
+[2025-04-23 09:26:09] Stats API request received
+[2025-04-23 09:26:09] Fetching statistics data...
+[2025-04-23 09:26:09] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:26:09] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:09] Fetched 3 periods of spending data.
+[2025-04-23 09:26:09] Successfully generated stats response. Data points: 7
+[2025-04-23 09:26:10] Stats API request received
+[2025-04-23 09:26:10] Fetching statistics data...
+[2025-04-23 09:26:10] Period: day, Days: 1, Start Date: 2025-04-22 09:26:10, Hourly: Yes
+[2025-04-23 09:26:10] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:26:10] Fetched 10 periods of spending data.
+[2025-04-23 09:26:10] Successfully generated stats response. Data points: 25
+[2025-04-23 09:26:44] Stats API request received
+[2025-04-23 09:26:44] Fetching statistics data...
+[2025-04-23 09:26:44] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:26:44] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:44] Fetched 3 periods of spending data.
+[2025-04-23 09:26:44] Successfully generated stats response. Data points: 7
+[2025-04-23 09:26:56] Stats API request received
+[2025-04-23 09:26:56] Fetching statistics data...
+[2025-04-23 09:26:56] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:26:56] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:26:56] Fetched 3 periods of spending data.
+[2025-04-23 09:26:56] Successfully generated stats response. Data points: 30
+[2025-04-23 09:27:04] Stats API request received
+[2025-04-23 09:27:04] Fetching statistics data...
+[2025-04-23 09:27:04] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:27:04] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:27:04] Fetched 1 periods of spending data.
+[2025-04-23 09:27:04] Successfully generated stats response. Data points: 12
+[2025-04-23 09:31:08] Stats API request received
+[2025-04-23 09:31:08] Fetching statistics data...
+[2025-04-23 09:31:08] Period: day, Days: 1, Start Date: 2025-04-22 09:31:08, Hourly: Yes
+[2025-04-23 09:31:08] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:31:08] Fetched 10 periods of spending data.
+[2025-04-23 09:31:08] Successfully generated stats response. Data points: 25
+[2025-04-23 09:31:11] Stats API request received
+[2025-04-23 09:31:11] Fetching statistics data...
+[2025-04-23 09:31:11] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:31:11] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:31:11] Fetched 1 periods of spending data.
+[2025-04-23 09:31:11] Stats API request received
+[2025-04-23 09:31:11] Fetching statistics data...
+[2025-04-23 09:31:11] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:31:11] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:31:11] Fetched 1 periods of spending data.
+[2025-04-23 09:31:24] Stats API request received
+[2025-04-23 09:31:24] Fetching statistics data...
+[2025-04-23 09:31:24] Period: day, Days: 1, Start Date: 2025-04-22 09:31:24, Hourly: Yes
+[2025-04-23 09:31:24] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:31:24] Fetched 10 periods of spending data.
+[2025-04-23 09:31:24] Successfully generated stats response. Data points: 25
+[2025-04-23 09:31:26] Stats API request received
+[2025-04-23 09:31:26] Fetching statistics data...
+[2025-04-23 09:31:26] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:31:26] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:31:26] Fetched 3 periods of spending data.
+[2025-04-23 09:31:26] Successfully generated stats response. Data points: 7
+[2025-04-23 09:31:26] Stats API request received
+[2025-04-23 09:31:26] Fetching statistics data...
+[2025-04-23 09:31:26] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:31:26] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:31:26] Fetched 3 periods of spending data.
+[2025-04-23 09:31:26] Successfully generated stats response. Data points: 30
+[2025-04-23 09:31:27] Stats API request received
+[2025-04-23 09:31:27] Fetching statistics data...
+[2025-04-23 09:31:27] Period: day, Days: 1, Start Date: 2025-04-22 09:31:27, Hourly: Yes
+[2025-04-23 09:31:27] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:31:27] Fetched 10 periods of spending data.
+[2025-04-23 09:31:27] Successfully generated stats response. Data points: 25
+[2025-04-23 09:32:19] Stats API request received
+[2025-04-23 09:32:19] Fetching statistics data...
+[2025-04-23 09:32:19] Period: day, Days: 1, Start Date: 2025-04-22 09:32:19, Hourly: Yes
+[2025-04-23 09:32:19] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:32:19] Fetched 10 periods of spending data.
+[2025-04-23 09:32:19] Successfully generated stats response. Data points: 25
+[2025-04-23 09:32:21] Stats API request received
+[2025-04-23 09:32:21] Fetching statistics data...
+[2025-04-23 09:32:21] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 09:32:21] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:32:21] Fetched 3 periods of spending data.
+[2025-04-23 09:32:21] Successfully generated stats response. Data points: 7
+[2025-04-23 09:32:22] Stats API request received
+[2025-04-23 09:32:22] Fetching statistics data...
+[2025-04-23 09:32:22] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:32:22] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:32:22] Fetched 3 periods of spending data.
+[2025-04-23 09:32:22] Successfully generated stats response. Data points: 30
+[2025-04-23 09:32:23] Stats API request received
+[2025-04-23 09:32:23] Fetching statistics data...
+[2025-04-23 09:32:23] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:32:23] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:32:23] Fetched 1 periods of spending data.
+[2025-04-23 09:32:23] Successfully generated stats response. Data points: 12
+[2025-04-23 09:32:27] Stats API request received
+[2025-04-23 09:32:27] Fetching statistics data...
+[2025-04-23 09:32:27] Period: day, Days: 1, Start Date: 2025-04-22 09:32:27, Hourly: Yes
+[2025-04-23 09:32:27] Fetched 12 periods of earnings/hours data.
+[2025-04-23 09:32:27] Fetched 10 periods of spending data.
+[2025-04-23 09:32:27] Successfully generated stats response. Data points: 25
+[2025-04-23 09:32:34] Stats API request received
+[2025-04-23 09:32:34] Fetching statistics data...
+[2025-04-23 09:32:34] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 09:32:34] Fetched 3 periods of earnings/hours data.
+[2025-04-23 09:32:34] Fetched 3 periods of spending data.
+[2025-04-23 09:32:34] Successfully generated stats response. Data points: 30
+[2025-04-23 09:32:35] Stats API request received
+[2025-04-23 09:32:35] Fetching statistics data...
+[2025-04-23 09:32:35] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 09:32:35] Fetched 1 periods of earnings/hours data.
+[2025-04-23 09:32:35] Fetched 1 periods of spending data.
+[2025-04-23 09:32:35] Successfully generated stats response. Data points: 12
+[2025-04-23 10:48:48] Stats API request received
+[2025-04-23 10:48:48] Fetching statistics data...
+[2025-04-23 10:48:48] Period: day, Days: 1, Start Date: 2025-04-22 10:48:48, Hourly: Yes
+[2025-04-23 10:48:48] Fetched 11 periods of earnings/hours data.
+[2025-04-23 10:48:48] Fetched 10 periods of spending data.
+[2025-04-23 10:48:48] Successfully generated stats response. Data points: 25
+[2025-04-23 10:48:54] Stats API request received
+[2025-04-23 10:48:54] Fetching statistics data...
+[2025-04-23 10:48:54] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 10:48:54] Fetched 3 periods of earnings/hours data.
+[2025-04-23 10:48:54] Fetched 3 periods of spending data.
+[2025-04-23 10:48:54] Successfully generated stats response. Data points: 7
+[2025-04-23 10:48:55] Stats API request received
+[2025-04-23 10:48:55] Fetching statistics data...
+[2025-04-23 10:48:55] Period: day, Days: 1, Start Date: 2025-04-22 10:48:55, Hourly: Yes
+[2025-04-23 10:48:55] Fetched 11 periods of earnings/hours data.
+[2025-04-23 10:48:55] Fetched 10 periods of spending data.
+[2025-04-23 10:48:55] Successfully generated stats response. Data points: 25
+[2025-04-23 10:49:02] Stats API request received
+[2025-04-23 10:49:02] Fetching statistics data...
+[2025-04-23 10:49:02] Period: day, Days: 1, Start Date: 2025-04-22 10:49:02, Hourly: Yes
+[2025-04-23 10:49:02] Fetched 11 periods of earnings/hours data.
+[2025-04-23 10:49:02] Fetched 10 periods of spending data.
+[2025-04-23 10:49:02] Successfully generated stats response. Data points: 25
+[2025-04-23 10:49:04] Stats API request received
+[2025-04-23 10:49:04] Fetching statistics data...
+[2025-04-23 10:49:04] Period: day, Days: 1, Start Date: 2025-04-22 10:49:04, Hourly: Yes
+[2025-04-23 10:49:04] Fetched 11 periods of earnings/hours data.
+[2025-04-23 10:49:04] Fetched 10 periods of spending data.
+[2025-04-23 10:49:04] Successfully generated stats response. Data points: 25
+[2025-04-23 10:57:29] Stats API request received
+[2025-04-23 10:57:29] Fetching statistics data...
+[2025-04-23 10:57:29] Period: day, Days: 1, Start Date: 2025-04-22 10:57:29, Hourly: Yes
+[2025-04-23 10:57:29] Fetched 11 periods of earnings/hours data.
+[2025-04-23 10:57:29] Fetched 10 periods of spending data.
+[2025-04-23 10:57:29] Successfully generated stats response. Data points: 25
+[2025-04-23 11:24:50] Stats API request received
+[2025-04-23 11:24:50] Fetching statistics data...
+[2025-04-23 11:24:50] Period: day, Days: 1, Start Date: 2025-04-22 11:24:50, Hourly: Yes
+[2025-04-23 11:24:50] Fetched 12 periods of earnings/hours data.
+[2025-04-23 11:24:50] Fetched 10 periods of spending data.
+[2025-04-23 11:24:50] Successfully generated stats response. Data points: 25
+[2025-04-23 11:24:55] Stats API request received
+[2025-04-23 11:24:55] Fetching statistics data...
+[2025-04-23 11:24:55] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 11:24:55] Fetched 3 periods of earnings/hours data.
+[2025-04-23 11:24:55] Fetched 3 periods of spending data.
+[2025-04-23 11:24:55] Successfully generated stats response. Data points: 7
+[2025-04-23 11:25:22] Stats API request received
+[2025-04-23 11:25:22] Fetching statistics data...
+[2025-04-23 11:25:22] Period: day, Days: 1, Start Date: 2025-04-22 11:25:22, Hourly: Yes
+[2025-04-23 11:25:22] Fetched 12 periods of earnings/hours data.
+[2025-04-23 11:25:22] Fetched 10 periods of spending data.
+[2025-04-23 11:25:22] Successfully generated stats response. Data points: 25
+[2025-04-23 11:25:22] Stats API request received
+[2025-04-23 11:25:22] Fetching statistics data...
+[2025-04-23 11:25:22] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 11:25:22] Fetched 3 periods of earnings/hours data.
+[2025-04-23 11:25:22] Fetched 3 periods of spending data.
+[2025-04-23 11:25:22] Successfully generated stats response. Data points: 7
+[2025-04-23 11:25:24] Stats API request received
+[2025-04-23 11:25:24] Fetching statistics data...
+[2025-04-23 11:25:24] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 11:25:24] Fetched 3 periods of earnings/hours data.
+[2025-04-23 11:25:24] Fetched 3 periods of spending data.
+[2025-04-23 11:25:24] Successfully generated stats response. Data points: 30
+[2025-04-23 14:17:18] Stats API request received
+[2025-04-23 14:17:18] Fetching statistics data...
+[2025-04-23 14:17:18] Period: day, Days: 1, Start Date: 2025-04-22 14:17:18, Hourly: Yes
+[2025-04-23 14:17:18] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:17:18] Fetched 7 periods of spending data.
+[2025-04-23 14:17:18] Successfully generated stats response. Data points: 25
+[2025-04-23 14:23:43] Stats API request received
+[2025-04-23 14:23:43] Fetching statistics data...
+[2025-04-23 14:23:43] Period: day, Days: 1, Start Date: 2025-04-22 14:23:43, Hourly: Yes
+[2025-04-23 14:23:43] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:23:43] Fetched 7 periods of spending data.
+[2025-04-23 14:23:43] Successfully generated stats response. Data points: 25
+[2025-04-23 14:27:45] Stats API request received
+[2025-04-23 14:27:45] Fetching statistics data...
+[2025-04-23 14:27:45] Period: day, Days: 1, Start Date: 2025-04-22 14:27:45, Hourly: Yes
+[2025-04-23 14:27:45] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:27:45] Fetched 7 periods of spending data.
+[2025-04-23 14:27:45] Successfully generated stats response. Data points: 25
+[2025-04-23 14:29:11] Stats API request received
+[2025-04-23 14:29:11] Fetching statistics data...
+[2025-04-23 14:29:11] Period: day, Days: 1, Start Date: 2025-04-22 14:29:11, Hourly: Yes
+[2025-04-23 14:29:11] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:29:11] Fetched 7 periods of spending data.
+[2025-04-23 14:29:11] Successfully generated stats response. Data points: 25
+[2025-04-23 14:31:11] Stats API request received
+[2025-04-23 14:31:11] Fetching statistics data...
+[2025-04-23 14:31:11] Period: day, Days: 1, Start Date: 2025-04-22 14:31:11, Hourly: Yes
+[2025-04-23 14:31:11] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:31:11] Fetched 7 periods of spending data.
+[2025-04-23 14:31:11] Successfully generated stats response. Data points: 25
+[2025-04-23 14:34:01] Stats API request received
+[2025-04-23 14:34:01] Fetching statistics data...
+[2025-04-23 14:34:01] Period: day, Days: 1, Start Date: 2025-04-22 14:34:01, Hourly: Yes
+[2025-04-23 14:34:01] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:34:01] Fetched 7 periods of spending data.
+[2025-04-23 14:34:01] Successfully generated stats response. Data points: 25
+[2025-04-23 14:41:08] Stats API request received
+[2025-04-23 14:41:08] Fetching statistics data...
+[2025-04-23 14:41:08] Period: day, Days: 1, Start Date: 2025-04-22 14:41:08, Hourly: Yes
+[2025-04-23 14:41:08] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:41:08] Fetched 7 periods of spending data.
+[2025-04-23 14:41:08] Successfully generated stats response. Data points: 25
+[2025-04-23 14:42:13] Stats API request received
+[2025-04-23 14:42:13] Fetching statistics data...
+[2025-04-23 14:42:13] Period: day, Days: 1, Start Date: 2025-04-22 14:42:13, Hourly: Yes
+[2025-04-23 14:42:13] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:42:13] Fetched 7 periods of spending data.
+[2025-04-23 14:42:13] Successfully generated stats response. Data points: 25
+[2025-04-23 14:42:14] Stats API request received
+[2025-04-23 14:42:14] Fetching statistics data...
+[2025-04-23 14:42:14] Period: day, Days: 1, Start Date: 2025-04-22 14:42:14, Hourly: Yes
+[2025-04-23 14:42:14] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:42:14] Fetched 7 periods of spending data.
+[2025-04-23 14:42:14] Successfully generated stats response. Data points: 25
+[2025-04-23 14:43:01] Stats API request received
+[2025-04-23 14:43:01] Fetching statistics data...
+[2025-04-23 14:43:01] Period: day, Days: 1, Start Date: 2025-04-22 14:43:01, Hourly: Yes
+[2025-04-23 14:43:01] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:43:01] Fetched 7 periods of spending data.
+[2025-04-23 14:43:01] Successfully generated stats response. Data points: 25
+[2025-04-23 14:43:49] Stats API request received
+[2025-04-23 14:43:49] Fetching statistics data...
+[2025-04-23 14:43:49] Period: day, Days: 1, Start Date: 2025-04-22 14:43:49, Hourly: Yes
+[2025-04-23 14:43:49] Fetched 11 periods of earnings/hours data.
+[2025-04-23 14:43:49] Fetched 7 periods of spending data.
+[2025-04-23 14:43:49] Successfully generated stats response. Data points: 25
+[2025-04-23 14:46:15] Stats API request received
+[2025-04-23 14:46:15] Fetching statistics data...
+[2025-04-23 14:46:15] Period: day, Days: 1, Start Date: 2025-04-22 14:46:15, Hourly: Yes
+[2025-04-23 14:46:15] Fetched 10 periods of earnings/hours data.
+[2025-04-23 14:46:15] Fetched 7 periods of spending data.
+[2025-04-23 14:46:15] Successfully generated stats response. Data points: 25
+[2025-04-23 14:46:16] Stats API request received
+[2025-04-23 14:46:16] Fetching statistics data...
+[2025-04-23 14:46:16] Period: day, Days: 1, Start Date: 2025-04-22 14:46:16, Hourly: Yes
+[2025-04-23 14:46:16] Fetched 10 periods of earnings/hours data.
+[2025-04-23 14:46:16] Fetched 7 periods of spending data.
+[2025-04-23 14:46:16] Successfully generated stats response. Data points: 25
+[2025-04-23 14:46:29] Stats API request received
+[2025-04-23 14:46:29] Fetching statistics data...
+[2025-04-23 14:46:29] Period: day, Days: 1, Start Date: 2025-04-22 14:46:29, Hourly: Yes
+[2025-04-23 14:46:29] Fetched 10 periods of earnings/hours data.
+[2025-04-23 14:46:29] Fetched 7 periods of spending data.
+[2025-04-23 14:46:29] Successfully generated stats response. Data points: 25
+[2025-04-23 15:01:58] Stats API request received
+[2025-04-23 15:01:58] Fetching statistics data...
+[2025-04-23 15:01:58] Period: day, Days: 1, Start Date: 2025-04-22 15:01:58, Hourly: Yes
+[2025-04-23 15:01:58] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:01:58] Fetched 7 periods of spending data.
+[2025-04-23 15:01:58] Successfully generated stats response. Data points: 25
+[2025-04-23 15:02:01] Stats API request received
+[2025-04-23 15:02:01] Fetching statistics data...
+[2025-04-23 15:02:01] Period: day, Days: 1, Start Date: 2025-04-22 15:02:01, Hourly: Yes
+[2025-04-23 15:02:01] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:02:01] Fetched 7 periods of spending data.
+[2025-04-23 15:02:01] Successfully generated stats response. Data points: 25
+[2025-04-23 15:06:42] Stats API request received
+[2025-04-23 15:06:42] Fetching statistics data...
+[2025-04-23 15:06:42] Period: day, Days: 1, Start Date: 2025-04-22 15:06:42, Hourly: Yes
+[2025-04-23 15:06:42] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:06:42] Fetched 7 periods of spending data.
+[2025-04-23 15:06:42] Successfully generated stats response. Data points: 25
+[2025-04-23 15:10:16] Stats API request received
+[2025-04-23 15:10:16] Fetching statistics data...
+[2025-04-23 15:10:16] Period: day, Days: 1, Start Date: 2025-04-22 15:10:16, Hourly: Yes
+[2025-04-23 15:10:16] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:10:16] Fetched 7 periods of spending data.
+[2025-04-23 15:10:16] Successfully generated stats response. Data points: 25
+[2025-04-23 15:10:23] Stats API request received
+[2025-04-23 15:10:23] Fetching statistics data...
+[2025-04-23 15:10:23] Period: month, Days: 30, Start Date: 2025-03-25, Hourly: No
+[2025-04-23 15:10:23] Fetched 3 periods of earnings/hours data.
+[2025-04-23 15:10:23] Fetched 3 periods of spending data.
+[2025-04-23 15:10:23] Successfully generated stats response. Data points: 30
+[2025-04-23 15:10:24] Stats API request received
+[2025-04-23 15:10:24] Fetching statistics data...
+[2025-04-23 15:10:24] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-23 15:10:24] Fetched 1 periods of earnings/hours data.
+[2025-04-23 15:10:24] Fetched 1 periods of spending data.
+[2025-04-23 15:10:24] Successfully generated stats response. Data points: 12
+[2025-04-23 15:10:25] Stats API request received
+[2025-04-23 15:10:25] Fetching statistics data...
+[2025-04-23 15:10:25] Period: week, Days: 7, Start Date: 2025-04-17, Hourly: No
+[2025-04-23 15:10:25] Fetched 3 periods of earnings/hours data.
+[2025-04-23 15:10:25] Fetched 3 periods of spending data.
+[2025-04-23 15:10:25] Successfully generated stats response. Data points: 7
+[2025-04-23 15:10:26] Stats API request received
+[2025-04-23 15:10:26] Fetching statistics data...
+[2025-04-23 15:10:26] Period: day, Days: 1, Start Date: 2025-04-22 15:10:26, Hourly: Yes
+[2025-04-23 15:10:26] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:10:26] Fetched 7 periods of spending data.
+[2025-04-23 15:10:26] Successfully generated stats response. Data points: 25
+[2025-04-23 15:10:27] Stats API request received
+[2025-04-23 15:10:27] Fetching statistics data...
+[2025-04-23 15:10:27] Period: day, Days: 1, Start Date: 2025-04-22 15:10:27, Hourly: Yes
+[2025-04-23 15:10:27] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:10:27] Fetched 7 periods of spending data.
+[2025-04-23 15:10:27] Successfully generated stats response. Data points: 25
+[2025-04-23 15:12:17] Stats API request received
+[2025-04-23 15:12:17] Fetching statistics data...
+[2025-04-23 15:12:17] Period: day, Days: 1, Start Date: 2025-04-22 15:12:17, Hourly: Yes
+[2025-04-23 15:12:17] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:12:17] Fetched 7 periods of spending data.
+[2025-04-23 15:12:17] Successfully generated stats response. Data points: 25
+[2025-04-23 15:12:19] Stats API request received
+[2025-04-23 15:12:19] Fetching statistics data...
+[2025-04-23 15:12:19] Period: day, Days: 1, Start Date: 2025-04-22 15:12:19, Hourly: Yes
+[2025-04-23 15:12:19] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:12:19] Fetched 7 periods of spending data.
+[2025-04-23 15:12:19] Successfully generated stats response. Data points: 25
+[2025-04-23 15:12:41] Stats API request received
+[2025-04-23 15:12:41] Fetching statistics data...
+[2025-04-23 15:12:41] Period: day, Days: 1, Start Date: 2025-04-22 15:12:41, Hourly: Yes
+[2025-04-23 15:12:41] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:12:41] Fetched 7 periods of spending data.
+[2025-04-23 15:12:41] Successfully generated stats response. Data points: 25
+[2025-04-23 15:15:26] Stats API request received
+[2025-04-23 15:15:26] Fetching statistics data...
+[2025-04-23 15:15:26] Period: day, Days: 1, Start Date: 2025-04-22 15:15:26, Hourly: Yes
+[2025-04-23 15:15:26] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:15:26] Fetched 7 periods of spending data.
+[2025-04-23 15:15:26] Successfully generated stats response. Data points: 25
+[2025-04-23 15:17:10] Stats API request received
+[2025-04-23 15:17:10] Fetching statistics data...
+[2025-04-23 15:17:10] Period: day, Days: 1, Start Date: 2025-04-22 15:17:10, Hourly: Yes
+[2025-04-23 15:17:10] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:17:10] Fetched 7 periods of spending data.
+[2025-04-23 15:17:10] Successfully generated stats response. Data points: 25
+[2025-04-23 15:17:33] Stats API request received
+[2025-04-23 15:17:33] Fetching statistics data...
+[2025-04-23 15:17:33] Period: day, Days: 1, Start Date: 2025-04-22 15:17:33, Hourly: Yes
+[2025-04-23 15:17:33] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:17:33] Fetched 7 periods of spending data.
+[2025-04-23 15:17:33] Successfully generated stats response. Data points: 25
+[2025-04-23 15:18:07] Stats API request received
+[2025-04-23 15:18:07] Fetching statistics data...
+[2025-04-23 15:18:07] Period: day, Days: 1, Start Date: 2025-04-22 15:18:07, Hourly: Yes
+[2025-04-23 15:18:07] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:18:07] Fetched 7 periods of spending data.
+[2025-04-23 15:18:07] Successfully generated stats response. Data points: 25
+[2025-04-23 15:18:08] Stats API request received
+[2025-04-23 15:18:08] Fetching statistics data...
+[2025-04-23 15:18:08] Period: day, Days: 1, Start Date: 2025-04-22 15:18:08, Hourly: Yes
+[2025-04-23 15:18:08] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:18:08] Fetched 7 periods of spending data.
+[2025-04-23 15:18:08] Successfully generated stats response. Data points: 25
+[2025-04-23 15:19:23] Stats API request received
+[2025-04-23 15:19:23] Fetching statistics data...
+[2025-04-23 15:19:23] Period: day, Days: 1, Start Date: 2025-04-22 15:19:23, Hourly: Yes
+[2025-04-23 15:19:23] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:19:23] Fetched 7 periods of spending data.
+[2025-04-23 15:19:23] Successfully generated stats response. Data points: 25
+[2025-04-23 15:20:16] Stats API request received
+[2025-04-23 15:20:16] Fetching statistics data...
+[2025-04-23 15:20:16] Period: day, Days: 1, Start Date: 2025-04-22 15:20:16, Hourly: Yes
+[2025-04-23 15:20:16] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:20:16] Fetched 7 periods of spending data.
+[2025-04-23 15:20:16] Successfully generated stats response. Data points: 25
+[2025-04-23 15:21:11] Stats API request received
+[2025-04-23 15:21:11] Fetching statistics data...
+[2025-04-23 15:21:11] Period: day, Days: 1, Start Date: 2025-04-22 15:21:11, Hourly: Yes
+[2025-04-23 15:21:11] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:21:11] Fetched 7 periods of spending data.
+[2025-04-23 15:21:11] Successfully generated stats response. Data points: 25
+[2025-04-23 15:22:02] Stats API request received
+[2025-04-23 15:22:02] Fetching statistics data...
+[2025-04-23 15:22:02] Period: day, Days: 1, Start Date: 2025-04-22 15:22:02, Hourly: Yes
+[2025-04-23 15:22:02] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:22:02] Fetched 7 periods of spending data.
+[2025-04-23 15:22:02] Successfully generated stats response. Data points: 25
+[2025-04-23 15:22:15] Stats API request received
+[2025-04-23 15:22:15] Fetching statistics data...
+[2025-04-23 15:22:15] Period: day, Days: 1, Start Date: 2025-04-22 15:22:15, Hourly: Yes
+[2025-04-23 15:22:15] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:22:15] Fetched 7 periods of spending data.
+[2025-04-23 15:22:15] Successfully generated stats response. Data points: 25
+[2025-04-23 15:22:53] Stats API request received
+[2025-04-23 15:22:53] Fetching statistics data...
+[2025-04-23 15:22:53] Period: day, Days: 1, Start Date: 2025-04-22 15:22:53, Hourly: Yes
+[2025-04-23 15:22:53] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:22:53] Fetched 7 periods of spending data.
+[2025-04-23 15:22:53] Successfully generated stats response. Data points: 25
+[2025-04-23 15:22:55] Stats API request received
+[2025-04-23 15:22:55] Fetching statistics data...
+[2025-04-23 15:22:55] Period: day, Days: 1, Start Date: 2025-04-22 15:22:55, Hourly: Yes
+[2025-04-23 15:22:55] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:22:55] Fetched 7 periods of spending data.
+[2025-04-23 15:22:55] Successfully generated stats response. Data points: 25
+[2025-04-23 15:23:50] Stats API request received
+[2025-04-23 15:23:50] Fetching statistics data...
+[2025-04-23 15:23:50] Period: day, Days: 1, Start Date: 2025-04-22 15:23:50, Hourly: Yes
+[2025-04-23 15:23:50] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:23:50] Fetched 7 periods of spending data.
+[2025-04-23 15:23:50] Successfully generated stats response. Data points: 25
+[2025-04-23 15:25:47] Stats API request received
+[2025-04-23 15:25:47] Fetching statistics data...
+[2025-04-23 15:25:47] Period: day, Days: 1, Start Date: 2025-04-22 15:25:47, Hourly: Yes
+[2025-04-23 15:25:47] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:25:47] Fetched 7 periods of spending data.
+[2025-04-23 15:25:47] Successfully generated stats response. Data points: 25
+[2025-04-23 15:25:57] Stats API request received
+[2025-04-23 15:25:57] Fetching statistics data...
+[2025-04-23 15:25:57] Period: day, Days: 1, Start Date: 2025-04-22 15:25:57, Hourly: Yes
+[2025-04-23 15:25:57] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:25:57] Fetched 7 periods of spending data.
+[2025-04-23 15:25:57] Successfully generated stats response. Data points: 25
+[2025-04-23 15:26:25] Stats API request received
+[2025-04-23 15:26:25] Fetching statistics data...
+[2025-04-23 15:26:25] Period: day, Days: 1, Start Date: 2025-04-22 15:26:25, Hourly: Yes
+[2025-04-23 15:26:25] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:26:25] Fetched 7 periods of spending data.
+[2025-04-23 15:26:25] Successfully generated stats response. Data points: 25
+[2025-04-23 15:26:51] Stats API request received
+[2025-04-23 15:26:51] Fetching statistics data...
+[2025-04-23 15:26:51] Period: day, Days: 1, Start Date: 2025-04-22 15:26:51, Hourly: Yes
+[2025-04-23 15:26:51] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:26:51] Fetched 7 periods of spending data.
+[2025-04-23 15:26:51] Successfully generated stats response. Data points: 25
+[2025-04-23 15:27:12] Stats API request received
+[2025-04-23 15:27:12] Fetching statistics data...
+[2025-04-23 15:27:12] Period: day, Days: 1, Start Date: 2025-04-22 15:27:12, Hourly: Yes
+[2025-04-23 15:27:12] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:27:12] Fetched 7 periods of spending data.
+[2025-04-23 15:27:12] Successfully generated stats response. Data points: 25
+[2025-04-23 15:28:30] Stats API request received
+[2025-04-23 15:28:30] Fetching statistics data...
+[2025-04-23 15:28:30] Period: day, Days: 1, Start Date: 2025-04-22 15:28:30, Hourly: Yes
+[2025-04-23 15:28:30] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:28:30] Fetched 7 periods of spending data.
+[2025-04-23 15:28:30] Successfully generated stats response. Data points: 25
+[2025-04-23 15:28:58] Stats API request received
+[2025-04-23 15:28:58] Fetching statistics data...
+[2025-04-23 15:28:58] Period: day, Days: 1, Start Date: 2025-04-22 15:28:58, Hourly: Yes
+[2025-04-23 15:28:58] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:28:58] Fetched 7 periods of spending data.
+[2025-04-23 15:28:58] Successfully generated stats response. Data points: 25
+[2025-04-23 15:29:04] Stats API request received
+[2025-04-23 15:29:04] Fetching statistics data...
+[2025-04-23 15:29:04] Period: day, Days: 1, Start Date: 2025-04-22 15:29:04, Hourly: Yes
+[2025-04-23 15:29:04] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:29:04] Fetched 7 periods of spending data.
+[2025-04-23 15:29:04] Successfully generated stats response. Data points: 25
+[2025-04-23 15:29:36] Stats API request received
+[2025-04-23 15:29:36] Fetching statistics data...
+[2025-04-23 15:29:36] Period: day, Days: 1, Start Date: 2025-04-22 15:29:36, Hourly: Yes
+[2025-04-23 15:29:36] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:29:36] Fetched 7 periods of spending data.
+[2025-04-23 15:29:36] Successfully generated stats response. Data points: 25
+[2025-04-23 15:31:39] Stats API request received
+[2025-04-23 15:31:39] Fetching statistics data...
+[2025-04-23 15:31:39] Period: day, Days: 1, Start Date: 2025-04-22 15:31:39, Hourly: Yes
+[2025-04-23 15:31:39] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:31:39] Fetched 7 periods of spending data.
+[2025-04-23 15:31:39] Successfully generated stats response. Data points: 25
+[2025-04-23 15:38:22] Stats API request received
+[2025-04-23 15:38:22] Fetching statistics data...
+[2025-04-23 15:38:22] Period: day, Days: 1, Start Date: 2025-04-22 15:38:22, Hourly: Yes
+[2025-04-23 15:38:22] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:38:22] Fetched 6 periods of spending data.
+[2025-04-23 15:38:22] Successfully generated stats response. Data points: 25
+[2025-04-23 15:40:38] Stats API request received
+[2025-04-23 15:40:38] Fetching statistics data...
+[2025-04-23 15:40:38] Period: day, Days: 1, Start Date: 2025-04-22 15:40:38, Hourly: Yes
+[2025-04-23 15:40:38] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:40:38] Fetched 6 periods of spending data.
+[2025-04-23 15:40:38] Successfully generated stats response. Data points: 25
+[2025-04-23 15:40:41] Stats API request received
+[2025-04-23 15:40:41] Fetching statistics data...
+[2025-04-23 15:40:41] Period: day, Days: 1, Start Date: 2025-04-22 15:40:41, Hourly: Yes
+[2025-04-23 15:40:41] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:40:41] Fetched 6 periods of spending data.
+[2025-04-23 15:40:41] Successfully generated stats response. Data points: 25
+[2025-04-23 15:40:45] Stats API request received
+[2025-04-23 15:40:45] Fetching statistics data...
+[2025-04-23 15:40:45] Period: day, Days: 1, Start Date: 2025-04-22 15:40:45, Hourly: Yes
+[2025-04-23 15:40:45] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:40:45] Fetched 6 periods of spending data.
+[2025-04-23 15:40:45] Successfully generated stats response. Data points: 25
+[2025-04-23 15:40:58] Stats API request received
+[2025-04-23 15:40:58] Fetching statistics data...
+[2025-04-23 15:40:58] Period: day, Days: 1, Start Date: 2025-04-22 15:40:58, Hourly: Yes
+[2025-04-23 15:40:58] Fetched 10 periods of earnings/hours data.
+[2025-04-23 15:40:58] Fetched 6 periods of spending data.
+[2025-04-23 15:40:58] Successfully generated stats response. Data points: 25
+[2025-04-23 15:45:54] Stats API request received
+[2025-04-23 15:45:54] Fetching statistics data...
+[2025-04-23 15:45:54] Period: day, Days: 1, Start Date: 2025-04-22 15:45:54, Hourly: Yes
+[2025-04-23 15:45:54] Fetched 11 periods of earnings/hours data.
+[2025-04-23 15:45:54] Fetched 6 periods of spending data.
+[2025-04-23 15:45:54] Successfully generated stats response. Data points: 25
+[2025-04-23 15:46:02] Stats API request received
+[2025-04-23 15:46:02] Fetching statistics data...
+[2025-04-23 15:46:02] Period: day, Days: 1, Start Date: 2025-04-22 15:46:02, Hourly: Yes
+[2025-04-23 15:46:02] Fetched 11 periods of earnings/hours data.
+[2025-04-23 15:46:02] Fetched 6 periods of spending data.
+[2025-04-23 15:46:02] Successfully generated stats response. Data points: 25
+[2025-04-23 15:47:34] Stats API request received
+[2025-04-23 15:47:34] Fetching statistics data...
+[2025-04-23 15:47:34] Period: day, Days: 1, Start Date: 2025-04-22 15:47:34, Hourly: Yes
+[2025-04-23 15:47:34] Fetched 11 periods of earnings/hours data.
+[2025-04-23 15:47:34] Fetched 6 periods of spending data.
+[2025-04-23 15:47:34] Successfully generated stats response. Data points: 25
+[2025-04-23 15:49:28] Stats API request received
+[2025-04-23 15:49:28] Fetching statistics data...
+[2025-04-23 15:49:28] Period: day, Days: 1, Start Date: 2025-04-22 15:49:28, Hourly: Yes
+[2025-04-23 15:49:28] Fetched 11 periods of earnings/hours data.
+[2025-04-23 15:49:28] Fetched 6 periods of spending data.
+[2025-04-23 15:49:28] Successfully generated stats response. Data points: 25
+[2025-04-23 16:05:37] Stats API request received
+[2025-04-23 16:05:37] Fetching statistics data...
+[2025-04-23 16:05:37] Period: day, Days: 1, Start Date: 2025-04-22 16:05:37, Hourly: Yes
+[2025-04-23 16:05:37] Fetched 11 periods of earnings/hours data.
+[2025-04-23 16:05:37] Fetched 6 periods of spending data.
+[2025-04-23 16:05:37] Successfully generated stats response. Data points: 25
+[2025-04-23 16:06:40] Stats API request received
+[2025-04-23 16:06:40] Fetching statistics data...
+[2025-04-23 16:06:40] Period: day, Days: 1, Start Date: 2025-04-22 16:06:40, Hourly: Yes
+[2025-04-23 16:06:40] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:06:40] Fetched 6 periods of spending data.
+[2025-04-23 16:06:40] Successfully generated stats response. Data points: 25
+[2025-04-23 16:07:03] Stats API request received
+[2025-04-23 16:07:03] Fetching statistics data...
+[2025-04-23 16:07:03] Period: day, Days: 1, Start Date: 2025-04-22 16:07:03, Hourly: Yes
+[2025-04-23 16:07:03] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:07:03] Fetched 6 periods of spending data.
+[2025-04-23 16:07:03] Successfully generated stats response. Data points: 25
+[2025-04-23 16:08:44] Stats API request received
+[2025-04-23 16:08:44] Fetching statistics data...
+[2025-04-23 16:08:44] Period: day, Days: 1, Start Date: 2025-04-22 16:08:44, Hourly: Yes
+[2025-04-23 16:08:44] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:08:44] Fetched 6 periods of spending data.
+[2025-04-23 16:08:44] Successfully generated stats response. Data points: 25
+[2025-04-23 16:24:52] Stats API request received
+[2025-04-23 16:24:52] Fetching statistics data...
+[2025-04-23 16:24:52] Period: day, Days: 1, Start Date: 2025-04-22 16:24:52, Hourly: Yes
+[2025-04-23 16:24:52] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:24:52] Fetched 6 periods of spending data.
+[2025-04-23 16:24:52] Successfully generated stats response. Data points: 25
+[2025-04-23 16:25:00] Stats API request received
+[2025-04-23 16:25:00] Fetching statistics data...
+[2025-04-23 16:25:00] Period: day, Days: 1, Start Date: 2025-04-22 16:25:00, Hourly: Yes
+[2025-04-23 16:25:00] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:25:00] Fetched 6 periods of spending data.
+[2025-04-23 16:25:00] Successfully generated stats response. Data points: 25
+[2025-04-23 16:32:36] Stats API request received
+[2025-04-23 16:32:36] Fetching statistics data...
+[2025-04-23 16:32:36] Period: day, Days: 1, Start Date: 2025-04-22 16:32:36, Hourly: Yes
+[2025-04-23 16:32:36] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:32:36] Fetched 6 periods of spending data.
+[2025-04-23 16:32:36] Successfully generated stats response. Data points: 25
+[2025-04-23 16:32:39] Stats API request received
+[2025-04-23 16:32:39] Fetching statistics data...
+[2025-04-23 16:32:39] Period: day, Days: 1, Start Date: 2025-04-22 16:32:39, Hourly: Yes
+[2025-04-23 16:32:39] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:32:39] Fetched 6 periods of spending data.
+[2025-04-23 16:32:39] Successfully generated stats response. Data points: 25
+[2025-04-23 16:36:01] Stats API request received
+[2025-04-23 16:36:01] Fetching statistics data...
+[2025-04-23 16:36:01] Period: day, Days: 1, Start Date: 2025-04-22 16:36:01, Hourly: Yes
+[2025-04-23 16:36:01] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:36:01] Fetched 6 periods of spending data.
+[2025-04-23 16:36:01] Successfully generated stats response. Data points: 25
+[2025-04-23 16:38:54] Stats API request received
+[2025-04-23 16:38:54] Fetching statistics data...
+[2025-04-23 16:38:54] Period: day, Days: 1, Start Date: 2025-04-22 16:38:54, Hourly: Yes
+[2025-04-23 16:38:54] Fetched 12 periods of earnings/hours data.
+[2025-04-23 16:38:54] Fetched 6 periods of spending data.
+[2025-04-23 16:38:54] Successfully generated stats response. Data points: 25
+[2025-04-23 16:49:41] Stats API request received
+[2025-04-23 16:49:41] Fetching statistics data...
+[2025-04-23 16:49:41] Period: day, Days: 1, Start Date: 2025-04-22 16:49:41, Hourly: Yes
+[2025-04-23 16:49:41] Fetched 11 periods of earnings/hours data.
+[2025-04-23 16:49:41] Fetched 5 periods of spending data.
+[2025-04-23 16:49:41] Successfully generated stats response. Data points: 25
+[2025-04-23 17:48:12] Stats API request received
+[2025-04-23 17:48:12] Fetching statistics data...
+[2025-04-23 17:48:12] Period: day, Days: 1, Start Date: 2025-04-22 17:48:12, Hourly: Yes
+[2025-04-23 17:48:12] Fetched 12 periods of earnings/hours data.
+[2025-04-23 17:48:12] Fetched 5 periods of spending data.
+[2025-04-23 17:48:12] Successfully generated stats response. Data points: 25
+[2025-04-23 17:49:27] Stats API request received
+[2025-04-23 17:49:27] Fetching statistics data...
+[2025-04-23 17:49:27] Period: day, Days: 1, Start Date: 2025-04-22 17:49:27, Hourly: Yes
+[2025-04-23 17:49:27] Fetched 12 periods of earnings/hours data.
+[2025-04-23 17:49:27] Fetched 5 periods of spending data.
+[2025-04-23 17:49:27] Successfully generated stats response. Data points: 25
+[2025-04-23 18:49:00] Stats API request received
+[2025-04-23 18:49:00] Fetching statistics data...
+[2025-04-23 18:49:00] Period: day, Days: 1, Start Date: 2025-04-22 18:49:00, Hourly: Yes
+[2025-04-23 18:49:00] Fetched 12 periods of earnings/hours data.
+[2025-04-23 18:49:00] Fetched 5 periods of spending data.
+[2025-04-23 18:49:00] Successfully generated stats response. Data points: 25
+[2025-04-23 18:49:03] Stats API request received
+[2025-04-23 18:49:03] Fetching statistics data...
+[2025-04-23 18:49:03] Period: day, Days: 1, Start Date: 2025-04-22 18:49:03, Hourly: Yes
+[2025-04-23 18:49:03] Fetched 12 periods of earnings/hours data.
+[2025-04-23 18:49:03] Fetched 5 periods of spending data.
+[2025-04-23 18:49:03] Successfully generated stats response. Data points: 25
+[2025-04-23 19:03:11] Stats API request received
+[2025-04-23 19:03:11] Fetching statistics data...
+[2025-04-23 19:03:11] Period: day, Days: 1, Start Date: 2025-04-22 19:03:11, Hourly: Yes
+[2025-04-23 19:03:11] Fetched 13 periods of earnings/hours data.
+[2025-04-23 19:03:11] Fetched 5 periods of spending data.
+[2025-04-23 19:03:11] Successfully generated stats response. Data points: 25
+[2025-04-23 21:18:08] Stats API request received
+[2025-04-23 21:18:08] Fetching statistics data...
+[2025-04-23 21:18:08] Period: day, Days: 1, Start Date: 2025-04-22 21:18:08, Hourly: Yes
+[2025-04-23 21:18:08] Fetched 12 periods of earnings/hours data.
+[2025-04-23 21:18:08] Fetched 4 periods of spending data.
+[2025-04-23 21:18:08] Successfully generated stats response. Data points: 25
+[2025-04-23 21:18:20] Stats API request received
+[2025-04-23 21:18:20] Fetching statistics data...
+[2025-04-23 21:18:20] Period: day, Days: 1, Start Date: 2025-04-22 21:18:20, Hourly: Yes
+[2025-04-23 21:18:20] Fetched 12 periods of earnings/hours data.
+[2025-04-23 21:18:20] Fetched 4 periods of spending data.
+[2025-04-23 21:18:20] Successfully generated stats response. Data points: 25
+[2025-04-23 21:27:50] Stats API request received
+[2025-04-23 21:27:50] Fetching statistics data...
+[2025-04-23 21:27:50] Period: day, Days: 1, Start Date: 2025-04-22 21:27:50, Hourly: Yes
+[2025-04-23 21:27:50] Fetched 12 periods of earnings/hours data.
+[2025-04-23 21:27:50] Fetched 4 periods of spending data.
+[2025-04-23 21:27:50] Successfully generated stats response. Data points: 25
+[2025-04-24 01:03:42] Stats API request received
+[2025-04-24 01:03:42] Fetching statistics data...
+[2025-04-24 01:03:42] Period: day, Days: 1, Start Date: 2025-04-23 01:03:42, Hourly: Yes
+[2025-04-24 01:03:42] Fetched 13 periods of earnings/hours data.
+[2025-04-24 01:03:42] Fetched 3 periods of spending data.
+[2025-04-24 01:03:42] Successfully generated stats response. Data points: 25
+[2025-04-24 01:03:46] Stats API request received
+[2025-04-24 01:03:46] Fetching statistics data...
+[2025-04-24 01:03:46] Period: week, Days: 7, Start Date: 2025-04-18, Hourly: No
+[2025-04-24 01:03:46] Fetched 4 periods of earnings/hours data.
+[2025-04-24 01:03:46] Fetched 3 periods of spending data.
+[2025-04-24 01:03:46] Successfully generated stats response. Data points: 7
+[2025-04-24 01:03:49] Stats API request received
+[2025-04-24 01:03:49] Fetching statistics data...
+[2025-04-24 01:03:49] Period: day, Days: 1, Start Date: 2025-04-23 01:03:49, Hourly: Yes
+[2025-04-24 01:03:49] Fetched 13 periods of earnings/hours data.
+[2025-04-24 01:03:49] Fetched 3 periods of spending data.
+[2025-04-24 01:03:49] Successfully generated stats response. Data points: 25
+[2025-04-24 01:03:59] Stats API request received
+[2025-04-24 01:03:59] Fetching statistics data...
+[2025-04-24 01:03:59] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-24 01:03:59] Fetched 1 periods of earnings/hours data.
+[2025-04-24 01:03:59] Fetched 1 periods of spending data.
+[2025-04-24 01:03:59] Successfully generated stats response. Data points: 12
+[2025-04-24 01:04:02] Stats API request received
+[2025-04-24 01:04:02] Fetching statistics data...
+[2025-04-24 01:04:02] Period: month, Days: 30, Start Date: 2025-03-26, Hourly: No
+[2025-04-24 01:04:02] Fetched 4 periods of earnings/hours data.
+[2025-04-24 01:04:02] Fetched 3 periods of spending data.
+[2025-04-24 01:04:02] Successfully generated stats response. Data points: 30
+[2025-04-24 09:46:28] Stats API request received
+[2025-04-24 09:46:28] Fetching statistics data...
+[2025-04-24 09:46:28] Period: day, Days: 1, Start Date: 2025-04-23 09:46:28, Hourly: Yes
+[2025-04-24 09:46:28] Fetched 13 periods of earnings/hours data.
+[2025-04-24 09:46:28] Fetched 2 periods of spending data.
+[2025-04-24 09:46:28] Successfully generated stats response. Data points: 25
+[2025-04-24 09:46:30] Stats API request received
+[2025-04-24 09:46:30] Fetching statistics data...
+[2025-04-24 09:46:30] Period: day, Days: 1, Start Date: 2025-04-23 09:46:30, Hourly: Yes
+[2025-04-24 09:46:30] Fetched 13 periods of earnings/hours data.
+[2025-04-24 09:46:30] Fetched 2 periods of spending data.
+[2025-04-24 09:46:30] Successfully generated stats response. Data points: 25
+[2025-04-24 15:02:45] Stats API request received
+[2025-04-24 15:02:45] Fetching statistics data...
+[2025-04-24 15:02:45] Period: day, Days: 1, Start Date: 2025-04-23 15:02:45, Hourly: Yes
+[2025-04-24 15:02:45] Fetched 12 periods of earnings/hours data.
+[2025-04-24 15:02:45] Fetched 4 periods of spending data.
+[2025-04-24 15:02:45] Successfully generated stats response. Data points: 25
+[2025-04-24 15:16:08] Stats API request received
+[2025-04-24 15:16:08] Fetching statistics data...
+[2025-04-24 15:16:08] Period: day, Days: 1, Start Date: 2025-04-23 15:16:08, Hourly: Yes
+[2025-04-24 15:16:08] Fetched 12 periods of earnings/hours data.
+[2025-04-24 15:16:08] Fetched 4 periods of spending data.
+[2025-04-24 15:16:08] Successfully generated stats response. Data points: 25
+[2025-04-24 15:16:11] Stats API request received
+[2025-04-24 15:16:11] Fetching statistics data...
+[2025-04-24 15:16:11] Period: day, Days: 1, Start Date: 2025-04-23 15:16:11, Hourly: Yes
+[2025-04-24 15:16:11] Fetched 12 periods of earnings/hours data.
+[2025-04-24 15:16:11] Fetched 4 periods of spending data.
+[2025-04-24 15:16:11] Successfully generated stats response. Data points: 25
+[2025-04-24 15:19:27] Stats API request received
+[2025-04-24 15:19:27] Fetching statistics data...
+[2025-04-24 15:19:27] Period: day, Days: 1, Start Date: 2025-04-23 15:19:27, Hourly: Yes
+[2025-04-24 15:19:27] Fetched 12 periods of earnings/hours data.
+[2025-04-24 15:19:27] Fetched 4 periods of spending data.
+[2025-04-24 15:19:27] Successfully generated stats response. Data points: 25
+[2025-04-24 17:35:20] Stats API request received
+[2025-04-24 17:35:20] Fetching statistics data...
+[2025-04-24 17:35:20] Period: day, Days: 1, Start Date: 2025-04-23 17:35:20, Hourly: Yes
+[2025-04-24 17:35:20] Fetched 11 periods of earnings/hours data.
+[2025-04-24 17:35:20] Fetched 7 periods of spending data.
+[2025-04-24 17:35:20] Successfully generated stats response. Data points: 25
+[2025-04-24 18:09:48] Stats API request received
+[2025-04-24 18:09:48] Fetching statistics data...
+[2025-04-24 18:09:48] Period: day, Days: 1, Start Date: 2025-04-23 18:09:48, Hourly: Yes
+[2025-04-24 18:09:48] Fetched 10 periods of earnings/hours data.
+[2025-04-24 18:09:48] Fetched 8 periods of spending data.
+[2025-04-24 18:09:48] Successfully generated stats response. Data points: 25
+[2025-04-24 18:48:48] Stats API request received
+[2025-04-24 18:48:48] Fetching statistics data...
+[2025-04-24 18:48:48] Period: day, Days: 1, Start Date: 2025-04-23 18:48:48, Hourly: Yes
+[2025-04-24 18:48:48] Fetched 11 periods of earnings/hours data.
+[2025-04-24 18:48:48] Fetched 8 periods of spending data.
+[2025-04-24 18:48:48] Successfully generated stats response. Data points: 25
+[2025-04-24 18:49:26] Stats API request received
+[2025-04-24 18:49:26] Fetching statistics data...
+[2025-04-24 18:49:26] Period: day, Days: 1, Start Date: 2025-04-23 18:49:26, Hourly: Yes
+[2025-04-24 18:49:26] Fetched 11 periods of earnings/hours data.
+[2025-04-24 18:49:26] Fetched 8 periods of spending data.
+[2025-04-24 18:49:26] Successfully generated stats response. Data points: 25
+[2025-04-24 19:05:02] Stats API request received
+[2025-04-24 19:05:02] Fetching statistics data...
+[2025-04-24 19:05:02] Period: day, Days: 1, Start Date: 2025-04-23 19:05:02, Hourly: Yes
+[2025-04-24 19:05:02] Fetched 10 periods of earnings/hours data.
+[2025-04-24 19:05:02] Fetched 9 periods of spending data.
+[2025-04-24 19:05:02] Successfully generated stats response. Data points: 25
+[2025-04-24 19:05:04] Stats API request received
+[2025-04-24 19:05:04] Fetching statistics data...
+[2025-04-24 19:05:04] Period: week, Days: 7, Start Date: 2025-04-18, Hourly: No
+[2025-04-24 19:05:04] Fetched 4 periods of earnings/hours data.
+[2025-04-24 19:05:04] Fetched 4 periods of spending data.
+[2025-04-24 19:05:04] Successfully generated stats response. Data points: 7
+[2025-04-24 19:05:08] Stats API request received
+[2025-04-24 19:05:08] Fetching statistics data...
+[2025-04-24 19:05:08] Period: month, Days: 30, Start Date: 2025-03-26, Hourly: No
+[2025-04-24 19:05:08] Fetched 4 periods of earnings/hours data.
+[2025-04-24 19:05:08] Fetched 4 periods of spending data.
+[2025-04-24 19:05:08] Successfully generated stats response. Data points: 30
+[2025-04-24 19:05:09] Stats API request received
+[2025-04-24 19:05:09] Fetching statistics data...
+[2025-04-24 19:05:09] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-24 19:05:09] Fetched 1 periods of earnings/hours data.
+[2025-04-24 19:05:09] Fetched 1 periods of spending data.
+[2025-04-24 19:05:09] Successfully generated stats response. Data points: 12
+[2025-04-24 19:05:13] Stats API request received
+[2025-04-24 19:05:13] Fetching statistics data...
+[2025-04-24 19:05:13] Period: day, Days: 1, Start Date: 2025-04-23 19:05:13, Hourly: Yes
+[2025-04-24 19:05:13] Fetched 10 periods of earnings/hours data.
+[2025-04-24 19:05:13] Fetched 9 periods of spending data.
+[2025-04-24 19:05:13] Successfully generated stats response. Data points: 25
+[2025-04-24 20:14:35] Stats API request received
+[2025-04-24 20:14:35] Fetching statistics data...
+[2025-04-24 20:14:35] Period: day, Days: 1, Start Date: 2025-04-23 20:14:35, Hourly: Yes
+[2025-04-24 20:14:35] Fetched 11 periods of earnings/hours data.
+[2025-04-24 20:14:35] Fetched 9 periods of spending data.
+[2025-04-24 20:14:35] Successfully generated stats response. Data points: 25
+[2025-04-24 20:21:01] Stats API request received
+[2025-04-24 20:21:01] Fetching statistics data...
+[2025-04-24 20:21:01] Period: day, Days: 1, Start Date: 2025-04-23 20:21:01, Hourly: Yes
+[2025-04-24 20:21:01] Fetched 11 periods of earnings/hours data.
+[2025-04-24 20:21:01] Fetched 9 periods of spending data.
+[2025-04-24 20:21:01] Successfully generated stats response. Data points: 25
+[2025-04-24 21:13:41] Stats API request received
+[2025-04-24 21:13:41] Fetching statistics data...
+[2025-04-24 21:13:41] Period: day, Days: 1, Start Date: 2025-04-23 21:13:41, Hourly: Yes
+[2025-04-24 21:13:41] Fetched 12 periods of earnings/hours data.
+[2025-04-24 21:13:41] Fetched 10 periods of spending data.
+[2025-04-24 21:13:41] Successfully generated stats response. Data points: 25
+[2025-04-24 21:13:44] Stats API request received
+[2025-04-24 21:13:44] Fetching statistics data...
+[2025-04-24 21:13:44] Period: week, Days: 7, Start Date: 2025-04-18, Hourly: No
+[2025-04-24 21:13:44] Fetched 4 periods of earnings/hours data.
+[2025-04-24 21:13:44] Fetched 4 periods of spending data.
+[2025-04-24 21:13:44] Successfully generated stats response. Data points: 7
+[2025-04-24 21:13:45] Stats API request received
+[2025-04-24 21:13:45] Fetching statistics data...
+[2025-04-24 21:13:45] Period: day, Days: 1, Start Date: 2025-04-23 21:13:45, Hourly: Yes
+[2025-04-24 21:13:45] Fetched 12 periods of earnings/hours data.
+[2025-04-24 21:13:45] Fetched 10 periods of spending data.
+[2025-04-24 21:13:45] Successfully generated stats response. Data points: 25
+[2025-04-24 21:13:46] Stats API request received
+[2025-04-24 21:13:46] Fetching statistics data...
+[2025-04-24 21:13:46] Period: week, Days: 7, Start Date: 2025-04-18, Hourly: No
+[2025-04-24 21:13:46] Fetched 4 periods of earnings/hours data.
+[2025-04-24 21:13:46] Fetched 4 periods of spending data.
+[2025-04-24 21:13:46] Successfully generated stats response. Data points: 7
+[2025-04-24 21:13:46] Stats API request received
+[2025-04-24 21:13:46] Fetching statistics data...
+[2025-04-24 21:13:46] Period: day, Days: 1, Start Date: 2025-04-23 21:13:46, Hourly: Yes
+[2025-04-24 21:13:46] Fetched 12 periods of earnings/hours data.
+[2025-04-24 21:13:46] Fetched 10 periods of spending data.
+[2025-04-24 21:13:46] Successfully generated stats response. Data points: 25
+[2025-04-24 21:48:41] Stats API request received
+[2025-04-24 21:48:41] Fetching statistics data...
+[2025-04-24 21:48:41] Period: day, Days: 1, Start Date: 2025-04-23 21:48:41, Hourly: Yes
+[2025-04-24 21:48:41] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:48:41] Fetched 11 periods of spending data.
+[2025-04-24 21:48:41] Successfully generated stats response. Data points: 25
+[2025-04-24 21:49:21] Stats API request received
+[2025-04-24 21:49:21] Fetching statistics data...
+[2025-04-24 21:49:21] Period: day, Days: 1, Start Date: 2025-04-23 21:49:21, Hourly: Yes
+[2025-04-24 21:49:21] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:49:21] Fetched 11 periods of spending data.
+[2025-04-24 21:49:21] Successfully generated stats response. Data points: 25
+[2025-04-24 21:50:53] Stats API request received
+[2025-04-24 21:50:53] Fetching statistics data...
+[2025-04-24 21:50:53] Period: day, Days: 1, Start Date: 2025-04-23 21:50:53, Hourly: Yes
+[2025-04-24 21:50:53] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:50:53] Fetched 11 periods of spending data.
+[2025-04-24 21:50:53] Successfully generated stats response. Data points: 25
+[2025-04-24 21:51:16] Stats API request received
+[2025-04-24 21:51:16] Fetching statistics data...
+[2025-04-24 21:51:16] Period: day, Days: 1, Start Date: 2025-04-23 21:51:16, Hourly: Yes
+[2025-04-24 21:51:16] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:51:16] Fetched 11 periods of spending data.
+[2025-04-24 21:51:16] Successfully generated stats response. Data points: 25
+[2025-04-24 21:51:51] Stats API request received
+[2025-04-24 21:51:51] Fetching statistics data...
+[2025-04-24 21:51:51] Period: day, Days: 1, Start Date: 2025-04-23 21:51:51, Hourly: Yes
+[2025-04-24 21:51:51] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:51:51] Fetched 11 periods of spending data.
+[2025-04-24 21:51:51] Successfully generated stats response. Data points: 25
+[2025-04-24 21:53:15] Stats API request received
+[2025-04-24 21:53:15] Fetching statistics data...
+[2025-04-24 21:53:15] Period: day, Days: 1, Start Date: 2025-04-23 21:53:15, Hourly: Yes
+[2025-04-24 21:53:15] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:53:15] Fetched 11 periods of spending data.
+[2025-04-24 21:53:15] Successfully generated stats response. Data points: 25
+[2025-04-24 21:53:17] Stats API request received
+[2025-04-24 21:53:17] Fetching statistics data...
+[2025-04-24 21:53:17] Period: day, Days: 1, Start Date: 2025-04-23 21:53:17, Hourly: Yes
+[2025-04-24 21:53:17] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:53:17] Fetched 11 periods of spending data.
+[2025-04-24 21:53:17] Successfully generated stats response. Data points: 25
+[2025-04-24 21:53:40] Stats API request received
+[2025-04-24 21:53:40] Fetching statistics data...
+[2025-04-24 21:53:40] Period: day, Days: 1, Start Date: 2025-04-23 21:53:40, Hourly: Yes
+[2025-04-24 21:53:40] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:53:40] Fetched 11 periods of spending data.
+[2025-04-24 21:53:40] Successfully generated stats response. Data points: 25
+[2025-04-24 21:57:12] Stats API request received
+[2025-04-24 21:57:12] Fetching statistics data...
+[2025-04-24 21:57:12] Period: day, Days: 1, Start Date: 2025-04-23 21:57:12, Hourly: Yes
+[2025-04-24 21:57:12] Fetched 11 periods of earnings/hours data.
+[2025-04-24 21:57:12] Fetched 11 periods of spending data.
+[2025-04-24 21:57:12] Successfully generated stats response. Data points: 25
+[2025-04-24 22:00:07] Stats API request received
+[2025-04-24 22:00:07] Fetching statistics data...
+[2025-04-24 22:00:07] Period: day, Days: 1, Start Date: 2025-04-23 22:00:07, Hourly: Yes
+[2025-04-24 22:00:07] Fetched 11 periods of earnings/hours data.
+[2025-04-24 22:00:07] Fetched 11 periods of spending data.
+[2025-04-24 22:00:07] Successfully generated stats response. Data points: 25
+[2025-04-24 22:00:09] Stats API request received
+[2025-04-24 22:00:09] Fetching statistics data...
+[2025-04-24 22:00:09] Period: week, Days: 7, Start Date: 2025-04-18, Hourly: No
+[2025-04-24 22:00:09] Fetched 4 periods of earnings/hours data.
+[2025-04-24 22:00:09] Fetched 4 periods of spending data.
+[2025-04-24 22:00:09] Successfully generated stats response. Data points: 7
+[2025-04-24 22:18:16] Stats API request received
+[2025-04-24 22:18:16] Fetching statistics data...
+[2025-04-24 22:18:16] Period: day, Days: 1, Start Date: 2025-04-23 22:18:16, Hourly: Yes
+[2025-04-24 22:18:16] Fetched 11 periods of earnings/hours data.
+[2025-04-24 22:18:16] Fetched 11 periods of spending data.
+[2025-04-24 22:18:16] Successfully generated stats response. Data points: 25
+[2025-04-24 22:22:48] Stats API request received
+[2025-04-24 22:22:48] Fetching statistics data...
+[2025-04-24 22:22:48] Period: day, Days: 1, Start Date: 2025-04-23 22:22:48, Hourly: Yes
+[2025-04-24 22:22:48] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:22:48] Fetched 11 periods of spending data.
+[2025-04-24 22:22:48] Successfully generated stats response. Data points: 25
+[2025-04-24 22:24:08] Stats API request received
+[2025-04-24 22:24:08] Fetching statistics data...
+[2025-04-24 22:24:08] Period: day, Days: 1, Start Date: 2025-04-23 22:24:08, Hourly: Yes
+[2025-04-24 22:24:08] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:24:08] Fetched 11 periods of spending data.
+[2025-04-24 22:24:08] Successfully generated stats response. Data points: 25
+[2025-04-24 22:24:18] Stats API request received
+[2025-04-24 22:24:18] Fetching statistics data...
+[2025-04-24 22:24:18] Period: day, Days: 1, Start Date: 2025-04-23 22:24:18, Hourly: Yes
+[2025-04-24 22:24:18] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:24:18] Fetched 11 periods of spending data.
+[2025-04-24 22:24:18] Successfully generated stats response. Data points: 25
+[2025-04-24 22:29:48] Stats API request received
+[2025-04-24 22:29:48] Fetching statistics data...
+[2025-04-24 22:29:48] Period: day, Days: 1, Start Date: 2025-04-23 22:29:48, Hourly: Yes
+[2025-04-24 22:29:48] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:29:48] Fetched 11 periods of spending data.
+[2025-04-24 22:29:48] Successfully generated stats response. Data points: 25
+[2025-04-24 22:36:37] Stats API request received
+[2025-04-24 22:36:37] Fetching statistics data...
+[2025-04-24 22:36:37] Period: day, Days: 1, Start Date: 2025-04-23 22:36:37, Hourly: Yes
+[2025-04-24 22:36:37] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:36:37] Fetched 12 periods of spending data.
+[2025-04-24 22:36:37] Successfully generated stats response. Data points: 25
+[2025-04-24 22:41:40] Stats API request received
+[2025-04-24 22:41:40] Fetching statistics data...
+[2025-04-24 22:41:40] Period: day, Days: 1, Start Date: 2025-04-23 22:41:40, Hourly: Yes
+[2025-04-24 22:41:40] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:41:40] Fetched 12 periods of spending data.
+[2025-04-24 22:41:40] Successfully generated stats response. Data points: 25
+[2025-04-24 22:43:34] Stats API request received
+[2025-04-24 22:43:34] Fetching statistics data...
+[2025-04-24 22:43:34] Period: day, Days: 1, Start Date: 2025-04-23 22:43:34, Hourly: Yes
+[2025-04-24 22:43:34] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:43:34] Fetched 12 periods of spending data.
+[2025-04-24 22:43:34] Successfully generated stats response. Data points: 25
+[2025-04-24 22:59:13] Stats API request received
+[2025-04-24 22:59:13] Fetching statistics data...
+[2025-04-24 22:59:13] Period: day, Days: 1, Start Date: 2025-04-23 22:59:13, Hourly: Yes
+[2025-04-24 22:59:13] Fetched 12 periods of earnings/hours data.
+[2025-04-24 22:59:13] Fetched 12 periods of spending data.
+[2025-04-24 22:59:13] Successfully generated stats response. Data points: 25
+[2025-04-24 23:48:48] Stats API request received
+[2025-04-24 23:48:48] Fetching statistics data...
+[2025-04-24 23:48:48] Period: day, Days: 1, Start Date: 2025-04-23 23:48:48, Hourly: Yes
+[2025-04-24 23:48:48] Fetched 12 periods of earnings/hours data.
+[2025-04-24 23:48:48] Fetched 12 periods of spending data.
+[2025-04-24 23:48:48] Successfully generated stats response. Data points: 25
+[2025-04-24 23:48:55] Stats API request received
+[2025-04-24 23:48:55] Fetching statistics data...
+[2025-04-24 23:48:55] Period: day, Days: 1, Start Date: 2025-04-23 23:48:55, Hourly: Yes
+[2025-04-24 23:48:55] Fetched 12 periods of earnings/hours data.
+[2025-04-24 23:48:55] Fetched 12 periods of spending data.
+[2025-04-24 23:48:55] Successfully generated stats response. Data points: 25
+[2025-04-24 23:49:08] Stats API request received
+[2025-04-24 23:49:08] Fetching statistics data...
+[2025-04-24 23:49:08] Period: day, Days: 1, Start Date: 2025-04-23 23:49:08, Hourly: Yes
+[2025-04-24 23:49:08] Fetched 12 periods of earnings/hours data.
+[2025-04-24 23:49:08] Fetched 12 periods of spending data.
+[2025-04-24 23:49:08] Successfully generated stats response. Data points: 25
+[2025-04-25 01:05:36] Stats API request received
+[2025-04-25 01:05:36] Fetching statistics data...
+[2025-04-25 01:05:36] Period: day, Days: 1, Start Date: 2025-04-24 01:05:36, Hourly: Yes
+[2025-04-25 01:05:36] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:05:36] Fetched 12 periods of spending data.
+[2025-04-25 01:05:36] Successfully generated stats response. Data points: 24
+[2025-04-25 01:05:41] Stats API request received
+[2025-04-25 01:05:41] Fetching statistics data...
+[2025-04-25 01:05:41] Period: day, Days: 1, Start Date: 2025-04-24 01:05:41, Hourly: Yes
+[2025-04-25 01:05:41] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:05:41] Fetched 12 periods of spending data.
+[2025-04-25 01:05:41] Successfully generated stats response. Data points: 24
+[2025-04-25 01:05:52] Stats API request received
+[2025-04-25 01:05:52] Fetching statistics data...
+[2025-04-25 01:05:52] Period: day, Days: 1, Start Date: 2025-04-24 01:05:52, Hourly: Yes
+[2025-04-25 01:05:52] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:05:52] Fetched 12 periods of spending data.
+[2025-04-25 01:05:52] Successfully generated stats response. Data points: 24
+[2025-04-25 01:06:02] Stats API request received
+[2025-04-25 01:06:02] Fetching statistics data...
+[2025-04-25 01:06:02] Period: day, Days: 1, Start Date: 2025-04-24 01:06:02, Hourly: Yes
+[2025-04-25 01:06:02] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:06:02] Fetched 12 periods of spending data.
+[2025-04-25 01:06:02] Successfully generated stats response. Data points: 24
+[2025-04-25 01:06:17] Stats API request received
+[2025-04-25 01:06:17] Fetching statistics data...
+[2025-04-25 01:06:17] Period: day, Days: 1, Start Date: 2025-04-24 01:06:17, Hourly: Yes
+[2025-04-25 01:06:17] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:06:17] Fetched 12 periods of spending data.
+[2025-04-25 01:06:17] Successfully generated stats response. Data points: 24
+[2025-04-25 01:06:25] Stats API request received
+[2025-04-25 01:06:25] Fetching statistics data...
+[2025-04-25 01:06:25] Period: day, Days: 1, Start Date: 2025-04-24 01:06:25, Hourly: Yes
+[2025-04-25 01:06:25] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:06:25] Fetched 12 periods of spending data.
+[2025-04-25 01:06:25] Successfully generated stats response. Data points: 24
+[2025-04-25 01:09:59] Stats API request received
+[2025-04-25 01:09:59] Fetching statistics data...
+[2025-04-25 01:09:59] Period: day, Days: 1, Start Date: 2025-04-24 01:09:59, Hourly: Yes
+[2025-04-25 01:09:59] Fetched 14 periods of earnings/hours data.
+[2025-04-25 01:09:59] Fetched 12 periods of spending data.
+[2025-04-25 01:09:59] Successfully generated stats response. Data points: 24
+[2025-04-25 11:46:47] Stats API request received
+[2025-04-25 11:46:47] Fetching statistics data...
+[2025-04-25 11:46:47] Period: day, Days: 1, Start Date: 2025-04-24 11:46:47, Hourly: Yes
+[2025-04-25 11:46:47] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:46:47] Fetched 13 periods of spending data.
+[2025-04-25 11:46:47] Successfully generated stats response. Data points: 24
+[2025-04-25 11:46:59] Stats API request received
+[2025-04-25 11:46:59] Fetching statistics data...
+[2025-04-25 11:46:59] Period: day, Days: 1, Start Date: 2025-04-24 11:46:59, Hourly: Yes
+[2025-04-25 11:46:59] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:46:59] Fetched 13 periods of spending data.
+[2025-04-25 11:46:59] Successfully generated stats response. Data points: 24
+[2025-04-25 11:47:10] Stats API request received
+[2025-04-25 11:47:10] Fetching statistics data...
+[2025-04-25 11:47:10] Period: week, Days: 7, Start Date: 2025-04-19, Hourly: No
+[2025-04-25 11:47:10] Fetched 5 periods of earnings/hours data.
+[2025-04-25 11:47:10] Fetched 5 periods of spending data.
+[2025-04-25 11:47:10] Successfully generated stats response. Data points: 7
+[2025-04-25 11:47:15] Stats API request received
+[2025-04-25 11:47:15] Fetching statistics data...
+[2025-04-25 11:47:15] Period: day, Days: 1, Start Date: 2025-04-24 11:47:15, Hourly: Yes
+[2025-04-25 11:47:15] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:47:15] Fetched 13 periods of spending data.
+[2025-04-25 11:47:15] Successfully generated stats response. Data points: 24
+[2025-04-25 11:47:44] Stats API request received
+[2025-04-25 11:47:44] Fetching statistics data...
+[2025-04-25 11:47:44] Period: day, Days: 1, Start Date: 2025-04-24 11:47:44, Hourly: Yes
+[2025-04-25 11:47:44] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:47:44] Fetched 13 periods of spending data.
+[2025-04-25 11:47:44] Successfully generated stats response. Data points: 24
+[2025-04-25 11:48:01] Stats API request received
+[2025-04-25 11:48:01] Fetching statistics data...
+[2025-04-25 11:48:01] Period: day, Days: 1, Start Date: 2025-04-24 11:48:01, Hourly: Yes
+[2025-04-25 11:48:01] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:48:01] Fetched 13 periods of spending data.
+[2025-04-25 11:48:01] Successfully generated stats response. Data points: 24
+[2025-04-25 11:51:08] Stats API request received
+[2025-04-25 11:51:08] Fetching statistics data...
+[2025-04-25 11:51:08] Period: day, Days: 1, Start Date: 2025-04-24 11:51:08, Hourly: Yes
+[2025-04-25 11:51:08] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:51:08] Fetched 13 periods of spending data.
+[2025-04-25 11:51:08] Successfully generated stats response. Data points: 24
+[2025-04-25 11:51:32] Stats API request received
+[2025-04-25 11:51:32] Fetching statistics data...
+[2025-04-25 11:51:32] Period: day, Days: 1, Start Date: 2025-04-24 11:51:32, Hourly: Yes
+[2025-04-25 11:51:32] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:51:32] Fetched 13 periods of spending data.
+[2025-04-25 11:51:32] Successfully generated stats response. Data points: 24
+[2025-04-25 11:52:23] Stats API request received
+[2025-04-25 11:52:23] Fetching statistics data...
+[2025-04-25 11:52:23] Period: day, Days: 1, Start Date: 2025-04-24 11:52:23, Hourly: Yes
+[2025-04-25 11:52:23] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:52:23] Fetched 13 periods of spending data.
+[2025-04-25 11:52:23] Successfully generated stats response. Data points: 24
+[2025-04-25 11:54:36] Stats API request received
+[2025-04-25 11:54:36] Fetching statistics data...
+[2025-04-25 11:54:36] Period: day, Days: 1, Start Date: 2025-04-24 11:54:36, Hourly: Yes
+[2025-04-25 11:54:36] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:54:36] Fetched 13 periods of spending data.
+[2025-04-25 11:54:36] Successfully generated stats response. Data points: 24
+[2025-04-25 11:57:17] Stats API request received
+[2025-04-25 11:57:17] Fetching statistics data...
+[2025-04-25 11:57:17] Period: day, Days: 1, Start Date: 2025-04-24 11:57:17, Hourly: Yes
+[2025-04-25 11:57:17] Fetched 10 periods of earnings/hours data.
+[2025-04-25 11:57:17] Fetched 13 periods of spending data.
+[2025-04-25 11:57:17] Successfully generated stats response. Data points: 24
+[2025-04-25 12:09:38] Stats API request received
+[2025-04-25 12:09:38] Fetching statistics data...
+[2025-04-25 12:09:38] Period: day, Days: 1, Start Date: 2025-04-24 12:09:38, Hourly: Yes
+[2025-04-25 12:09:38] Fetched 10 periods of earnings/hours data.
+[2025-04-25 12:09:38] Fetched 12 periods of spending data.
+[2025-04-25 12:09:38] Successfully generated stats response. Data points: 24
+[2025-04-25 12:09:45] Stats API request received
+[2025-04-25 12:09:45] Fetching statistics data...
+[2025-04-25 12:09:45] Period: day, Days: 1, Start Date: 2025-04-24 12:09:45, Hourly: Yes
+[2025-04-25 12:09:45] Fetched 10 periods of earnings/hours data.
+[2025-04-25 12:09:45] Fetched 12 periods of spending data.
+[2025-04-25 12:09:45] Successfully generated stats response. Data points: 24
+[2025-04-25 12:13:41] Stats API request received
+[2025-04-25 12:13:41] Fetching statistics data...
+[2025-04-25 12:13:41] Period: day, Days: 1, Start Date: 2025-04-24 12:13:41, Hourly: Yes
+[2025-04-25 12:13:41] Fetched 10 periods of earnings/hours data.
+[2025-04-25 12:13:41] Fetched 12 periods of spending data.
+[2025-04-25 12:13:41] Successfully generated stats response. Data points: 24
+[2025-04-25 12:22:39] Stats API request received
+[2025-04-25 12:22:39] Fetching statistics data...
+[2025-04-25 12:22:39] Period: day, Days: 1, Start Date: 2025-04-24 12:22:39, Hourly: Yes
+[2025-04-25 12:22:39] Fetched 10 periods of earnings/hours data.
+[2025-04-25 12:22:39] Fetched 13 periods of spending data.
+[2025-04-25 12:22:39] Successfully generated stats response. Data points: 24
+[2025-04-25 15:32:05] Stats API request received
+[2025-04-25 15:32:05] Fetching statistics data...
+[2025-04-25 15:32:05] Period: day, Days: 1, Start Date: 2025-04-24 15:32:05, Hourly: Yes
+[2025-04-25 15:32:05] Fetched 11 periods of earnings/hours data.
+[2025-04-25 15:32:05] Fetched 14 periods of spending data.
+[2025-04-25 15:32:05] Successfully generated stats response. Data points: 24
+[2025-04-25 15:37:17] Stats API request received
+[2025-04-25 15:37:17] Fetching statistics data...
+[2025-04-25 15:37:17] Period: day, Days: 1, Start Date: 2025-04-24 15:37:17, Hourly: Yes
+[2025-04-25 15:37:17] Fetched 12 periods of earnings/hours data.
+[2025-04-25 15:37:17] Fetched 14 periods of spending data.
+[2025-04-25 15:37:17] Successfully generated stats response. Data points: 24
+[2025-04-25 15:39:01] Stats API request received
+[2025-04-25 15:39:01] Fetching statistics data...
+[2025-04-25 15:39:01] Period: day, Days: 1, Start Date: 2025-04-24 15:39:01, Hourly: Yes
+[2025-04-25 15:39:01] Fetched 12 periods of earnings/hours data.
+[2025-04-25 15:39:01] Fetched 14 periods of spending data.
+[2025-04-25 15:39:01] Successfully generated stats response. Data points: 24
+[2025-04-25 15:43:17] Stats API request received
+[2025-04-25 15:43:17] Fetching statistics data...
+[2025-04-25 15:43:17] Period: day, Days: 1, Start Date: 2025-04-24 15:43:17, Hourly: Yes
+[2025-04-25 15:43:17] Fetched 12 periods of earnings/hours data.
+[2025-04-25 15:43:17] Fetched 14 periods of spending data.
+[2025-04-25 15:43:17] Successfully generated stats response. Data points: 24
+[2025-04-28 00:00:04] Stats API request received
+[2025-04-28 00:00:04] Fetching statistics data...
+[2025-04-28 00:00:04] Period: day, Days: 1, Start Date: 2025-04-27 00:00:04, Hourly: Yes
+[2025-04-28 00:00:04] Fetched 6 periods of earnings/hours data.
+[2025-04-28 00:00:04] Fetched 13 periods of spending data.
+[2025-04-28 00:00:04] Successfully generated stats response. Data points: 25
+[2025-04-28 00:00:09] Stats API request received
+[2025-04-28 00:00:09] Fetching statistics data...
+[2025-04-28 00:00:09] Period: week, Days: 7, Start Date: 2025-04-22, Hourly: No
+[2025-04-28 00:00:09] Fetched 6 periods of earnings/hours data.
+[2025-04-28 00:00:09] Fetched 6 periods of spending data.
+[2025-04-28 00:00:09] Successfully generated stats response. Data points: 6
+[2025-04-28 00:00:22] Stats API request received
+[2025-04-28 00:00:22] Fetching statistics data...
+[2025-04-28 00:00:22] Period: day, Days: 1, Start Date: 2025-04-27 00:00:22, Hourly: Yes
+[2025-04-28 00:00:22] Fetched 6 periods of earnings/hours data.
+[2025-04-28 00:00:22] Fetched 13 periods of spending data.
+[2025-04-28 00:00:22] Successfully generated stats response. Data points: 25
+[2025-04-28 00:00:27] Stats API request received
+[2025-04-28 00:00:27] Fetching statistics data...
+[2025-04-28 00:00:27] Period: month, Days: 30, Start Date: 2025-03-30, Hourly: No
+[2025-04-28 00:00:27] Fetched 7 periods of earnings/hours data.
+[2025-04-28 00:00:27] Fetched 7 periods of spending data.
+[2025-04-28 00:00:27] Successfully generated stats response. Data points: 29
+[2025-04-28 00:00:30] Stats API request received
+[2025-04-28 00:00:30] Fetching statistics data...
+[2025-04-28 00:00:30] Period: year_monthly, Days: 365, Start Date: 2024-05-01, Hourly: No
+[2025-04-28 00:00:30] Fetched 1 periods of earnings/hours data.
+[2025-04-28 00:00:30] Fetched 1 periods of spending data.
+[2025-04-28 00:00:30] Successfully generated stats response. Data points: 12
+[2025-04-28 00:00:33] Stats API request received
+[2025-04-28 00:00:33] Fetching statistics data...
+[2025-04-28 00:00:33] Period: day, Days: 1, Start Date: 2025-04-27 00:00:33, Hourly: Yes
+[2025-04-28 00:00:33] Fetched 6 periods of earnings/hours data.
+[2025-04-28 00:00:33] Fetched 13 periods of spending data.
+[2025-04-28 00:00:33] Successfully generated stats response. Data points: 25
+[2025-05-05 20:28:59] Stats API request received
+[2025-05-05 20:28:59] Fetching statistics data...
+[2025-05-05 20:28:59] Period: day, Days: 1, Start Date: 2025-05-04 20:28:59, Hourly: Yes
+[2025-05-05 20:28:59] Fetched 4 periods of earnings/hours data.
+[2025-05-05 20:28:59] Fetched 12 periods of spending data.
+[2025-05-05 20:28:59] Successfully generated stats response. Data points: 25
+[2025-05-05 20:29:03] Stats API request received
+[2025-05-05 20:29:03] Fetching statistics data...
+[2025-05-05 20:29:03] Period: week, Days: 7, Start Date: 2025-04-29, Hourly: No
+[2025-05-05 20:29:03] Fetched 7 periods of earnings/hours data.
+[2025-05-05 20:29:03] Fetched 7 periods of spending data.
+[2025-05-05 20:29:03] Successfully generated stats response. Data points: 7
+[2025-05-05 20:29:07] Stats API request received
+[2025-05-05 20:29:07] Fetching statistics data...
+[2025-05-05 20:29:07] Period: month, Days: 30, Start Date: 2025-04-06, Hourly: No
+[2025-05-05 20:29:07] Fetched 15 periods of earnings/hours data.
+[2025-05-05 20:29:07] Fetched 15 periods of spending data.
+[2025-05-05 20:29:07] Successfully generated stats response. Data points: 30
+[2025-05-11 17:44:22] Stats API request received
+[2025-05-11 17:44:22] Fetching statistics data...
+[2025-05-11 17:44:22] Period: day, Days: 1, Start Date: 2025-05-10 17:44:22, Hourly: Yes
+[2025-05-11 17:44:22] Fetched 5 periods of earnings/hours data.
+[2025-05-11 17:44:22] Fetched 7 periods of spending data.
+[2025-05-11 17:44:22] Successfully generated stats response. Data points: 25
+[2025-05-11 17:44:25] Stats API request received
+[2025-05-11 17:44:25] Fetching statistics data...
+[2025-05-11 17:44:25] Period: week, Days: 7, Start Date: 2025-05-05, Hourly: No
+[2025-05-11 17:44:25] Fetched 7 periods of earnings/hours data.
+[2025-05-11 17:44:25] Fetched 7 periods of spending data.
+[2025-05-11 17:44:25] Successfully generated stats response. Data points: 7
+[2025-05-11 17:44:28] Stats API request received
+[2025-05-11 17:44:28] Fetching statistics data...
+[2025-05-11 17:44:28] Period: day, Days: 1, Start Date: 2025-05-10 17:44:28, Hourly: Yes
+[2025-05-11 17:44:28] Fetched 5 periods of earnings/hours data.
+[2025-05-11 17:44:28] Fetched 7 periods of spending data.
+[2025-05-11 17:44:28] Successfully generated stats response. Data points: 25
+[2025-05-16 00:58:53] Stats API request received
+[2025-05-16 00:58:53] Fetching statistics data...
+[2025-05-16 00:58:53] Period: day, Days: 1, Start Date: 2025-05-15 00:58:53, Hourly: Yes
+[2025-05-16 00:58:53] Fetched 4 periods of earnings/hours data.
+[2025-05-16 00:58:53] Fetched 9 periods of spending data.
+[2025-05-16 00:58:53] Successfully generated stats response. Data points: 25
+[2025-05-21 11:30:30] Stats API request received
+[2025-05-21 11:30:30] Fetching statistics data...
+[2025-05-21 11:30:30] Period: day, Days: 1, Start Date: 2025-05-20 11:30:30, Hourly: Yes
+[2025-05-21 11:30:30] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:30:30] Fetched 4 periods of spending data.
+[2025-05-21 11:30:30] Successfully generated stats response. Data points: 25
+[2025-05-21 11:30:35] Stats API request received
+[2025-05-21 11:30:35] Fetching statistics data...
+[2025-05-21 11:30:35] Period: day, Days: 1, Start Date: 2025-05-20 11:30:35, Hourly: Yes
+[2025-05-21 11:30:35] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:30:35] Fetched 4 periods of spending data.
+[2025-05-21 11:30:35] Successfully generated stats response. Data points: 25
+[2025-05-21 11:30:39] Stats API request received
+[2025-05-21 11:30:39] Fetching statistics data...
+[2025-05-21 11:30:39] Period: day, Days: 1, Start Date: 2025-05-20 11:30:39, Hourly: Yes
+[2025-05-21 11:30:39] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:30:39] Fetched 4 periods of spending data.
+[2025-05-21 11:30:39] Successfully generated stats response. Data points: 25
+[2025-05-21 11:30:42] Stats API request received
+[2025-05-21 11:30:42] Fetching statistics data...
+[2025-05-21 11:30:42] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 11:30:42] Fetched 7 periods of earnings/hours data.
+[2025-05-21 11:30:42] Fetched 7 periods of spending data.
+[2025-05-21 11:30:42] Successfully generated stats response. Data points: 7
+[2025-05-21 11:30:44] Stats API request received
+[2025-05-21 11:30:44] Fetching statistics data...
+[2025-05-21 11:30:44] Period: day, Days: 1, Start Date: 2025-05-20 11:30:44, Hourly: Yes
+[2025-05-21 11:30:44] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:30:44] Fetched 4 periods of spending data.
+[2025-05-21 11:30:44] Successfully generated stats response. Data points: 25
+[2025-05-21 11:30:47] Stats API request received
+[2025-05-21 11:30:47] Fetching statistics data...
+[2025-05-21 11:30:47] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 11:30:47] Fetched 30 periods of earnings/hours data.
+[2025-05-21 11:30:47] Fetched 30 periods of spending data.
+[2025-05-21 11:30:47] Successfully generated stats response. Data points: 30
+[2025-05-21 11:30:50] Stats API request received
+[2025-05-21 11:30:50] Fetching statistics data...
+[2025-05-21 11:30:50] Period: day, Days: 1, Start Date: 2025-05-20 11:30:50, Hourly: Yes
+[2025-05-21 11:30:50] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:30:50] Fetched 4 periods of spending data.
+[2025-05-21 11:30:50] Successfully generated stats response. Data points: 25
+[2025-05-21 11:31:02] Stats API request received
+[2025-05-21 11:31:02] Fetching statistics data...
+[2025-05-21 11:31:02] Period: day, Days: 1, Start Date: 2025-05-20 11:31:02, Hourly: Yes
+[2025-05-21 11:31:02] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:31:02] Fetched 4 periods of spending data.
+[2025-05-21 11:31:02] Successfully generated stats response. Data points: 25
+[2025-05-21 11:34:30] Stats API request received
+[2025-05-21 11:34:30] Fetching statistics data...
+[2025-05-21 11:34:30] Period: day, Days: 1, Start Date: 2025-05-20 11:34:30, Hourly: Yes
+[2025-05-21 11:34:30] Fetched 10 periods of earnings/hours data.
+[2025-05-21 11:34:30] Fetched 4 periods of spending data.
+[2025-05-21 11:34:30] Successfully generated stats response. Data points: 25
+[2025-05-21 11:34:31] Stats API request received
+[2025-05-21 11:34:31] Fetching statistics data...
+[2025-05-21 11:34:31] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 11:34:31] Fetched 7 periods of earnings/hours data.
+[2025-05-21 11:34:31] Fetched 7 periods of spending data.
+[2025-05-21 11:34:31] Successfully generated stats response. Data points: 7
+[2025-05-21 11:34:32] Stats API request received
+[2025-05-21 11:34:32] Fetching statistics data...
+[2025-05-21 11:34:32] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 11:34:32] Fetched 30 periods of earnings/hours data.
+[2025-05-21 11:34:32] Fetched 30 periods of spending data.
+[2025-05-21 11:34:32] Successfully generated stats response. Data points: 30
+[2025-05-21 11:34:33] Stats API request received
+[2025-05-21 11:34:33] Fetching statistics data...
+[2025-05-21 11:34:33] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 11:34:33] Fetched 2 periods of earnings/hours data.
+[2025-05-21 11:34:33] Fetched 2 periods of spending data.
+[2025-05-21 11:34:33] Successfully generated stats response. Data points: 12
+[2025-05-21 11:34:38] Stats API request received
+[2025-05-21 11:34:38] Fetching statistics data...
+[2025-05-21 11:34:38] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 11:34:38] Fetched 30 periods of earnings/hours data.
+[2025-05-21 11:34:38] Fetched 30 periods of spending data.
+[2025-05-21 11:34:38] Successfully generated stats response. Data points: 30
+[2025-05-21 14:46:12] Stats API request received
+[2025-05-21 14:46:12] Fetching statistics data...
+[2025-05-21 14:46:12] Period: day, Days: 1, Start Date: 2025-05-20 14:46:12, Hourly: Yes
+[2025-05-21 14:46:12] Fetched 11 periods of earnings/hours data.
+[2025-05-21 14:46:12] Fetched 6 periods of spending data.
+[2025-05-21 14:46:12] Successfully generated stats response. Data points: 25
+[2025-05-21 14:49:39] Stats API request received
+[2025-05-21 14:49:39] Fetching statistics data...
+[2025-05-21 14:49:39] Period: day, Days: 1, Start Date: 2025-05-20 14:49:39, Hourly: Yes
+[2025-05-21 14:49:39] Fetched 11 periods of earnings/hours data.
+[2025-05-21 14:49:39] Fetched 6 periods of spending data.
+[2025-05-21 14:49:39] Successfully generated stats response. Data points: 25
+[2025-05-21 14:49:46] Stats API request received
+[2025-05-21 14:49:46] Fetching statistics data...
+[2025-05-21 14:49:46] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 14:49:46] Fetched 7 periods of earnings/hours data.
+[2025-05-21 14:49:46] Fetched 7 periods of spending data.
+[2025-05-21 14:49:46] Successfully generated stats response. Data points: 7
+[2025-05-21 14:49:47] Stats API request received
+[2025-05-21 14:49:47] Fetching statistics data...
+[2025-05-21 14:49:47] Period: day, Days: 1, Start Date: 2025-05-20 14:49:47, Hourly: Yes
+[2025-05-21 14:49:47] Fetched 11 periods of earnings/hours data.
+[2025-05-21 14:49:47] Fetched 6 periods of spending data.
+[2025-05-21 14:49:47] Successfully generated stats response. Data points: 25
+[2025-05-21 14:51:00] Stats API request received
+[2025-05-21 14:51:00] Fetching statistics data...
+[2025-05-21 14:51:00] Period: day, Days: 1, Start Date: 2025-05-20 14:51:00, Hourly: Yes
+[2025-05-21 14:51:00] Fetched 11 periods of earnings/hours data.
+[2025-05-21 14:51:00] Fetched 6 periods of spending data.
+[2025-05-21 14:51:00] Successfully generated stats response. Data points: 25
+[2025-05-21 15:00:47] Stats API request received
+[2025-05-21 15:00:47] Fetching statistics data...
+[2025-05-21 15:00:47] Period: day, Days: 1, Start Date: 2025-05-20 15:00:47, Hourly: Yes
+[2025-05-21 15:00:47] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:00:47] Fetched 6 periods of spending data.
+[2025-05-21 15:00:47] Successfully generated stats response. Data points: 25
+[2025-05-21 15:05:05] Stats API request received
+[2025-05-21 15:05:05] Fetching statistics data...
+[2025-05-21 15:05:05] Period: day, Days: 1, Start Date: 2025-05-20 15:05:05, Hourly: Yes
+[2025-05-21 15:05:05] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:05:05] Fetched 7 periods of spending data.
+[2025-05-21 15:05:05] Successfully generated stats response. Data points: 25
+[2025-05-21 15:05:21] Stats API request received
+[2025-05-21 15:05:21] Fetching statistics data...
+[2025-05-21 15:05:21] Period: day, Days: 1, Start Date: 2025-05-20 15:05:21, Hourly: Yes
+[2025-05-21 15:05:21] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:05:21] Fetched 7 periods of spending data.
+[2025-05-21 15:05:21] Successfully generated stats response. Data points: 25
+[2025-05-21 15:05:38] Stats API request received
+[2025-05-21 15:05:38] Fetching statistics data...
+[2025-05-21 15:05:38] Period: day, Days: 1, Start Date: 2025-05-20 15:05:38, Hourly: Yes
+[2025-05-21 15:05:38] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:05:38] Fetched 7 periods of spending data.
+[2025-05-21 15:05:38] Successfully generated stats response. Data points: 25
+[2025-05-21 15:05:43] Stats API request received
+[2025-05-21 15:05:43] Fetching statistics data...
+[2025-05-21 15:05:43] Period: day, Days: 1, Start Date: 2025-05-20 15:05:43, Hourly: Yes
+[2025-05-21 15:05:43] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:05:43] Fetched 7 periods of spending data.
+[2025-05-21 15:05:43] Successfully generated stats response. Data points: 25
+[2025-05-21 15:08:58] Stats API request received
+[2025-05-21 15:08:58] Fetching statistics data...
+[2025-05-21 15:08:58] Period: day, Days: 1, Start Date: 2025-05-20 15:08:58, Hourly: Yes
+[2025-05-21 15:08:58] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:08:58] Fetched 7 periods of spending data.
+[2025-05-21 15:08:58] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:08:58] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:25] Stats API request received
+[2025-05-21 15:09:25] Fetching statistics data...
+[2025-05-21 15:09:25] Period: day, Days: 1, Start Date: 2025-05-20 15:09:25, Hourly: Yes
+[2025-05-21 15:09:25] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:25] Fetched 7 periods of spending data.
+[2025-05-21 15:09:25] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:25] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:27] Stats API request received
+[2025-05-21 15:09:27] Fetching statistics data...
+[2025-05-21 15:09:27] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:09:27] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:09:27] Fetched 7 periods of spending data.
+[2025-05-21 15:09:27] Hours calculation: total_hours=177.485, active_days=0, effective_days=7, avg_hours=25.355
+[2025-05-21 15:09:27] Successfully generated stats response. Data points: 7
+[2025-05-21 15:09:28] Stats API request received
+[2025-05-21 15:09:28] Fetching statistics data...
+[2025-05-21 15:09:28] Period: day, Days: 1, Start Date: 2025-05-20 15:09:28, Hourly: Yes
+[2025-05-21 15:09:28] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:28] Fetched 7 periods of spending data.
+[2025-05-21 15:09:28] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:28] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:29] Stats API request received
+[2025-05-21 15:09:29] Fetching statistics data...
+[2025-05-21 15:09:29] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:09:29] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:09:29] Fetched 30 periods of spending data.
+[2025-05-21 15:09:29] Hours calculation: total_hours=645.27, active_days=0, effective_days=30, avg_hours=21.509
+[2025-05-21 15:09:29] Successfully generated stats response. Data points: 30
+[2025-05-21 15:09:30] Stats API request received
+[2025-05-21 15:09:30] Fetching statistics data...
+[2025-05-21 15:09:30] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:09:30] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:09:30] Fetched 2 periods of spending data.
+[2025-05-21 15:09:30] Hours calculation: total_hours=650.7442, active_days=0, effective_days=365, avg_hours=1.7828608219178
+[2025-05-21 15:09:30] Successfully generated stats response. Data points: 12
+[2025-05-21 15:09:34] Stats API request received
+[2025-05-21 15:09:34] Fetching statistics data...
+[2025-05-21 15:09:34] Period: day, Days: 1, Start Date: 2025-05-20 15:09:34, Hourly: Yes
+[2025-05-21 15:09:34] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:34] Fetched 7 periods of spending data.
+[2025-05-21 15:09:34] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:34] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:35] Stats API request received
+[2025-05-21 15:09:35] Fetching statistics data...
+[2025-05-21 15:09:35] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:09:35] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:09:35] Fetched 7 periods of spending data.
+[2025-05-21 15:09:35] Hours calculation: total_hours=177.485, active_days=0, effective_days=7, avg_hours=25.355
+[2025-05-21 15:09:35] Successfully generated stats response. Data points: 7
+[2025-05-21 15:09:36] Stats API request received
+[2025-05-21 15:09:36] Fetching statistics data...
+[2025-05-21 15:09:36] Period: day, Days: 1, Start Date: 2025-05-20 15:09:36, Hourly: Yes
+[2025-05-21 15:09:36] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:36] Fetched 7 periods of spending data.
+[2025-05-21 15:09:36] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:36] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:38] Stats API request received
+[2025-05-21 15:09:38] Fetching statistics data...
+[2025-05-21 15:09:38] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:09:38] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:09:38] Fetched 7 periods of spending data.
+[2025-05-21 15:09:38] Hours calculation: total_hours=177.485, active_days=0, effective_days=7, avg_hours=25.355
+[2025-05-21 15:09:38] Successfully generated stats response. Data points: 7
+[2025-05-21 15:09:38] Stats API request received
+[2025-05-21 15:09:38] Fetching statistics data...
+[2025-05-21 15:09:38] Period: day, Days: 1, Start Date: 2025-05-20 15:09:38, Hourly: Yes
+[2025-05-21 15:09:38] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:38] Fetched 7 periods of spending data.
+[2025-05-21 15:09:38] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:38] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:39] Stats API request received
+[2025-05-21 15:09:39] Fetching statistics data...
+[2025-05-21 15:09:39] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:09:39] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:09:39] Fetched 30 periods of spending data.
+[2025-05-21 15:09:39] Hours calculation: total_hours=645.27, active_days=0, effective_days=30, avg_hours=21.509
+[2025-05-21 15:09:39] Successfully generated stats response. Data points: 30
+[2025-05-21 15:09:40] Stats API request received
+[2025-05-21 15:09:40] Fetching statistics data...
+[2025-05-21 15:09:40] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:09:40] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:09:40] Fetched 7 periods of spending data.
+[2025-05-21 15:09:40] Hours calculation: total_hours=177.485, active_days=0, effective_days=7, avg_hours=25.355
+[2025-05-21 15:09:40] Successfully generated stats response. Data points: 7
+[2025-05-21 15:09:42] Stats API request received
+[2025-05-21 15:09:42] Fetching statistics data...
+[2025-05-21 15:09:42] Period: day, Days: 1, Start Date: 2025-05-20 15:09:42, Hourly: Yes
+[2025-05-21 15:09:42] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:42] Fetched 7 periods of spending data.
+[2025-05-21 15:09:42] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:42] Successfully generated stats response. Data points: 25
+[2025-05-21 15:09:47] Stats API request received
+[2025-05-21 15:09:47] Fetching statistics data...
+[2025-05-21 15:09:47] Period: day, Days: 1, Start Date: 2025-05-20 15:09:47, Hourly: Yes
+[2025-05-21 15:09:47] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:09:47] Fetched 7 periods of spending data.
+[2025-05-21 15:09:47] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:09:47] Successfully generated stats response. Data points: 25
+[2025-05-21 15:10:06] Stats API request received
+[2025-05-21 15:10:06] Fetching statistics data...
+[2025-05-21 15:10:06] Period: day, Days: 1, Start Date: 2025-05-20 15:10:06, Hourly: Yes
+[2025-05-21 15:10:06] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:10:06] Fetched 7 periods of spending data.
+[2025-05-21 15:10:06] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:10:06] Successfully generated stats response. Data points: 25
+[2025-05-21 15:10:07] Stats API request received
+[2025-05-21 15:10:07] Fetching statistics data...
+[2025-05-21 15:10:07] Period: day, Days: 1, Start Date: 2025-05-20 15:10:07, Hourly: Yes
+[2025-05-21 15:10:07] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:10:07] Fetched 7 periods of spending data.
+[2025-05-21 15:10:07] Hours calculation: total_hours=32.3697, active_days=0, effective_days=1, avg_hours=32.3697
+[2025-05-21 15:10:07] Successfully generated stats response. Data points: 25
+[2025-05-21 15:13:05] Stats API request received
+[2025-05-21 15:13:05] Fetching statistics data...
+[2025-05-21 15:13:05] Period: day, Days: 1, Start Date: 2025-05-20 15:13:05, Hourly: Yes
+[2025-05-21 15:13:05] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:13:05] Fetched 7 periods of spending data.
+[2025-05-21 15:13:05] Hours calculation: total_hours=32.3697, active_days=11, effective_days=11, avg_hours=2.9427
+[2025-05-21 15:13:05] Successfully generated stats response. Data points: 25
+[2025-05-21 15:13:11] Stats API request received
+[2025-05-21 15:13:11] Fetching statistics data...
+[2025-05-21 15:13:11] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:13:11] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:13:11] Fetched 7 periods of spending data.
+[2025-05-21 15:13:11] Hours calculation: total_hours=177.485, active_days=7, effective_days=7, avg_hours=25.355
+[2025-05-21 15:13:11] Successfully generated stats response. Data points: 7
+[2025-05-21 15:13:13] Stats API request received
+[2025-05-21 15:13:13] Fetching statistics data...
+[2025-05-21 15:13:13] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:13:13] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:13:13] Fetched 30 periods of spending data.
+[2025-05-21 15:13:13] Hours calculation: total_hours=645.27, active_days=30, effective_days=30, avg_hours=21.509
+[2025-05-21 15:13:13] Successfully generated stats response. Data points: 30
+[2025-05-21 15:13:14] Stats API request received
+[2025-05-21 15:13:14] Fetching statistics data...
+[2025-05-21 15:13:14] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:13:14] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:13:14] Fetched 2 periods of spending data.
+[2025-05-21 15:13:14] Hours calculation: total_hours=650.7442, active_days=2, effective_days=2, avg_hours=325.3721
+[2025-05-21 15:13:14] Successfully generated stats response. Data points: 12
+[2025-05-21 15:13:18] Stats API request received
+[2025-05-21 15:13:18] Fetching statistics data...
+[2025-05-21 15:13:18] Period: day, Days: 1, Start Date: 2025-05-20 15:13:18, Hourly: Yes
+[2025-05-21 15:13:18] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:13:18] Fetched 7 periods of spending data.
+[2025-05-21 15:13:18] Hours calculation: total_hours=32.3697, active_days=11, effective_days=11, avg_hours=2.9427
+[2025-05-21 15:13:18] Successfully generated stats response. Data points: 25
+[2025-05-21 15:13:34] Stats API request received
+[2025-05-21 15:13:34] Fetching statistics data...
+[2025-05-21 15:13:34] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:13:34] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:13:34] Fetched 2 periods of spending data.
+[2025-05-21 15:13:34] Hours calculation: total_hours=650.7442, active_days=2, effective_days=2, avg_hours=325.3721
+[2025-05-21 15:13:34] Successfully generated stats response. Data points: 12
+[2025-05-21 15:13:37] Stats API request received
+[2025-05-21 15:13:37] Fetching statistics data...
+[2025-05-21 15:13:37] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:13:37] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:13:37] Fetched 30 periods of spending data.
+[2025-05-21 15:13:37] Hours calculation: total_hours=645.27, active_days=30, effective_days=30, avg_hours=21.509
+[2025-05-21 15:13:37] Successfully generated stats response. Data points: 30
+[2025-05-21 15:13:39] Stats API request received
+[2025-05-21 15:13:39] Fetching statistics data...
+[2025-05-21 15:13:39] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:13:39] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:13:39] Fetched 7 periods of spending data.
+[2025-05-21 15:13:39] Hours calculation: total_hours=177.485, active_days=7, effective_days=7, avg_hours=25.355
+[2025-05-21 15:13:39] Successfully generated stats response. Data points: 7
+[2025-05-21 15:13:44] Stats API request received
+[2025-05-21 15:13:44] Fetching statistics data...
+[2025-05-21 15:13:44] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:13:44] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:13:44] Fetched 30 periods of spending data.
+[2025-05-21 15:13:44] Hours calculation: total_hours=645.27, active_days=30, effective_days=30, avg_hours=21.509
+[2025-05-21 15:13:44] Successfully generated stats response. Data points: 30
+[2025-05-21 15:13:49] Stats API request received
+[2025-05-21 15:13:49] Fetching statistics data...
+[2025-05-21 15:13:49] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:13:49] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:13:49] Fetched 2 periods of spending data.
+[2025-05-21 15:13:49] Hours calculation: total_hours=650.7442, active_days=2, effective_days=2, avg_hours=325.3721
+[2025-05-21 15:13:49] Successfully generated stats response. Data points: 12
+[2025-05-21 15:16:15] Stats API request received
+[2025-05-21 15:16:15] Fetching statistics data...
+[2025-05-21 15:16:15] Period: day, Days: 1, Start Date: 2025-05-20 15:16:15, Hourly: Yes
+[2025-05-21 15:16:15] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:16:15] Fetched 7 periods of spending data.
+[2025-05-21 15:16:15] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:16:15] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:16:15] Successfully generated stats response. Data points: 25
+[2025-05-21 15:16:18] Stats API request received
+[2025-05-21 15:16:18] Fetching statistics data...
+[2025-05-21 15:16:18] Period: day, Days: 1, Start Date: 2025-05-20 15:16:18, Hourly: Yes
+[2025-05-21 15:16:18] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:16:18] Fetched 7 periods of spending data.
+[2025-05-21 15:16:18] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:16:18] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:16:18] Successfully generated stats response. Data points: 25
+[2025-05-21 15:17:01] Stats API request received
+[2025-05-21 15:17:01] Fetching statistics data...
+[2025-05-21 15:17:01] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:17:01] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:17:01] Fetched 7 periods of spending data.
+[2025-05-21 15:17:01] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-21 15:17:01] Hours calculation: total_hours=177.485, active_periods=7, period_unit=days, avg_hours=25.355
+[2025-05-21 15:17:01] Successfully generated stats response. Data points: 7
+[2025-05-21 15:17:03] Stats API request received
+[2025-05-21 15:17:03] Fetching statistics data...
+[2025-05-21 15:17:03] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:17:03] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:17:03] Fetched 30 periods of spending data.
+[2025-05-21 15:17:03] Activity calculation: period=month, period_unit=days, active_periods=30, period_divider=1
+[2025-05-21 15:17:03] Hours calculation: total_hours=645.27, active_periods=30, period_unit=days, avg_hours=21.509
+[2025-05-21 15:17:03] Successfully generated stats response. Data points: 30
+[2025-05-21 15:17:04] Stats API request received
+[2025-05-21 15:17:04] Fetching statistics data...
+[2025-05-21 15:17:04] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:17:04] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:17:04] Fetched 2 periods of spending data.
+[2025-05-21 15:17:04] Activity calculation: period=year_monthly, period_unit=months, active_periods=2, period_divider=30.44
+[2025-05-21 15:17:04] Hours calculation: total_hours=650.7442, active_periods=2, period_unit=months, avg_hours=10.688965177398
+[2025-05-21 15:17:04] Successfully generated stats response. Data points: 12
+[2025-05-21 15:17:07] Stats API request received
+[2025-05-21 15:17:07] Fetching statistics data...
+[2025-05-21 15:17:07] Period: day, Days: 1, Start Date: 2025-05-20 15:17:07, Hourly: Yes
+[2025-05-21 15:17:07] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:17:07] Fetched 7 periods of spending data.
+[2025-05-21 15:17:07] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:17:07] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:17:07] Successfully generated stats response. Data points: 25
+[2025-05-21 15:17:11] Stats API request received
+[2025-05-21 15:17:11] Fetching statistics data...
+[2025-05-21 15:17:11] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:17:11] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:17:11] Fetched 7 periods of spending data.
+[2025-05-21 15:17:11] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-21 15:17:11] Hours calculation: total_hours=177.485, active_periods=7, period_unit=days, avg_hours=25.355
+[2025-05-21 15:17:11] Successfully generated stats response. Data points: 7
+[2025-05-21 15:17:13] Stats API request received
+[2025-05-21 15:17:13] Fetching statistics data...
+[2025-05-21 15:17:13] Period: day, Days: 1, Start Date: 2025-05-20 15:17:13, Hourly: Yes
+[2025-05-21 15:17:13] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:17:13] Fetched 7 periods of spending data.
+[2025-05-21 15:17:13] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:17:13] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:17:13] Successfully generated stats response. Data points: 25
+[2025-05-21 15:17:14] Stats API request received
+[2025-05-21 15:17:14] Fetching statistics data...
+[2025-05-21 15:17:14] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:17:14] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:17:14] Fetched 7 periods of spending data.
+[2025-05-21 15:17:14] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-21 15:17:14] Hours calculation: total_hours=177.485, active_periods=7, period_unit=days, avg_hours=25.355
+[2025-05-21 15:17:14] Successfully generated stats response. Data points: 7
+[2025-05-21 15:17:24] Stats API request received
+[2025-05-21 15:17:24] Fetching statistics data...
+[2025-05-21 15:17:24] Period: day, Days: 1, Start Date: 2025-05-20 15:17:24, Hourly: Yes
+[2025-05-21 15:17:24] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:17:24] Fetched 7 periods of spending data.
+[2025-05-21 15:17:24] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:17:24] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:17:24] Successfully generated stats response. Data points: 25
+[2025-05-21 15:19:40] Stats API request received
+[2025-05-21 15:19:40] Fetching statistics data...
+[2025-05-21 15:19:40] Period: day, Days: 1, Start Date: 2025-05-20 15:19:40, Hourly: Yes
+[2025-05-21 15:19:40] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:19:40] Fetched 7 periods of spending data.
+[2025-05-21 15:19:40] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:19:40] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:19:40] Capping display_total_hours for 'day' period. Raw: 32.3697, Display: 24. Avg hours (2.9427) used raw.
+[2025-05-21 15:19:40] Successfully generated stats response. Data points: 25
+[2025-05-21 15:19:42] Stats API request received
+[2025-05-21 15:19:42] Fetching statistics data...
+[2025-05-21 15:19:42] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:19:42] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:19:42] Fetched 7 periods of spending data.
+[2025-05-21 15:19:42] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-21 15:19:42] Hours calculation: total_hours=177.485, active_periods=7, period_unit=days, avg_hours=25.355
+[2025-05-21 15:19:42] Successfully generated stats response. Data points: 7
+[2025-05-21 15:19:44] Stats API request received
+[2025-05-21 15:19:44] Fetching statistics data...
+[2025-05-21 15:19:44] Period: day, Days: 1, Start Date: 2025-05-20 15:19:44, Hourly: Yes
+[2025-05-21 15:19:44] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:19:44] Fetched 7 periods of spending data.
+[2025-05-21 15:19:44] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:19:44] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:19:44] Capping display_total_hours for 'day' period. Raw: 32.3697, Display: 24. Avg hours (2.9427) used raw.
+[2025-05-21 15:19:44] Successfully generated stats response. Data points: 25
+[2025-05-21 15:19:48] Stats API request received
+[2025-05-21 15:19:48] Fetching statistics data...
+[2025-05-21 15:19:48] Period: week, Days: 7, Start Date: 2025-05-15, Hourly: No
+[2025-05-21 15:19:48] Fetched 7 periods of earnings/hours data.
+[2025-05-21 15:19:48] Fetched 7 periods of spending data.
+[2025-05-21 15:19:48] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-21 15:19:48] Hours calculation: total_hours=177.485, active_periods=7, period_unit=days, avg_hours=25.355
+[2025-05-21 15:19:48] Successfully generated stats response. Data points: 7
+[2025-05-21 15:19:51] Stats API request received
+[2025-05-21 15:19:51] Fetching statistics data...
+[2025-05-21 15:19:51] Period: month, Days: 30, Start Date: 2025-04-22, Hourly: No
+[2025-05-21 15:19:51] Fetched 30 periods of earnings/hours data.
+[2025-05-21 15:19:51] Fetched 30 periods of spending data.
+[2025-05-21 15:19:51] Activity calculation: period=month, period_unit=days, active_periods=30, period_divider=1
+[2025-05-21 15:19:51] Hours calculation: total_hours=645.27, active_periods=30, period_unit=days, avg_hours=21.509
+[2025-05-21 15:19:51] Successfully generated stats response. Data points: 30
+[2025-05-21 15:19:53] Stats API request received
+[2025-05-21 15:19:53] Fetching statistics data...
+[2025-05-21 15:19:53] Period: year_monthly, Days: 365, Start Date: 2024-06-01, Hourly: No
+[2025-05-21 15:19:53] Fetched 2 periods of earnings/hours data.
+[2025-05-21 15:19:53] Fetched 2 periods of spending data.
+[2025-05-21 15:19:53] Activity calculation: period=year_monthly, period_unit=months, active_periods=2, period_divider=30.44
+[2025-05-21 15:19:53] Hours calculation: total_hours=650.7442, active_periods=2, period_unit=months, avg_hours=10.688965177398
+[2025-05-21 15:19:53] Successfully generated stats response. Data points: 12
+[2025-05-21 15:19:55] Stats API request received
+[2025-05-21 15:19:55] Fetching statistics data...
+[2025-05-21 15:19:55] Period: day, Days: 1, Start Date: 2025-05-20 15:19:55, Hourly: Yes
+[2025-05-21 15:19:55] Fetched 11 periods of earnings/hours data.
+[2025-05-21 15:19:55] Fetched 7 periods of spending data.
+[2025-05-21 15:19:55] Activity calculation: period=day, period_unit=hours, active_periods=11, period_divider=1
+[2025-05-21 15:19:55] Hours calculation: total_hours=32.3697, active_periods=11, period_unit=hours, avg_hours=2.9427
+[2025-05-21 15:19:55] Capping display_total_hours for 'day' period. Raw: 32.3697, Display: 24. Avg hours (2.9427) used raw.
+[2025-05-21 15:19:55] Successfully generated stats response. Data points: 25
+[2025-05-22 22:17:35] Stats API request received
+[2025-05-22 22:17:35] Fetching statistics data...
+[2025-05-22 22:17:35] Period: day, Days: 1, Start Date: 2025-05-21 22:17:35, Hourly: Yes
+[2025-05-22 22:17:35] Fetched 6 periods of earnings/hours data.
+[2025-05-22 22:17:35] Fetched 10 periods of spending data.
+[2025-05-22 22:17:35] Activity calculation: period=day, period_unit=hours, active_periods=6, period_divider=1
+[2025-05-22 22:17:35] Hours calculation: total_hours=16.4819, active_periods=6, period_unit=hours, avg_hours=2.7469833333333
+[2025-05-22 22:17:35] Successfully generated stats response. Data points: 25
+[2025-05-26 01:39:53] Stats API request received
+[2025-05-26 01:39:53] Fetching statistics data...
+[2025-05-26 01:39:53] Period: day, Days: 1, Start Date: 2025-05-25 01:39:53, Hourly: Yes
+[2025-05-26 01:39:53] Fetched 8 periods of earnings/hours data.
+[2025-05-26 01:39:53] Fetched 0 periods of spending data.
+[2025-05-26 01:39:53] Activity calculation: period=day, period_unit=hours, active_periods=8, period_divider=1
+[2025-05-26 01:39:53] Hours calculation: total_hours=29.315, active_periods=8, period_unit=hours, avg_hours=3.664375
+[2025-05-26 01:39:53] Capping display_total_hours for 'day' period. Raw: 29.315, Display: 24. Avg hours (3.664375) used raw.
+[2025-05-26 01:39:53] Successfully generated stats response. Data points: 25
+[2025-05-26 01:46:10] Stats API request received
+[2025-05-26 01:46:10] Fetching statistics data...
+[2025-05-26 01:46:10] Period: day, Days: 1, Start Date: 2025-05-25 01:46:10, Hourly: Yes
+[2025-05-26 01:46:10] Fetched 8 periods of earnings/hours data.
+[2025-05-26 01:46:10] Fetched 0 periods of spending data.
+[2025-05-26 01:46:10] Activity calculation: period=day, period_unit=hours, active_periods=8, period_divider=1
+[2025-05-26 01:46:10] Hours calculation: total_hours=29.315, active_periods=8, period_unit=hours, avg_hours=3.664375
+[2025-05-26 01:46:10] Capping display_total_hours for 'day' period. Raw: 29.315, Display: 24. Avg hours (3.664375) used raw.
+[2025-05-26 01:46:10] Successfully generated stats response. Data points: 25
+[2025-05-26 04:10:52] Stats API request received
+[2025-05-26 04:10:52] Fetching statistics data...
+[2025-05-26 04:10:52] Period: day, Days: 1, Start Date: 2025-05-25 04:10:52, Hourly: Yes
+[2025-05-26 04:10:52] Fetched 10 periods of earnings/hours data.
+[2025-05-26 04:10:52] Fetched 0 periods of spending data.
+[2025-05-26 04:10:52] Activity calculation: period=day, period_unit=hours, active_periods=10, period_divider=1
+[2025-05-26 04:10:52] Hours calculation: total_hours=32.1733, active_periods=10, period_unit=hours, avg_hours=3.21733
+[2025-05-26 04:10:52] Capping display_total_hours for 'day' period. Raw: 32.1733, Display: 24. Avg hours (3.21733) used raw.
+[2025-05-26 04:10:52] Successfully generated stats response. Data points: 25
+[2025-05-27 11:32:16] Stats API request received
+[2025-05-27 11:32:16] Fetching statistics data...
+[2025-05-27 11:32:16] Period: day, Days: 1, Start Date: 2025-05-26 11:32:16, Hourly: Yes
+[2025-05-27 11:32:16] Fetched 3 periods of earnings/hours data.
+[2025-05-27 11:32:16] Fetched 0 periods of spending data.
+[2025-05-27 11:32:16] Activity calculation: period=day, period_unit=hours, active_periods=3, period_divider=1
+[2025-05-27 11:32:16] Hours calculation: total_hours=0.1753, active_periods=3, period_unit=hours, avg_hours=0.058433333333333
+[2025-05-27 11:32:16] Successfully generated stats response. Data points: 25
+[2025-05-27 11:32:19] Stats API request received
+[2025-05-27 11:32:19] Fetching statistics data...
+[2025-05-27 11:32:19] Period: week, Days: 7, Start Date: 2025-05-21, Hourly: No
+[2025-05-27 11:32:19] Fetched 7 periods of earnings/hours data.
+[2025-05-27 11:32:19] Fetched 3 periods of spending data.
+[2025-05-27 11:32:19] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-27 11:32:19] Hours calculation: total_hours=100.4358, active_periods=7, period_unit=days, avg_hours=14.347971428571
+[2025-05-27 11:32:19] Successfully generated stats response. Data points: 7
+[2025-05-27 11:32:24] Stats API request received
+[2025-05-27 11:32:24] Fetching statistics data...
+[2025-05-27 11:32:24] Period: month, Days: 30, Start Date: 2025-04-28, Hourly: No
+[2025-05-27 11:32:24] Fetched 30 periods of earnings/hours data.
+[2025-05-27 11:32:24] Fetched 26 periods of spending data.
+[2025-05-27 11:32:24] Activity calculation: period=month, period_unit=days, active_periods=30, period_divider=1
+[2025-05-27 11:32:24] Hours calculation: total_hours=584.7181, active_periods=30, period_unit=days, avg_hours=19.490603333333
+[2025-05-27 11:32:24] Successfully generated stats response. Data points: 30
+[2025-05-27 12:29:54] Stats API request received
+[2025-05-27 12:29:54] Fetching statistics data...
+[2025-05-27 12:29:54] Period: day, Days: 1, Start Date: 2025-05-26 12:29:54, Hourly: Yes
+[2025-05-27 12:29:54] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:29:54] Fetched 0 periods of spending data.
+[2025-05-27 12:29:54] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:29:54] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:29:54] Successfully generated stats response. Data points: 25
+[2025-05-27 12:30:02] Stats API request received
+[2025-05-27 12:30:02] Fetching statistics data...
+[2025-05-27 12:30:02] Period: day, Days: 1, Start Date: 2025-05-26 12:30:02, Hourly: Yes
+[2025-05-27 12:30:02] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:30:02] Fetched 0 periods of spending data.
+[2025-05-27 12:30:02] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:30:02] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:30:02] Successfully generated stats response. Data points: 25
+[2025-05-27 12:41:46] Stats API request received
+[2025-05-27 12:41:46] Fetching statistics data...
+[2025-05-27 12:41:46] Period: day, Days: 1, Start Date: 2025-05-26 12:41:46, Hourly: Yes
+[2025-05-27 12:41:46] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:41:46] Fetched 0 periods of spending data.
+[2025-05-27 12:41:46] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:41:46] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:41:46] Successfully generated stats response. Data points: 25
+[2025-05-27 12:41:57] Stats API request received
+[2025-05-27 12:41:57] Fetching statistics data...
+[2025-05-27 12:41:57] Period: day, Days: 1, Start Date: 2025-05-26 12:41:57, Hourly: Yes
+[2025-05-27 12:41:57] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:41:57] Fetched 0 periods of spending data.
+[2025-05-27 12:41:57] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:41:57] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:41:57] Successfully generated stats response. Data points: 25
+[2025-05-27 12:47:18] Stats API request received
+[2025-05-27 12:47:18] Fetching statistics data...
+[2025-05-27 12:47:18] Period: day, Days: 1, Start Date: 2025-05-26 12:47:18, Hourly: Yes
+[2025-05-27 12:47:18] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:47:18] Fetched 0 periods of spending data.
+[2025-05-27 12:47:18] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:47:18] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:47:18] Successfully generated stats response. Data points: 25
+[2025-05-27 12:48:58] Stats API request received
+[2025-05-27 12:48:58] Fetching statistics data...
+[2025-05-27 12:48:58] Period: day, Days: 1, Start Date: 2025-05-26 12:48:58, Hourly: Yes
+[2025-05-27 12:48:58] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:48:58] Fetched 0 periods of spending data.
+[2025-05-27 12:48:58] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:48:58] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:48:58] Successfully generated stats response. Data points: 25
+[2025-05-27 12:50:37] Stats API request received
+[2025-05-27 12:50:37] Fetching statistics data...
+[2025-05-27 12:50:37] Period: day, Days: 1, Start Date: 2025-05-26 12:50:37, Hourly: Yes
+[2025-05-27 12:50:37] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:50:37] Fetched 0 periods of spending data.
+[2025-05-27 12:50:37] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:50:37] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:50:37] Successfully generated stats response. Data points: 25
+[2025-05-27 12:50:49] Stats API request received
+[2025-05-27 12:50:49] Fetching statistics data...
+[2025-05-27 12:50:49] Period: day, Days: 1, Start Date: 2025-05-26 12:50:49, Hourly: Yes
+[2025-05-27 12:50:49] Fetched 5 periods of earnings/hours data.
+[2025-05-27 12:50:49] Fetched 0 periods of spending data.
+[2025-05-27 12:50:49] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 12:50:49] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 12:50:49] Successfully generated stats response. Data points: 25
+[2025-05-27 13:12:59] Stats API request received
+[2025-05-27 13:12:59] Fetching statistics data...
+[2025-05-27 13:12:59] Period: day, Days: 1, Start Date: 2025-05-26 13:12:59, Hourly: Yes
+[2025-05-27 13:12:59] Fetched 5 periods of earnings/hours data.
+[2025-05-27 13:12:59] Fetched 0 periods of spending data.
+[2025-05-27 13:12:59] Activity calculation: period=day, period_unit=hours, active_periods=5, period_divider=1
+[2025-05-27 13:12:59] Hours calculation: total_hours=0.4822, active_periods=5, period_unit=hours, avg_hours=0.09644
+[2025-05-27 13:12:59] Successfully generated stats response. Data points: 25
+[2025-05-29 05:47:50] Stats API request received
+[2025-05-29 05:47:50] Fetching statistics data...
+[2025-05-29 05:47:50] Period: day, Days: 1, Start Date: 2025-05-28 05:47:50, Hourly: Yes
+[2025-05-29 05:47:50] Fetched 2 periods of earnings/hours data.
+[2025-05-29 05:47:50] Fetched 0 periods of spending data.
+[2025-05-29 05:47:50] Activity calculation: period=day, period_unit=hours, active_periods=2, period_divider=1
+[2025-05-29 05:47:50] Hours calculation: total_hours=13.5642, active_periods=2, period_unit=hours, avg_hours=6.7821
+[2025-05-29 05:47:50] Successfully generated stats response. Data points: 25
+[2025-05-29 05:48:54] Stats API request received
+[2025-05-29 05:48:54] Fetching statistics data...
+[2025-05-29 05:48:54] Period: day, Days: 1, Start Date: 2025-05-28 05:48:54, Hourly: Yes
+[2025-05-29 05:48:54] Fetched 2 periods of earnings/hours data.
+[2025-05-29 05:48:54] Fetched 0 periods of spending data.
+[2025-05-29 05:48:54] Activity calculation: period=day, period_unit=hours, active_periods=2, period_divider=1
+[2025-05-29 05:48:54] Hours calculation: total_hours=13.5642, active_periods=2, period_unit=hours, avg_hours=6.7821
+[2025-05-29 05:48:54] Successfully generated stats response. Data points: 25
+[2025-05-29 06:02:34] Stats API request received
+[2025-05-29 06:02:34] Fetching statistics data...
+[2025-05-29 06:02:34] Period: day, Days: 1, Start Date: 2025-05-28 06:02:34, Hourly: Yes
+[2025-05-29 06:02:34] Fetched 4 periods of earnings/hours data.
+[2025-05-29 06:02:34] Fetched 0 periods of spending data.
+[2025-05-29 06:02:34] Activity calculation: period=day, period_unit=hours, active_periods=4, period_divider=1
+[2025-05-29 06:02:34] Hours calculation: total_hours=16.5083, active_periods=4, period_unit=hours, avg_hours=4.127075
+[2025-05-29 06:02:34] Successfully generated stats response. Data points: 25
+[2025-05-29 06:02:38] Stats API request received
+[2025-05-29 06:02:38] Fetching statistics data...
+[2025-05-29 06:02:38] Period: week, Days: 7, Start Date: 2025-05-23, Hourly: No
+[2025-05-29 06:02:38] Fetched 7 periods of earnings/hours data.
+[2025-05-29 06:02:38] Fetched 1 periods of spending data.
+[2025-05-29 06:02:38] Activity calculation: period=week, period_unit=days, active_periods=7, period_divider=1
+[2025-05-29 06:02:38] Hours calculation: total_hours=95.7292, active_periods=7, period_unit=days, avg_hours=13.6756
+[2025-05-29 06:02:38] Successfully generated stats response. Data points: 7
+[2025-05-29 06:02:39] Stats API request received
+[2025-05-29 06:02:39] Fetching statistics data...
+[2025-05-29 06:02:39] Period: day, Days: 1, Start Date: 2025-05-28 06:02:39, Hourly: Yes
+[2025-05-29 06:02:39] Fetched 4 periods of earnings/hours data.
+[2025-05-29 06:02:39] Fetched 0 periods of spending data.
+[2025-05-29 06:02:39] Activity calculation: period=day, period_unit=hours, active_periods=4, period_divider=1
+[2025-05-29 06:02:39] Hours calculation: total_hours=16.5083, active_periods=4, period_unit=hours, avg_hours=4.127075
+[2025-05-29 06:02:39] Successfully generated stats response. Data points: 25
+[2025-05-29 11:15:29] Stats API request received
+[2025-05-29 11:15:29] Fetching statistics data...
+[2025-05-29 11:15:29] Period: day, Days: 1, Start Date: 2025-05-28 11:15:29, Hourly: Yes
+[2025-05-29 11:15:29] Fetched 7 periods of earnings/hours data.
+[2025-05-29 11:15:29] Fetched 0 periods of spending data.
+[2025-05-29 11:15:29] Activity calculation: period=day, period_unit=hours, active_periods=7, period_divider=1
+[2025-05-29 11:15:29] Hours calculation: total_hours=20.7614, active_periods=7, period_unit=hours, avg_hours=2.9659142857143
+[2025-05-29 11:15:29] Successfully generated stats response. Data points: 25
+[2025-05-29 11:15:34] Stats API request received
+[2025-05-29 11:15:34] Fetching statistics data...
+[2025-05-29 11:15:34] Period: day, Days: 1, Start Date: 2025-05-28 11:15:34, Hourly: Yes
+[2025-05-29 11:15:34] Fetched 7 periods of earnings/hours data.
+[2025-05-29 11:15:34] Fetched 0 periods of spending data.
+[2025-05-29 11:15:34] Activity calculation: period=day, period_unit=hours, active_periods=7, period_divider=1
+[2025-05-29 11:15:34] Hours calculation: total_hours=20.7614, active_periods=7, period_unit=hours, avg_hours=2.9659142857143
+[2025-05-29 11:15:34] Successfully generated stats response. Data points: 25
+[2025-05-29 11:22:25] Stats API request received
+[2025-05-29 11:22:25] Fetching statistics data...
+[2025-05-29 11:22:25] Period: day, Days: 1, Start Date: 2025-05-28 11:22:25, Hourly: Yes
+[2025-05-29 11:22:25] Fetched 7 periods of earnings/hours data.
+[2025-05-29 11:22:25] Fetched 0 periods of spending data.
+[2025-05-29 11:22:25] Activity calculation: period=day, period_unit=hours, active_periods=7, period_divider=1
+[2025-05-29 11:22:25] Hours calculation: total_hours=20.7614, active_periods=7, period_unit=hours, avg_hours=2.9659142857143
+[2025-05-29 11:22:25] Successfully generated stats response. Data points: 25
+[2025-05-31 02:51:30] Stats API request received
+[2025-05-31 02:51:30] Fetching statistics data...
+[2025-05-31 02:51:30] Period: day, Days: 1, Start Date: 2025-05-30 02:51:30, Hourly: Yes
+[2025-05-31 02:51:30] Fetched 8 periods of earnings/hours data.
+[2025-05-31 02:51:30] Fetched 0 periods of spending data.
+[2025-05-31 02:51:30] Activity calculation: period=day, period_unit=hours, active_periods=8, period_divider=1
+[2025-05-31 02:51:30] Hours calculation: total_hours=7.3911, active_periods=8, period_unit=hours, avg_hours=0.9238875
+[2025-05-31 02:51:30] Successfully generated stats response. Data points: 25

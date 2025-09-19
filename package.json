@@ -1,0 +1,63 @@
+{
+  "name": "custom-ftp-sync",
+  "displayName": "Custom FTP Sync",
+  "description": "Custom FTP sync extension for auto-uploading files on save",
+  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/custom-ftp-sync"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "workspaceContains:.vscode/ftp-sync.json",
+    "onCommand:customFtpSync.init",
+    "onCommand:customFtpSync.upload",
+    "onCommand:customFtpSync.downloadAll",
+    "onCommand:customFtpSync.uploadCurrentFile"
+  ],
+  "main": "./extension.js",
+  "icon": "icon.png",
+  "contributes": {
+    "commands": [
+      {
+        "command": "customFtpSync.init",
+        "title": "Custom FTP Sync: Initialize Configuration"
+      },
+      {
+        "command": "customFtpSync.upload",
+        "title": "Custom FTP Sync: Upload All Files"
+      },
+      {
+        "command": "customFtpSync.downloadAll",
+        "title": "Custom FTP Sync: Download All Files"
+      },
+      {
+        "command": "customFtpSync.uploadCurrentFile",
+        "title": "Custom FTP Sync: Upload Current File"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "package": "vsce package",
+    "install-extension": "code --install-extension custom-ftp-sync-0.0.1.vsix"
+  },
+  "dependencies": {
+    "basic-ftp": "^5.0.3",
+    "ssh2-sftp-client": "^9.1.0",
+    "glob": "^8.1.0",
+    "minimatch": "^5.1.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.47.0",
+    "@types/vscode": "^1.60.0",
+    "@types/glob": "^8.1.0",
+    "@vscode/vsce": "^2.24.0"
+  }
+} 

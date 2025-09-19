@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Direct API Test</title>
+</head>
+<body>
+    <h1>Direct API Test</h1>
+    <button onclick="testAPI()">Test API Call</button>
+    <div id="result"></div>
+
+    <script>
+    async function testAPI() {
+        const resultDiv = document.getElementById('result');
+        resultDiv.innerHTML = 'Testing...';
+        
+        try {
+            // Test 1: Simple GET request
+            console.log('Testing GET request...');
+            const getResponse = await fetch('api/medtracker_api.php?action=get_medications');
+            const getText = await getResponse.text();
+            console.log('GET Response:', getText);
+            
+            // Test 2: POST with FormData (like the actual app)
+            console.log('Testing POST with FormData...');
+            const formData = new FormData();
+            formData.append('action', 'take_multiple_medications');
+            formData.append('medication_ids', JSON.stringify([1])); // Assuming ID 1 exists
+            formData.append('taken_at', new Date().toISOString().slice(0, 19).replace('T', ' '));
+            
+            console.log('FormData contents:');
+            for (let [key, value] of formData.entries()) {
+                console.log(key, value);
+            }
+            
+            const postResponse = await fetch('api/medtracker_api.php', {
+                method: 'POST',
+                body: formData
+            });
+            
+            console.log('POST Response status:', postResponse.status);
+            const postText = await postResponse.text();
+            console.log('POST Response text:', postText);
+            
+            resultDiv.innerHTML = `
+                <h3>GET Response (${getResponse.status}):</h3>
+                <pre>${getText}</pre>
+                <h3>POST Response (${postResponse.status}):</h3>
+                <pre>${postText}</pre>
+            `;
+            
+        } catch (error) {
+            console.error('Error:', error);
+            resultDiv.innerHTML = `<p style="color: red;">Error: ${error.message}</p>`;
+        }
+    }
+    </script>
+</body>
+</html>

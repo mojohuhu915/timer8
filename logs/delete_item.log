@@ -1,0 +1,129 @@
+[2025-04-21 07:11:18] Attempting delete for item ID: 1
+[2025-04-21 07:11:18] Found item 'Bronze Time Booster (1hr)'. Image URL: 'https://via.placeholder.com/100/CD7F32/FFFFFF?text=1hr'
+[2025-04-21 07:11:18] Successfully deleted item ID: 1 from DB. Rows affected: 1
+[2025-04-21 07:11:18] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/CD7F32/FFFFFF?text=1hr 
+[2025-04-21 07:11:18] Attempting delete for item ID: 4
+[2025-04-21 07:11:18] Found item 'Experience Potion (Small)'. Image URL: 'https://via.placeholder.com/100/90EE90/000000?text=XP+S'
+[2025-04-21 07:11:18] Successfully deleted item ID: 4 from DB. Rows affected: 1
+[2025-04-21 07:11:18] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/90EE90/000000?text=XP+S 
+[2025-04-21 07:11:19] Attempting delete for item ID: 2
+[2025-04-21 07:11:19] Found item 'Silver Time Booster (5hr)'. Image URL: 'https://via.placeholder.com/100/C0C0C0/FFFFFF?text=5hr'
+[2025-04-21 07:11:19] Successfully deleted item ID: 2 from DB. Rows affected: 1
+[2025-04-21 07:11:19] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/C0C0C0/FFFFFF?text=5hr 
+[2025-04-21 07:11:24] Attempting delete for item ID: 3
+[2025-04-21 07:11:24] Found item 'Cosmetic: Blue Timer Skin'. Image URL: 'https://via.placeholder.com/100/61dafb/FFFFFF?text=Skin'
+[2025-04-21 07:11:24] Successfully deleted item ID: 3 from DB. Rows affected: 1
+[2025-04-21 07:11:24] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/61dafb/FFFFFF?text=Skin 
+[2025-04-21 07:18:07] Attempting delete for item ID: 5
+[2025-04-21 07:18:07] Found item 'Black Tea'. Image URL: 'uploads/market_images/item_6805efa992d784.56647268.png'
+[2025-04-21 07:18:07] Successfully deleted item ID: 5 from DB. Rows affected: 1
+[2025-04-21 07:18:07] Successfully deleted image file: C:\laragon\www\timer8\uploads\market_images\item_6805efa992d784.56647268.png
+[2025-04-21 07:49:41] Attempting delete for item ID: 3
+[2025-04-21 07:49:41] Found item 'Cosmetic: Blue Timer Skin'. Image URL: 'https://via.placeholder.com/100/61dafb/FFFFFF?text=Skin'
+[2025-04-21 07:49:41] Successfully deleted item ID: 3 from DB. Rows affected: 1
+[2025-04-21 07:49:41] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/61dafb/FFFFFF?text=Skin 
+[2025-04-21 07:49:43] Attempting delete for item ID: 2
+[2025-04-21 07:49:43] Found item 'Silver Time Booster (5hr)'. Image URL: 'https://via.placeholder.com/100/C0C0C0/FFFFFF?text=5hr'
+[2025-04-21 07:49:43] Successfully deleted item ID: 2 from DB. Rows affected: 1
+[2025-04-21 07:49:43] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/C0C0C0/FFFFFF?text=5hr 
+[2025-04-21 07:49:45] Attempting delete for item ID: 4
+[2025-04-21 07:49:45] Found item 'Experience Potion (Small)'. Image URL: 'https://via.placeholder.com/100/90EE90/000000?text=XP+S'
+[2025-04-21 07:49:45] Successfully deleted item ID: 4 from DB. Rows affected: 1
+[2025-04-21 07:49:45] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/90EE90/000000?text=XP+S 
+[2025-04-21 07:49:51] Attempting delete for item ID: 1
+[2025-04-21 07:49:51] Found item 'Bronze Time Booster (1hr)'. Image URL: 'https://via.placeholder.com/100/CD7F32/FFFFFF?text=1hr'
+[2025-04-21 07:49:51] Successfully deleted item ID: 1 from DB. Rows affected: 1
+[2025-04-21 07:49:51] Image file not found or outside allowed directory:  (resolved) from https://via.placeholder.com/100/CD7F32/FFFFFF?text=1hr 
+[2025-04-21 15:18:10] Attempting delete for item ID: 6
+[2025-04-21 15:18:10] Found item '1 Ciggarette'. Image URL: 'uploads/market_images/item_68063482d0b393.08443117.png'
+[2025-04-21 15:18:10] PDOException during delete: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`mcgkxyz_timer_app`.`purchase_logs`, CONSTRAINT `purchase_logs_ibfk_1` FOREIGN KEY (`item_id`) REFERENCES `marketplace_items` (`id`)) | SQL State: 23000
+[2025-04-21 15:18:14] Attempting delete for item ID: 6
+[2025-04-21 15:18:14] Found item '1 Ciggarette'. Image URL: 'uploads/market_images/item_68063482d0b393.08443117.png'
+[2025-04-21 15:18:14] PDOException during delete: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`mcgkxyz_timer_app`.`purchase_logs`, CONSTRAINT `purchase_logs_ibfk_1` FOREIGN KEY (`item_id`) REFERENCES `marketplace_items` (`id`)) | SQL State: 23000
+[2025-04-21 15:34:38] Attempting delete for item ID: 7
+[2025-04-21 15:34:38] Found item 'games'. Image URL: 'uploads/market_images/item_6806648f3da2f9.39658473.png'
+[2025-04-21 15:34:38] Successfully deleted item ID: 7 from DB. Rows affected: 1
+[2025-04-21 15:34:38] Successfully deleted image file: /home/mcgkxyz/davidmondazz.online/timer8/uploads/market_images/item_6806648f3da2f9.39658473.png
+[2025-05-21 08:16:13] Attempting delete for item ID: 45
+[2025-05-21 08:16:13] Found item 'Xanax 0.25mg'. Image URL: ''
+[2025-05-21 08:17:50] Attempting delete for item ID: 45
+[2025-05-21 08:17:50] Found item 'Xanax 0.25mg'. Image URL: ''
+[2025-05-21 08:24:44] Attempting delete for item ID: 45
+[2025-05-21 08:24:44] Found item 'Xanax 0.25mg'. Image URL: ''
+[2025-05-21 08:24:44] Deleting purchase logs for item ID: 45
+[2025-05-21 08:24:44] Deleted 1 purchase log(s) for item ID: 45
+[2025-05-21 08:24:44] Deleting item from marketplace_items, ID: 45
+[2025-05-21 08:24:44] Successfully deleted item ID: 45 from DB. Rows affected: 1
+[2025-05-21 08:24:48] Attempting delete for item ID: 42
+[2025-05-21 08:24:48] Found item 'Flagyl 500mg'. Image URL: ''
+[2025-05-21 08:24:48] Deleting purchase logs for item ID: 42
+[2025-05-21 08:24:48] Deleted 1 purchase log(s) for item ID: 42
+[2025-05-21 08:24:48] Deleting item from marketplace_items, ID: 42
+[2025-05-21 08:24:48] Successfully deleted item ID: 42 from DB. Rows affected: 1
+[2025-05-21 08:26:48] Attempting delete for item ID: 40
+[2025-05-21 08:26:48] Found item 'Cig LM Blue 0.7mg'. Image URL: ''
+[2025-05-21 08:26:48] Deleting purchase logs for item ID: 40
+[2025-05-21 08:26:48] Deleted 16 purchase log(s) for item ID: 40
+[2025-05-21 08:26:48] Deleting item from marketplace_items, ID: 40
+[2025-05-21 08:26:48] Successfully deleted item ID: 40 from DB. Rows affected: 1
+[2025-05-21 08:27:07] Attempting delete for item ID: 48
+[2025-05-21 08:27:07] Found item 'test 200'. Image URL: ''
+[2025-05-21 08:27:07] Deleting purchase logs for item ID: 48
+[2025-05-21 08:27:07] Deleted 1 purchase log(s) for item ID: 48
+[2025-05-21 08:27:07] Deleting item from marketplace_items, ID: 48
+[2025-05-21 08:27:07] Successfully deleted item ID: 48 from DB. Rows affected: 1
+[2025-05-21 08:35:29] Attempting delete for item ID: 49
+[2025-05-21 08:35:29] Found item 'test 200'. Image URL: ''
+[2025-05-21 08:35:29] Deleting purchase logs for item ID: 49
+[2025-05-21 08:35:29] Deleted 1 purchase log(s) for item ID: 49
+[2025-05-21 08:35:29] Deleting item from marketplace_items, ID: 49
+[2025-05-21 08:35:29] Successfully deleted item ID: 49 from DB. Rows affected: 1
+[2025-05-22 14:18:52] Attempting delete for item ID: 53
+[2025-05-22 14:18:52] Found item 'Panadol extra'. Image URL: ''
+[2025-05-22 14:18:52] Deleting purchase logs for item ID: 53
+[2025-05-22 14:18:52] Deleted 5 purchase log(s) for item ID: 53
+[2025-05-22 14:18:52] Deleting item from marketplace_items, ID: 53
+[2025-05-22 14:18:52] Successfully deleted item ID: 53 from DB. Rows affected: 1
+[2025-05-22 14:19:04] Attempting delete for item ID: 52
+[2025-05-22 14:19:04] Found item 'test 200'. Image URL: ''
+[2025-05-22 14:19:04] Deleting purchase logs for item ID: 52
+[2025-05-22 14:19:04] Deleted 51 purchase log(s) for item ID: 52
+[2025-05-22 14:19:04] Deleting item from marketplace_items, ID: 52
+[2025-05-22 14:19:04] Successfully deleted item ID: 52 from DB. Rows affected: 1
+[2025-05-22 14:19:08] Attempting delete for item ID: 54
+[2025-05-22 14:19:08] Found item 'Cig LM Blue 0.7mg'. Image URL: ''
+[2025-05-22 14:19:08] Deleting purchase logs for item ID: 54
+[2025-05-22 14:19:08] Deleted 5 purchase log(s) for item ID: 54
+[2025-05-22 14:19:08] Deleting item from marketplace_items, ID: 54
+[2025-05-22 14:19:08] Successfully deleted item ID: 54 from DB. Rows affected: 1
+[2025-05-25 19:11:56] Attempting delete for item ID: 58
+[2025-05-25 19:11:56] Found item 'test 200'. Image URL: ''
+[2025-05-25 19:11:56] Deleting purchase logs for item ID: 58
+[2025-05-25 19:11:56] Deleted 41 purchase log(s) for item ID: 58
+[2025-05-25 19:11:56] Deleting item from marketplace_items, ID: 58
+[2025-05-25 19:11:56] Successfully deleted item ID: 58 from DB. Rows affected: 1
+[2025-05-25 19:12:01] Attempting delete for item ID: 57
+[2025-05-25 19:12:01] Found item 'Mast'. Image URL: ''
+[2025-05-25 19:12:01] Deleting purchase logs for item ID: 57
+[2025-05-25 19:12:01] Deleted 1 purchase log(s) for item ID: 57
+[2025-05-25 19:12:01] Deleting item from marketplace_items, ID: 57
+[2025-05-25 19:12:01] Successfully deleted item ID: 57 from DB. Rows affected: 1
+[2025-05-25 19:12:03] Attempting delete for item ID: 56
+[2025-05-25 19:12:03] Found item 'Hashish 5 buffs (pure 900 ghamaza)'. Image URL: ''
+[2025-05-25 19:12:03] Deleting purchase logs for item ID: 56
+[2025-05-25 19:12:03] Deleted 1 purchase log(s) for item ID: 56
+[2025-05-25 19:12:03] Deleting item from marketplace_items, ID: 56
+[2025-05-25 19:12:03] Successfully deleted item ID: 56 from DB. Rows affected: 1
+[2025-05-25 19:12:10] Attempting delete for item ID: 55
+[2025-05-25 19:12:10] Found item 'Cig LM Blue 0.7mg'. Image URL: ''
+[2025-05-25 19:12:10] Deleting purchase logs for item ID: 55
+[2025-05-25 19:12:10] Deleted 1 purchase log(s) for item ID: 55
+[2025-05-25 19:12:10] Deleting item from marketplace_items, ID: 55
+[2025-05-25 19:12:10] Successfully deleted item ID: 55 from DB. Rows affected: 1
+[2025-05-29 05:38:50] Attempting delete for item ID: 61
+[2025-05-29 05:38:50] Found item 'test 22'. Image URL: 'uploads/market_images/item_6837c860375696.85613070.png'
+[2025-05-29 05:38:50] Deleting purchase logs for item ID: 61
+[2025-05-29 05:38:50] Deleted 0 purchase log(s) for item ID: 61
+[2025-05-29 05:38:50] Deleting item from marketplace_items, ID: 61
+[2025-05-29 05:38:50] Successfully deleted item ID: 61 from DB. Rows affected: 1
+[2025-05-29 05:38:50] Successfully deleted image file: /home/mcgkxyz/davidmondazz.online/timer8/uploads/market_images/item_6837c860375696.85613070.png

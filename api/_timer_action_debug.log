@@ -1,0 +1,958 @@
+[2025-05-20 22:03:26] Timer 124 started locally.
+[2025-05-20 22:03:26] Timer 124 processed. Notifying middleware.
+[2025-05-20 22:03:26] timer_action.php: Middleware call failed for timer 124 with HTTP code 404. Response: <!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title> 404 Not Found
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;">
+<div style="height:auto; min-height:100%; ">     <div style="text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;">
+        <h1 style="margin:0; font-size:150px; line-height:150px; font-weight:bold;">404</h1>
+<h2 style="margin-top:20px;font-size: 30px;">Not Found
+</h2>
+<p>The resource requested could not be found on this server!</p>
+</div></div><div style="color:#f0f0f0; font-size:12px;margin:auto;padding:0px 30px 0px 30px;position:relative;clear:both;height:100px;margin-top:-101px;background-color:#474747;border-top: 1px solid rgba(0,0,0,0.15);box-shadow: 0 1px 0 rgba(255, 255, 255, 0.3) inset;">
+<br>Proudly powered by LiteSpeed Web Server<p>Please be advised that LiteSpeed Technologies Inc. is not a web hosting company and, as such, has no control over content found on this site.</p></div></body></html>
+
+[2025-05-20 22:11:32] timer_action.php: Action: start, Timer ID: 124, User ID: , Timer Name: , Source: 
+[2025-05-20 22:16:32] timer_action.php: Action: start, Timer ID: 124, User ID: , Timer Name: , Source: 
+[2025-05-20 22:16:55] timer_action.php: Action: start, Timer ID: 124, User ID: , Timer Name: , Source: 
+[2025-05-20 22:17:19] timer_action.php: Action: start, Timer ID: 124, User ID: , Timer Name: , Source: 
+[2025-05-20 22:20:34] timer_action.php: --- New Request ---
+[2025-05-20 22:20:34] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:20:34] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:20:34] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:20:34] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:20:34] timer_action.php: ERROR - Missing action or user_id. Action: 'start', User ID: ''
+[2025-05-20 22:22:57] timer_action.php: --- New Request ---
+[2025-05-20 22:22:57] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:22:57] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:22:57] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:22:57] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:22:57] timer_action.php: ERROR - Missing action or user_id. Action: 'start', User ID: ''
+[2025-05-20 22:25:02] timer_action.php: --- New Request ---
+[2025-05-20 22:25:02] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:25:02] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:25:02] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:25:02] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:25:02] timer_action.php: ERROR - Missing action or user_id. Action: 'start', User ID: ''
+[2025-05-20 22:27:01] timer_action.php: --- New Request ---
+[2025-05-20 22:27:01] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"start","id":"8","name":"Pubg Mobile","user_id":1,"source":"middleware"}
+[2025-05-20 22:27:01] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:27:01] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => start
+    [id] => 8
+    [name] => Pubg Mobile
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:27:01] timer_action.php: Parsed - Action: 'start', Timer ID: '8', User ID: '1', Timer Name: 'Pubg Mobile', Source: 'middleware'
+[2025-05-20 22:27:01] timer_action.php: Middleware call authenticated successfully for action: start
+[2025-05-20 22:27:01] Timer 8 started locally.
+[2025-05-20 22:29:22] timer_action.php: --- New Request ---
+[2025-05-20 22:29:22] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"start","id":"124","name":"Testing","user_id":1,"source":"middleware"}
+[2025-05-20 22:29:22] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:29:22] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => start
+    [id] => 124
+    [name] => Testing
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:29:22] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '1', Timer Name: 'Testing', Source: 'middleware'
+[2025-05-20 22:29:22] timer_action.php: Middleware call authenticated successfully for action: start
+[2025-05-20 22:29:22] Timer 124 started locally.
+[2025-05-20 22:29:36] timer_action.php: --- New Request ---
+[2025-05-20 22:29:36] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:29:36] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:29:36] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:29:36] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:29:36] timer_action.php: ERROR - Missing action or user_id. Action: 'stop', User ID: ''
+[2025-05-20 22:29:41] timer_action.php: --- New Request ---
+[2025-05-20 22:29:41] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:29:41] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:29:41] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:29:41] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:29:41] timer_action.php: ERROR - Missing action or user_id. Action: 'stop', User ID: ''
+[2025-05-20 22:32:04] timer_action.php: --- New Request ---
+[2025-05-20 22:32:04] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:32:04] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:32:04] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:32:04] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:32:04] timer_action.php: ERROR - Missing action or user_id. Action: 'stop', User ID: ''
+[2025-05-20 22:39:03] timer_action.php: --- New Request ---
+[2025-05-20 22:39:03] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:39:03] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:39:03] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:39:03] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:39:03] timer_action.php: ERROR - Missing action or user_id. Action: 'stop', User ID: ''
+[2025-05-20 22:41:11] timer_action.php: --- New Request ---
+[2025-05-20 22:41:11] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:41:11] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:41:11] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:41:11] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:41:11] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:41:11] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:41:12] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"error","message":"Missing required parameters (platform, action, api_key)."} 
+[2025-05-20 22:41:28] timer_action.php: --- New Request ---
+[2025-05-20 22:41:28] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:41:28] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:41:28] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:41:28] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:41:28] timer_action.php: ERROR - Missing action or user_id. Action: 'start', User ID: ''
+[2025-05-20 22:41:41] timer_action.php: --- New Request ---
+[2025-05-20 22:41:41] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:41:41] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:41:41] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:41:41] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:41:41] timer_action.php: ERROR - Missing action or user_id. Action: 'start', User ID: ''
+[2025-05-20 22:42:40] timer_action.php: --- New Request ---
+[2025-05-20 22:42:40] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:42:40] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:42:40] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:42:40] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:42:40] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:42:40] Timer 124 started locally.
+[2025-05-20 22:42:40] Timer 124 processed. Notifying middleware.
+[2025-05-20 22:42:40] timer_action.php: Successfully notified middleware for timer 124. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 22:42:55] timer_action.php: --- New Request ---
+[2025-05-20 22:42:55] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:42:55] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:42:55] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:42:55] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:42:55] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:42:55] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:42:55] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"error","message":"Missing required parameters (platform, action, api_key)."} 
+[2025-05-20 22:48:11] timer_action.php: --- New Request ---
+[2025-05-20 22:48:11] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"start","id":"124","name":"Testing","user_id":1,"source":"middleware"}
+[2025-05-20 22:48:11] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:48:11] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => start
+    [id] => 124
+    [name] => Testing
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:48:11] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '1', Timer Name: 'Testing', Source: 'middleware'
+[2025-05-20 22:48:11] timer_action.php: Middleware call authenticated successfully for action: start
+[2025-05-20 22:48:11] Timer 124 started locally.
+[2025-05-20 22:48:32] timer_action.php: --- New Request ---
+[2025-05-20 22:48:32] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:48:32] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:48:32] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:48:32] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:48:32] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:48:32] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:48:32] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"error","message":"Missing required parameters (platform, action, api_key)."} 
+[2025-05-20 22:49:47] timer_action.php: --- New Request ---
+[2025-05-20 22:49:47] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"start","id":"124","name":"Testing","user_id":1,"source":"middleware"}
+[2025-05-20 22:49:47] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:49:47] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => start
+    [id] => 124
+    [name] => Testing
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:49:47] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '1', Timer Name: 'Testing', Source: 'middleware'
+[2025-05-20 22:49:47] timer_action.php: Middleware call authenticated successfully for action: start
+[2025-05-20 22:49:47] Timer 124 started locally.
+[2025-05-20 22:49:50] timer_action.php: --- New Request ---
+[2025-05-20 22:49:50] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:49:50] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:49:50] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:49:50] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:49:50] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:49:50] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:49:50] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"error","message":"Missing required parameters (platform, action, api_key)."} 
+[2025-05-20 22:49:54] timer_action.php: --- New Request ---
+[2025-05-20 22:49:54] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"stop","id":"124","user_id":1,"source":"middleware"}
+[2025-05-20 22:49:54] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:49:54] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => stop
+    [id] => 124
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:49:54] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '1', Timer Name: '', Source: 'middleware'
+[2025-05-20 22:49:54] timer_action.php: Middleware call authenticated successfully for action: stop
+[2025-05-20 22:53:13] timer_action.php: --- New Request ---
+[2025-05-20 22:53:13] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:53:13] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:53:13] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:53:13] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:53:13] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:53:13] Timer 124 started locally.
+[2025-05-20 22:53:13] Timer 124 processed. Notifying middleware.
+[2025-05-20 22:53:13] timer_action.php: Successfully notified middleware for timer 124. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 22:53:21] timer_action.php: --- New Request ---
+[2025-05-20 22:53:21] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:53:21] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:53:21] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:53:21] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:53:21] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:53:21] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:53:21] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"124\",\"time_spent\":8}"} 
+[2025-05-20 22:54:37] timer_action.php: --- New Request ---
+[2025-05-20 22:54:37] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-20 22:54:37] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:54:37] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-20 22:54:37] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:54:37] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:54:37] Timer 124 started locally.
+[2025-05-20 22:54:37] Timer 124 processed. Notifying middleware.
+[2025-05-20 22:54:38] timer_action.php: Successfully notified middleware for timer 124. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 22:54:49] timer_action.php: --- New Request ---
+[2025-05-20 22:54:49] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-20 22:54:49] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:54:49] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-20 22:54:49] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:54:49] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:54:49] Timer 124 stopped locally. Notifying middleware.
+[2025-05-20 22:54:49] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"124\",\"time_spent\":11}"} 
+[2025-05-20 22:55:39] timer_action.php: --- New Request ---
+[2025-05-20 22:55:39] timer_action.php: Raw php://input: {"action":"stop","id":542}
+[2025-05-20 22:55:39] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:55:39] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 542
+)
+
+[2025-05-20 22:55:39] timer_action.php: Parsed - Action: 'stop', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:55:39] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:55:39] Timer 542 stopped locally. Notifying middleware.
+[2025-05-20 22:55:39] timer_action.php: Successfully notified middleware for STOP timer 542. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"542\",\"time_spent\":1747770939}"} 
+[2025-05-20 22:55:46] timer_action.php: --- New Request ---
+[2025-05-20 22:55:46] timer_action.php: Raw php://input: {"action":"stop","id":554}
+[2025-05-20 22:55:46] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:55:46] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 554
+)
+
+[2025-05-20 22:55:46] timer_action.php: Parsed - Action: 'stop', Timer ID: '554', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:55:46] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 22:55:46] Timer 554 stopped locally. Notifying middleware.
+[2025-05-20 22:55:46] timer_action.php: Successfully notified middleware for STOP timer 554. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"554\",\"time_spent\":1747770946}"} 
+[2025-05-20 22:55:54] timer_action.php: --- New Request ---
+[2025-05-20 22:55:54] timer_action.php: Raw php://input: {"action":"start","id":554}
+[2025-05-20 22:55:54] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:55:54] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 554
+)
+
+[2025-05-20 22:55:54] timer_action.php: Parsed - Action: 'start', Timer ID: '554', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:55:54] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:55:54] Timer 554 started locally.
+[2025-05-20 22:55:54] Timer 554 processed. Notifying middleware.
+[2025-05-20 22:55:54] timer_action.php: Successfully notified middleware for timer 554. Response:  {"status":"error","message":"Failed to start timer on trackerOLD.","details":"HTTP Error: 404","response_body":"{\"status\":\"error\",\"message\":\"Activity not found.\"}"} 
+[2025-05-20 22:55:56] timer_action.php: --- New Request ---
+[2025-05-20 22:55:56] timer_action.php: Raw php://input: {"action":"start","id":542}
+[2025-05-20 22:55:56] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:55:56] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+)
+
+[2025-05-20 22:55:56] timer_action.php: Parsed - Action: 'start', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:55:56] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:55:56] Timer 542 started locally.
+[2025-05-20 22:55:56] Timer 542 processed. Notifying middleware.
+[2025-05-20 22:55:56] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 22:58:45] timer_action.php: --- New Request ---
+[2025-05-20 22:58:45] timer_action.php: Raw php://input: {"api_key":"7e22fa9b-b606-44f1-b33a-3243fbdbbd9b","action":"stop","id":"542","user_id":1,"source":"middleware"}
+[2025-05-20 22:58:45] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:58:45] timer_action.php: Parsed input data: Array
+(
+    [api_key] => 7e22fa9b-b606-44f1-b33a-3243fbdbbd9b
+    [action] => stop
+    [id] => 542
+    [user_id] => 1
+    [source] => middleware
+)
+
+[2025-05-20 22:58:45] timer_action.php: Parsed - Action: 'stop', Timer ID: '542', User ID: '1', Timer Name: '', Source: 'middleware'
+[2025-05-20 22:58:45] timer_action.php: Middleware call authenticated successfully for action: stop
+[2025-05-20 22:59:00] timer_action.php: --- New Request ---
+[2025-05-20 22:59:00] timer_action.php: Raw php://input: {"action":"start","id":542}
+[2025-05-20 22:59:00] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 22:59:00] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+)
+
+[2025-05-20 22:59:00] timer_action.php: Parsed - Action: 'start', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 22:59:00] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 22:59:00] Timer 542 started locally.
+[2025-05-20 22:59:00] Timer 542 processed. Notifying middleware.
+[2025-05-20 22:59:01] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 23:06:00] timer_action.php: --- New Request ---
+[2025-05-20 23:06:00] timer_action.php: Raw php://input: {"action":"stop","id":554}
+[2025-05-20 23:06:00] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 23:06:00] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 554
+)
+
+[2025-05-20 23:06:00] timer_action.php: Parsed - Action: 'stop', Timer ID: '554', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 23:06:00] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 23:06:00] Timer 554 stopped locally. Notifying middleware.
+[2025-05-20 23:06:00] timer_action.php: Successfully notified middleware for STOP timer 554. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"554\",\"time_spent\":1747771560}"} 
+[2025-05-20 23:47:10] timer_action.php: --- New Request ---
+[2025-05-20 23:47:10] timer_action.php: Raw php://input: {"action":"start","id":279}
+[2025-05-20 23:47:10] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 23:47:10] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 279
+)
+
+[2025-05-20 23:47:10] timer_action.php: Parsed - Action: 'start', Timer ID: '279', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 23:47:10] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 23:47:10] Timer 279 started locally.
+[2025-05-20 23:47:10] Timer 279 processed. Notifying middleware.
+[2025-05-20 23:47:10] timer_action.php: Successfully notified middleware for timer 279. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-20 23:54:09] timer_action.php: --- New Request ---
+[2025-05-20 23:54:09] timer_action.php: Raw php://input: {"action":"stop","id":279}
+[2025-05-20 23:54:09] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 23:54:09] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 279
+)
+
+[2025-05-20 23:54:09] timer_action.php: Parsed - Action: 'stop', Timer ID: '279', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 23:54:09] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 23:54:09] Timer 279 stopped locally. Notifying middleware.
+[2025-05-20 23:54:09] timer_action.php: Successfully notified middleware for STOP timer 279. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"279\",\"time_spent\":419}"} 
+[2025-05-20 23:54:21] timer_action.php: --- New Request ---
+[2025-05-20 23:54:21] timer_action.php: Raw php://input: {"action":"stop","id":542}
+[2025-05-20 23:54:21] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 23:54:21] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 542
+)
+
+[2025-05-20 23:54:21] timer_action.php: Parsed - Action: 'stop', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 23:54:21] timer_action.php: Using default user_id=1 for stop action
+[2025-05-20 23:54:21] Timer 542 stopped locally. Notifying middleware.
+[2025-05-20 23:54:21] timer_action.php: Successfully notified middleware for STOP timer 542. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"542\",\"time_spent\":3320}"} 
+[2025-05-20 23:54:24] timer_action.php: --- New Request ---
+[2025-05-20 23:54:24] timer_action.php: Raw php://input: {"action":"start","id":542}
+[2025-05-20 23:54:24] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-20 23:54:24] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+)
+
+[2025-05-20 23:54:24] timer_action.php: Parsed - Action: 'start', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-20 23:54:24] timer_action.php: Using default user_id=1 for start action
+[2025-05-20 23:54:24] Timer 542 started locally.
+[2025-05-20 23:54:24] Timer 542 processed. Notifying middleware.
+[2025-05-20 23:54:24] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 01:01:16] timer_action.php: --- New Request ---
+[2025-05-21 01:01:16] timer_action.php: Raw php://input: {"action":"stop_all"}
+[2025-05-21 01:01:16] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 01:01:16] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+)
+
+[2025-05-21 01:01:16] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 01:01:16] timer_action.php: ERROR - Missing action or user_id. Action: 'stop_all', User ID: ''
+[2025-05-21 01:01:22] timer_action.php: --- New Request ---
+[2025-05-21 01:01:22] timer_action.php: Raw php://input: {"action":"stop_all"}
+[2025-05-21 01:01:22] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 01:01:22] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+)
+
+[2025-05-21 01:01:22] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 01:01:22] timer_action.php: ERROR - Missing action or user_id. Action: 'stop_all', User ID: ''
+[2025-05-21 01:01:27] timer_action.php: --- New Request ---
+[2025-05-21 01:01:27] timer_action.php: Raw php://input: {"action":"stop","id":542}
+[2025-05-21 01:01:27] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 01:01:27] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 542
+)
+
+[2025-05-21 01:01:27] timer_action.php: Parsed - Action: 'stop', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 01:01:27] timer_action.php: Using default user_id=1 for stop action
+[2025-05-21 01:01:27] Timer 542 stopped locally. Notifying middleware.
+[2025-05-21 01:01:27] timer_action.php: Successfully notified middleware for STOP timer 542. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"542\",\"time_spent\":4023}"} 
+[2025-05-21 06:53:50] timer_action.php: --- New Request ---
+[2025-05-21 06:53:50] timer_action.php: Raw php://input: {"action":"start","id":124}
+[2025-05-21 06:53:50] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:53:50] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 124
+)
+
+[2025-05-21 06:53:50] timer_action.php: Parsed - Action: 'start', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:53:50] timer_action.php: Using default user_id=1 for start action
+[2025-05-21 06:53:50] Timer 124 started locally.
+[2025-05-21 06:53:50] Timer 124 processed. Notifying middleware.
+[2025-05-21 06:53:50] timer_action.php: Successfully notified middleware for timer 124. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 06:53:59] timer_action.php: --- New Request ---
+[2025-05-21 06:53:59] timer_action.php: Raw php://input: {"action":"stop_all"}
+[2025-05-21 06:53:59] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:53:59] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+)
+
+[2025-05-21 06:53:59] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:53:59] timer_action.php: ERROR - Missing action or user_id. Action: 'stop_all', User ID: ''
+[2025-05-21 06:54:11] timer_action.php: --- New Request ---
+[2025-05-21 06:54:11] timer_action.php: Raw php://input: {"action":"stop_all"}
+[2025-05-21 06:54:11] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:54:11] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+)
+
+[2025-05-21 06:54:11] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:54:11] timer_action.php: ERROR - Missing action or user_id. Action: 'stop_all', User ID: ''
+[2025-05-21 06:54:47] timer_action.php: --- New Request ---
+[2025-05-21 06:54:47] timer_action.php: Raw php://input: {"action":"stop","id":124}
+[2025-05-21 06:54:47] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:54:47] timer_action.php: Parsed input data: Array
+(
+    [action] => stop
+    [id] => 124
+)
+
+[2025-05-21 06:54:47] timer_action.php: Parsed - Action: 'stop', Timer ID: '124', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:54:47] timer_action.php: Using default user_id=1 for stop action
+[2025-05-21 06:54:47] Timer 124 stopped locally. Notifying middleware.
+[2025-05-21 06:54:48] timer_action.php: Successfully notified middleware for STOP timer 124. Response:  {"status":"success","message":"Stop signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Timer stopped successfully\",\"timer_id\":\"124\",\"time_spent\":58}"} 
+[2025-05-21 06:55:54] timer_action.php: --- New Request ---
+[2025-05-21 06:55:54] timer_action.php: Raw php://input: {"action":"start","id":542}
+[2025-05-21 06:55:54] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:55:54] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+)
+
+[2025-05-21 06:55:54] timer_action.php: Parsed - Action: 'start', Timer ID: '542', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:55:54] timer_action.php: Using default user_id=1 for start action
+[2025-05-21 06:55:54] Timer 542 started locally.
+[2025-05-21 06:55:54] Timer 542 processed. Notifying middleware.
+[2025-05-21 06:55:54] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 06:56:35] timer_action.php: --- New Request ---
+[2025-05-21 06:56:35] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 06:56:35] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:56:35] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 06:56:35] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:56:35] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 06:56:57] timer_action.php: --- New Request ---
+[2025-05-21 06:56:57] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 06:56:57] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:56:57] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 06:56:57] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:56:57] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 06:57:12] timer_action.php: --- New Request ---
+[2025-05-21 06:57:12] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 06:57:12] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 06:57:12] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 06:57:12] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 06:57:12] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:06:23] timer_action.php: --- New Request ---
+[2025-05-21 07:06:23] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:06:23] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:06:23] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:06:23] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:06:23] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:06:34] timer_action.php: --- New Request ---
+[2025-05-21 07:06:34] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:06:34] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:06:34] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:06:34] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:06:34] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:07:11] timer_action.php: --- New Request ---
+[2025-05-21 07:07:11] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:07:11] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:07:11] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:07:11] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:07:11] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:09:18] timer_action.php: --- New Request ---
+[2025-05-21 07:09:18] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:09:18] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:09:18] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:09:18] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:09:18] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:22:22] timer_action.php: --- New Request ---
+[2025-05-21 07:22:22] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:22:22] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:22:22] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:22:22] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:22:22] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:24:44] timer_action.php: --- New Request ---
+[2025-05-21 07:24:44] timer_action.php: Raw php://input: {"action":"stop_all","user_id":1}
+[2025-05-21 07:24:44] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:24:44] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+    [user_id] => 1
+)
+
+[2025-05-21 07:24:44] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', User ID: '1', Timer Name: '', Source: ''
+[2025-05-21 07:24:53] timer_action.php: --- New Request ---
+[2025-05-21 07:24:53] timer_action.php: Raw php://input: {"action":"start","id":542,"user_id":1}
+[2025-05-21 07:24:53] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:24:53] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+    [user_id] => 1
+)
+
+[2025-05-21 07:24:53] timer_action.php: Parsed - Action: 'start', Timer ID: '542', User ID: '1', Timer Name: '', Source: ''
+[2025-05-21 07:24:53] Timer 542 started locally.
+[2025-05-21 07:24:53] Timer 542 processed. Notifying middleware.
+[2025-05-21 07:24:53] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 07:25:01] timer_action.php: --- New Request ---
+[2025-05-21 07:25:01] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:25:01] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:25:01] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:25:01] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:25:01] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:26:27] timer_action.php: --- New Request ---
+[2025-05-21 07:26:27] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:26:27] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:26:27] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:26:27] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:26:27] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:26:46] timer_action.php: --- New Request ---
+[2025-05-21 07:26:46] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:26:46] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:26:46] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:26:46] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:26:46] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:26:59] timer_action.php: --- New Request ---
+[2025-05-21 07:26:59] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:26:59] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:26:59] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:26:59] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', User ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:26:59] timer_action.php: ERROR - Missing action or user_id. Action: 'toggle_pin', User ID: ''
+[2025-05-21 07:34:41] timer_action.php: --- New Request ---
+[2025-05-21 07:34:41] timer_action.php: Raw php://input: {"action":"toggle_pin","id":"532"}
+[2025-05-21 07:34:41] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:34:41] timer_action.php: Parsed input data: Array
+(
+    [action] => toggle_pin
+    [id] => 532
+)
+
+[2025-05-21 07:34:41] timer_action.php: Parsed - Action: 'toggle_pin', Timer ID: '532', Timer Name: '', Source: ''
+[2025-05-21 07:34:56] timer_action.php: --- New Request ---
+[2025-05-21 07:34:56] timer_action.php: Raw php://input: {"action":"start","id":532}
+[2025-05-21 07:34:56] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:34:56] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 532
+)
+
+[2025-05-21 07:34:56] timer_action.php: Parsed - Action: 'start', Timer ID: '532', Timer Name: '', Source: ''
+[2025-05-21 07:34:56] Timer 532 started locally.
+[2025-05-21 07:34:56] Timer 532 processed. Notifying middleware.
+[2025-05-21 07:34:57] timer_action.php: Successfully notified middleware for timer 532. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 07:35:04] timer_action.php: --- New Request ---
+[2025-05-21 07:35:04] timer_action.php: Raw php://input: {"action":"stop_all"}
+[2025-05-21 07:35:04] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:35:04] timer_action.php: Parsed input data: Array
+(
+    [action] => stop_all
+)
+
+[2025-05-21 07:35:04] timer_action.php: Parsed - Action: 'stop_all', Timer ID: '', Timer Name: '', Source: ''
+[2025-05-21 07:35:10] timer_action.php: --- New Request ---
+[2025-05-21 07:35:10] timer_action.php: Raw php://input: {"action":"start","id":532}
+[2025-05-21 07:35:10] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:35:10] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 532
+)
+
+[2025-05-21 07:35:10] timer_action.php: Parsed - Action: 'start', Timer ID: '532', Timer Name: '', Source: ''
+[2025-05-21 07:35:10] Timer 532 started locally.
+[2025-05-21 07:35:10] Timer 532 processed. Notifying middleware.
+[2025-05-21 07:35:10] timer_action.php: Successfully notified middleware for timer 532. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 
+[2025-05-21 07:35:11] timer_action.php: --- New Request ---
+[2025-05-21 07:35:11] timer_action.php: Raw php://input: {"action":"start","id":542}
+[2025-05-21 07:35:11] timer_action.php: Raw $_POST: Array
+(
+)
+
+[2025-05-21 07:35:11] timer_action.php: Parsed input data: Array
+(
+    [action] => start
+    [id] => 542
+)
+
+[2025-05-21 07:35:11] timer_action.php: Parsed - Action: 'start', Timer ID: '542', Timer Name: '', Source: ''
+[2025-05-21 07:35:11] Timer 542 started locally.
+[2025-05-21 07:35:11] Timer 542 processed. Notifying middleware.
+[2025-05-21 07:35:11] timer_action.php: Successfully notified middleware for timer 542. Response:  {"status":"success","message":"Start signal sent to trackerOLD.","details":"{\"status\":\"success\",\"message\":\"Activity started on trackerOLD by middleware.\"}"} 

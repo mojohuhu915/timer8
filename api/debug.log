@@ -1,0 +1,2008 @@
+[29-May-2025 05:37:17 Africa/Cairo] 2025-05-29 05:37:17 - Starting image fetch process
+[29-May-2025 05:37:17 Africa/Cairo] 2025-05-29 05:37:17 - Processing query - Data: "test 22"
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Starting processing.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: imagecreatefromstring successful.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Original dimensions: 512x512
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Creating true color image 500x500.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Setting transparency.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: imagecopyresampled successful.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[29-May-2025 05:37:18 Africa/Cairo] processImage: imagepng successful. Output length: 48889
+[29-May-2025 05:37:18 Africa/Cairo] processImage: Processing successful. Base64 length: 65210
+[31-May-2025 02:50:20 Africa/Cairo] 2025-05-31 02:50:20 - Starting image fetch process
+[31-May-2025 02:50:20 Africa/Cairo] 2025-05-31 02:50:20 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Original dimensions: 512x512
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:22 Africa/Cairo] processImage: imagepng successful. Output length: 14443
+[31-May-2025 02:50:22 Africa/Cairo] processImage: Processing successful. Base64 length: 19282
+[31-May-2025 02:50:23 Africa/Cairo] 2025-05-31 02:50:23 - Starting image fetch process
+[31-May-2025 02:50:23 Africa/Cairo] 2025-05-31 02:50:23 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Original dimensions: 360x531
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Cropping to 360x360 at (0, 85.5). Resizing to 500x500.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:24 Africa/Cairo] processImage: imagepng successful. Output length: 85385
+[31-May-2025 02:50:24 Africa/Cairo] processImage: Processing successful. Base64 length: 113870
+[31-May-2025 02:50:28 Africa/Cairo] 2025-05-31 02:50:28 - Starting image fetch process
+[31-May-2025 02:50:28 Africa/Cairo] 2025-05-31 02:50:28 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Original dimensions: 360x360
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:29 Africa/Cairo] processImage: imagepng successful. Output length: 79323
+[31-May-2025 02:50:29 Africa/Cairo] processImage: Processing successful. Base64 length: 105786
+[31-May-2025 02:50:34 Africa/Cairo] 2025-05-31 02:50:34 - Starting image fetch process
+[31-May-2025 02:50:34 Africa/Cairo] 2025-05-31 02:50:34 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Original dimensions: 360x360
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:35 Africa/Cairo] processImage: imagepng successful. Output length: 219376
+[31-May-2025 02:50:35 Africa/Cairo] processImage: Processing successful. Base64 length: 292526
+[31-May-2025 02:50:39 Africa/Cairo] 2025-05-31 02:50:39 - Starting image fetch process
+[31-May-2025 02:50:39 Africa/Cairo] 2025-05-31 02:50:39 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Original dimensions: 512x512
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:41 Africa/Cairo] processImage: imagepng successful. Output length: 10665
+[31-May-2025 02:50:41 Africa/Cairo] processImage: Processing successful. Base64 length: 14242
+[31-May-2025 02:50:41 Africa/Cairo] 2025-05-31 02:50:41 - Starting image fetch process
+[31-May-2025 02:50:41 Africa/Cairo] 2025-05-31 02:50:41 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Original dimensions: 512x512
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:42 Africa/Cairo] processImage: imagepng successful. Output length: 10665
+[31-May-2025 02:50:42 Africa/Cairo] processImage: Processing successful. Base64 length: 14242
+[31-May-2025 02:50:44 Africa/Cairo] 2025-05-31 02:50:44 - Starting image fetch process
+[31-May-2025 02:50:44 Africa/Cairo] 2025-05-31 02:50:44 - Processing query - Data: "Pack of Cigarettes"
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Starting processing.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: imagecreatefromstring successful.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Original dimensions: 512x512
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Creating true color image 500x500.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Setting transparency.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: imagecopyresampled successful.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[31-May-2025 02:50:45 Africa/Cairo] processImage: imagepng successful. Output length: 64890
+[31-May-2025 02:50:45 Africa/Cairo] processImage: Processing successful. Base64 length: 86542
+[01-Jun-2025 12:49:28 Africa/Cairo] 2025-06-01 12:49:28 - Starting image fetch process
+[01-Jun-2025 12:49:28 Africa/Cairo] 2025-06-01 12:49:28 - Processing query - Data: "Pepsi Can"
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: imagepng successful. Output length: 14844
+[01-Jun-2025 12:49:30 Africa/Cairo] processImage: Processing successful. Base64 length: 19814
+[01-Jun-2025 12:49:31 Africa/Cairo] 2025-06-01 12:49:31 - Starting image fetch process
+[01-Jun-2025 12:49:31 Africa/Cairo] 2025-06-01 12:49:31 - Processing query - Data: "Pepsi Can"
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: imagepng successful. Output length: 11739
+[01-Jun-2025 12:49:32 Africa/Cairo] processImage: Processing successful. Base64 length: 15674
+[01-Jun-2025 12:49:34 Africa/Cairo] 2025-06-01 12:49:34 - Starting image fetch process
+[01-Jun-2025 12:49:34 Africa/Cairo] 2025-06-01 12:49:34 - Processing query - Data: "Pepsi Can"
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: imagepng successful. Output length: 94220
+[01-Jun-2025 12:49:34 Africa/Cairo] processImage: Processing successful. Base64 length: 125650
+[01-Jun-2025 12:50:15 Africa/Cairo] 2025-06-01 12:50:15 - Starting image fetch process
+[01-Jun-2025 12:50:15 Africa/Cairo] 2025-06-01 12:50:15 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: imagepng successful. Output length: 91936
+[01-Jun-2025 12:50:16 Africa/Cairo] processImage: Processing successful. Base64 length: 122606
+[01-Jun-2025 12:50:25 Africa/Cairo] 2025-06-01 12:50:25 - Starting image fetch process
+[01-Jun-2025 12:50:25 Africa/Cairo] 2025-06-01 12:50:25 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: imagepng successful. Output length: 31018
+[01-Jun-2025 12:50:26 Africa/Cairo] processImage: Processing successful. Base64 length: 41382
+[01-Jun-2025 12:50:27 Africa/Cairo] 2025-06-01 12:50:27 - Starting image fetch process
+[01-Jun-2025 12:50:27 Africa/Cairo] 2025-06-01 12:50:27 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: imagepng successful. Output length: 31913
+[01-Jun-2025 12:50:28 Africa/Cairo] processImage: Processing successful. Base64 length: 42574
+[01-Jun-2025 12:50:30 Africa/Cairo] 2025-06-01 12:50:30 - Starting image fetch process
+[01-Jun-2025 12:50:30 Africa/Cairo] 2025-06-01 12:50:30 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: imagepng successful. Output length: 62359
+[01-Jun-2025 12:50:31 Africa/Cairo] processImage: Processing successful. Base64 length: 83170
+[01-Jun-2025 12:50:32 Africa/Cairo] 2025-06-01 12:50:32 - Starting image fetch process
+[01-Jun-2025 12:50:32 Africa/Cairo] 2025-06-01 12:50:32 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: imagepng successful. Output length: 27575
+[01-Jun-2025 12:50:33 Africa/Cairo] processImage: Processing successful. Base64 length: 36790
+[01-Jun-2025 12:50:33 Africa/Cairo] 2025-06-01 12:50:33 - Starting image fetch process
+[01-Jun-2025 12:50:33 Africa/Cairo] 2025-06-01 12:50:33 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: imagepng successful. Output length: 74806
+[01-Jun-2025 12:50:34 Africa/Cairo] processImage: Processing successful. Base64 length: 99766
+[01-Jun-2025 12:50:35 Africa/Cairo] 2025-06-01 12:50:35 - Starting image fetch process
+[01-Jun-2025 12:50:35 Africa/Cairo] 2025-06-01 12:50:35 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: imagepng successful. Output length: 15852
+[01-Jun-2025 12:50:36 Africa/Cairo] processImage: Processing successful. Base64 length: 21158
+[01-Jun-2025 12:50:37 Africa/Cairo] 2025-06-01 12:50:37 - Starting image fetch process
+[01-Jun-2025 12:50:37 Africa/Cairo] 2025-06-01 12:50:37 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: imagepng successful. Output length: 27575
+[01-Jun-2025 12:50:37 Africa/Cairo] processImage: Processing successful. Base64 length: 36790
+[01-Jun-2025 12:50:38 Africa/Cairo] 2025-06-01 12:50:38 - Starting image fetch process
+[01-Jun-2025 12:50:38 Africa/Cairo] 2025-06-01 12:50:38 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: imagepng successful. Output length: 62359
+[01-Jun-2025 12:50:38 Africa/Cairo] processImage: Processing successful. Base64 length: 83170
+[01-Jun-2025 12:50:39 Africa/Cairo] 2025-06-01 12:50:39 - Starting image fetch process
+[01-Jun-2025 12:50:39 Africa/Cairo] 2025-06-01 12:50:39 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: imagepng successful. Output length: 85099
+[01-Jun-2025 12:50:40 Africa/Cairo] processImage: Processing successful. Base64 length: 113490
+[01-Jun-2025 12:50:41 Africa/Cairo] 2025-06-01 12:50:41 - Starting image fetch process
+[01-Jun-2025 12:50:41 Africa/Cairo] 2025-06-01 12:50:41 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: imagepng successful. Output length: 27550
+[01-Jun-2025 12:50:41 Africa/Cairo] processImage: Processing successful. Base64 length: 36758
+[01-Jun-2025 12:50:42 Africa/Cairo] 2025-06-01 12:50:42 - Starting image fetch process
+[01-Jun-2025 12:50:42 Africa/Cairo] 2025-06-01 12:50:42 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: imagepng successful. Output length: 85099
+[01-Jun-2025 12:50:42 Africa/Cairo] processImage: Processing successful. Base64 length: 113490
+[01-Jun-2025 12:50:43 Africa/Cairo] 2025-06-01 12:50:43 - Starting image fetch process
+[01-Jun-2025 12:50:43 Africa/Cairo] 2025-06-01 12:50:43 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: imagepng successful. Output length: 14435
+[01-Jun-2025 12:50:44 Africa/Cairo] processImage: Processing successful. Base64 length: 19270
+[01-Jun-2025 12:50:45 Africa/Cairo] 2025-06-01 12:50:45 - Starting image fetch process
+[01-Jun-2025 12:50:45 Africa/Cairo] 2025-06-01 12:50:45 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: imagepng successful. Output length: 111030
+[01-Jun-2025 12:50:46 Africa/Cairo] processImage: Processing successful. Base64 length: 148062
+[01-Jun-2025 12:50:48 Africa/Cairo] 2025-06-01 12:50:48 - Starting image fetch process
+[01-Jun-2025 12:50:48 Africa/Cairo] 2025-06-01 12:50:48 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: imagepng successful. Output length: 15852
+[01-Jun-2025 12:50:48 Africa/Cairo] processImage: Processing successful. Base64 length: 21158
+[01-Jun-2025 12:50:49 Africa/Cairo] 2025-06-01 12:50:49 - Starting image fetch process
+[01-Jun-2025 12:50:49 Africa/Cairo] 2025-06-01 12:50:49 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Original dimensions: 480x400
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Cropping to 400x400 at (40, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: imagepng successful. Output length: 127611
+[01-Jun-2025 12:50:49 Africa/Cairo] processImage: Processing successful. Base64 length: 170170
+[01-Jun-2025 12:50:51 Africa/Cairo] 2025-06-01 12:50:51 - Starting image fetch process
+[01-Jun-2025 12:50:51 Africa/Cairo] 2025-06-01 12:50:51 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: imagepng successful. Output length: 62359
+[01-Jun-2025 12:50:51 Africa/Cairo] processImage: Processing successful. Base64 length: 83170
+[01-Jun-2025 12:50:52 Africa/Cairo] 2025-06-01 12:50:52 - Starting image fetch process
+[01-Jun-2025 12:50:52 Africa/Cairo] 2025-06-01 12:50:52 - Processing query - Data: "Medium Food"
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: imagepng successful. Output length: 91936
+[01-Jun-2025 12:50:53 Africa/Cairo] processImage: Processing successful. Base64 length: 122606
+[01-Jun-2025 12:51:37 Africa/Cairo] 2025-06-01 12:51:37 - Starting image fetch process
+[01-Jun-2025 12:51:37 Africa/Cairo] 2025-06-01 12:51:37 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Original dimensions: 768x768
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Cropping to 768x768 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: imagepng successful. Output length: 11584
+[01-Jun-2025 12:51:38 Africa/Cairo] processImage: Processing successful. Base64 length: 15470
+[01-Jun-2025 12:51:39 Africa/Cairo] 2025-06-01 12:51:39 - Starting image fetch process
+[01-Jun-2025 12:51:39 Africa/Cairo] 2025-06-01 12:51:39 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: imagepng successful. Output length: 33662
+[01-Jun-2025 12:51:40 Africa/Cairo] processImage: Processing successful. Base64 length: 44906
+[01-Jun-2025 12:51:46 Africa/Cairo] 2025-06-01 12:51:46 - Starting image fetch process
+[01-Jun-2025 12:51:46 Africa/Cairo] 2025-06-01 12:51:46 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: imagepng successful. Output length: 20819
+[01-Jun-2025 12:51:47 Africa/Cairo] processImage: Processing successful. Base64 length: 27782
+[01-Jun-2025 12:51:48 Africa/Cairo] 2025-06-01 12:51:48 - Starting image fetch process
+[01-Jun-2025 12:51:48 Africa/Cairo] 2025-06-01 12:51:48 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: imagepng successful. Output length: 50048
+[01-Jun-2025 12:51:48 Africa/Cairo] processImage: Processing successful. Base64 length: 66754
+[01-Jun-2025 12:51:49 Africa/Cairo] 2025-06-01 12:51:49 - Starting image fetch process
+[01-Jun-2025 12:51:49 Africa/Cairo] 2025-06-01 12:51:49 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: imagepng successful. Output length: 43818
+[01-Jun-2025 12:51:50 Africa/Cairo] processImage: Processing successful. Base64 length: 58446
+[01-Jun-2025 12:51:51 Africa/Cairo] 2025-06-01 12:51:51 - Starting image fetch process
+[01-Jun-2025 12:51:51 Africa/Cairo] 2025-06-01 12:51:51 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Original dimensions: 768x768
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Cropping to 768x768 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: imagepng successful. Output length: 11584
+[01-Jun-2025 12:51:52 Africa/Cairo] processImage: Processing successful. Base64 length: 15470
+[01-Jun-2025 12:51:53 Africa/Cairo] 2025-06-01 12:51:53 - Starting image fetch process
+[01-Jun-2025 12:51:53 Africa/Cairo] 2025-06-01 12:51:53 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: imagepng successful. Output length: 25228
+[01-Jun-2025 12:51:53 Africa/Cairo] processImage: Processing successful. Base64 length: 33662
+[01-Jun-2025 12:51:54 Africa/Cairo] 2025-06-01 12:51:54 - Starting image fetch process
+[01-Jun-2025 12:51:54 Africa/Cairo] 2025-06-01 12:51:54 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: imagepng successful. Output length: 84735
+[01-Jun-2025 12:51:55 Africa/Cairo] processImage: Processing successful. Base64 length: 113002
+[01-Jun-2025 12:51:56 Africa/Cairo] 2025-06-01 12:51:56 - Starting image fetch process
+[01-Jun-2025 12:51:56 Africa/Cairo] 2025-06-01 12:51:56 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: imagepng successful. Output length: 20819
+[01-Jun-2025 12:51:56 Africa/Cairo] processImage: Processing successful. Base64 length: 27782
+[01-Jun-2025 12:51:56 Africa/Cairo] 2025-06-01 12:51:56 - Starting image fetch process
+[01-Jun-2025 12:51:56 Africa/Cairo] 2025-06-01 12:51:56 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: imagepng successful. Output length: 50048
+[01-Jun-2025 12:51:57 Africa/Cairo] processImage: Processing successful. Base64 length: 66754
+[01-Jun-2025 12:51:57 Africa/Cairo] 2025-06-01 12:51:57 - Starting image fetch process
+[01-Jun-2025 12:51:57 Africa/Cairo] 2025-06-01 12:51:57 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: imagepng successful. Output length: 30272
+[01-Jun-2025 12:51:58 Africa/Cairo] processImage: Processing successful. Base64 length: 40386
+[01-Jun-2025 12:51:59 Africa/Cairo] 2025-06-01 12:51:59 - Starting image fetch process
+[01-Jun-2025 12:51:59 Africa/Cairo] 2025-06-01 12:51:59 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: imagepng successful. Output length: 17607
+[01-Jun-2025 12:52:00 Africa/Cairo] processImage: Processing successful. Base64 length: 23498
+[01-Jun-2025 12:52:00 Africa/Cairo] 2025-06-01 12:52:00 - Starting image fetch process
+[01-Jun-2025 12:52:00 Africa/Cairo] 2025-06-01 12:52:00 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: imagepng successful. Output length: 30272
+[01-Jun-2025 12:52:01 Africa/Cairo] processImage: Processing successful. Base64 length: 40386
+[01-Jun-2025 12:52:02 Africa/Cairo] 2025-06-01 12:52:02 - Starting image fetch process
+[01-Jun-2025 12:52:02 Africa/Cairo] 2025-06-01 12:52:02 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: imagepng successful. Output length: 25685
+[01-Jun-2025 12:52:03 Africa/Cairo] processImage: Processing successful. Base64 length: 34270
+[01-Jun-2025 12:52:04 Africa/Cairo] 2025-06-01 12:52:04 - Starting image fetch process
+[01-Jun-2025 12:52:04 Africa/Cairo] 2025-06-01 12:52:04 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: imagepng successful. Output length: 65963
+[01-Jun-2025 12:52:04 Africa/Cairo] processImage: Processing successful. Base64 length: 87974
+[01-Jun-2025 12:52:06 Africa/Cairo] 2025-06-01 12:52:06 - Starting image fetch process
+[01-Jun-2025 12:52:06 Africa/Cairo] 2025-06-01 12:52:06 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: imagepng successful. Output length: 30272
+[01-Jun-2025 12:52:06 Africa/Cairo] processImage: Processing successful. Base64 length: 40386
+[01-Jun-2025 12:52:07 Africa/Cairo] 2025-06-01 12:52:07 - Starting image fetch process
+[01-Jun-2025 12:52:07 Africa/Cairo] 2025-06-01 12:52:07 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: imagepng successful. Output length: 25685
+[01-Jun-2025 12:52:08 Africa/Cairo] processImage: Processing successful. Base64 length: 34270
+[01-Jun-2025 12:52:08 Africa/Cairo] 2025-06-01 12:52:08 - Starting image fetch process
+[01-Jun-2025 12:52:08 Africa/Cairo] 2025-06-01 12:52:08 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: imagepng successful. Output length: 17607
+[01-Jun-2025 12:52:09 Africa/Cairo] processImage: Processing successful. Base64 length: 23498
+[01-Jun-2025 12:52:09 Africa/Cairo] 2025-06-01 12:52:09 - Starting image fetch process
+[01-Jun-2025 12:52:09 Africa/Cairo] 2025-06-01 12:52:09 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: imagepng successful. Output length: 50002
+[01-Jun-2025 12:52:10 Africa/Cairo] processImage: Processing successful. Base64 length: 66694
+[01-Jun-2025 12:52:11 Africa/Cairo] 2025-06-01 12:52:11 - Starting image fetch process
+[01-Jun-2025 12:52:11 Africa/Cairo] 2025-06-01 12:52:11 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:11 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: imagepng successful. Output length: 17607
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Processing successful. Base64 length: 23498
+[01-Jun-2025 12:52:12 Africa/Cairo] 2025-06-01 12:52:12 - Starting image fetch process
+[01-Jun-2025 12:52:12 Africa/Cairo] 2025-06-01 12:52:12 - Processing query - Data: "Cup of Tea"
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: imagepng successful. Output length: 65963
+[01-Jun-2025 12:52:12 Africa/Cairo] processImage: Processing successful. Base64 length: 87974
+[01-Jun-2025 15:11:40 Africa/Cairo] 2025-06-01 15:11:40 - Starting image fetch process
+[01-Jun-2025 15:11:40 Africa/Cairo] 2025-06-01 15:11:40 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: imagepng successful. Output length: 46184
+[01-Jun-2025 15:11:40 Africa/Cairo] processImage: Processing successful. Base64 length: 61602
+[01-Jun-2025 15:11:42 Africa/Cairo] 2025-06-01 15:11:42 - Starting image fetch process
+[01-Jun-2025 15:11:42 Africa/Cairo] 2025-06-01 15:11:42 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Original dimensions: 620x553
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Cropping to 553x553 at (33.5, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: imagepng successful. Output length: 72445
+[01-Jun-2025 15:11:43 Africa/Cairo] processImage: Processing successful. Base64 length: 96618
+[01-Jun-2025 15:11:44 Africa/Cairo] 2025-06-01 15:11:44 - Starting image fetch process
+[01-Jun-2025 15:11:44 Africa/Cairo] 2025-06-01 15:11:44 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: imagepng successful. Output length: 34102
+[01-Jun-2025 15:11:45 Africa/Cairo] processImage: Processing successful. Base64 length: 45494
+[01-Jun-2025 15:11:46 Africa/Cairo] 2025-06-01 15:11:46 - Starting image fetch process
+[01-Jun-2025 15:11:46 Africa/Cairo] 2025-06-01 15:11:46 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: imagepng successful. Output length: 61685
+[01-Jun-2025 15:11:47 Africa/Cairo] processImage: Processing successful. Base64 length: 82270
+[01-Jun-2025 15:11:49 Africa/Cairo] 2025-06-01 15:11:49 - Starting image fetch process
+[01-Jun-2025 15:11:49 Africa/Cairo] 2025-06-01 15:11:49 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: imagepng successful. Output length: 58989
+[01-Jun-2025 15:11:49 Africa/Cairo] processImage: Processing successful. Base64 length: 78674
+[01-Jun-2025 15:11:51 Africa/Cairo] 2025-06-01 15:11:51 - Starting image fetch process
+[01-Jun-2025 15:11:51 Africa/Cairo] 2025-06-01 15:11:51 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: imagepng successful. Output length: 46184
+[01-Jun-2025 15:11:51 Africa/Cairo] processImage: Processing successful. Base64 length: 61602
+[01-Jun-2025 15:11:52 Africa/Cairo] 2025-06-01 15:11:52 - Starting image fetch process
+[01-Jun-2025 15:11:52 Africa/Cairo] 2025-06-01 15:11:52 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: imagepng successful. Output length: 57211
+[01-Jun-2025 15:11:53 Africa/Cairo] processImage: Processing successful. Base64 length: 76306
+[01-Jun-2025 15:11:54 Africa/Cairo] 2025-06-01 15:11:54 - Starting image fetch process
+[01-Jun-2025 15:11:54 Africa/Cairo] 2025-06-01 15:11:54 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: imagepng successful. Output length: 58989
+[01-Jun-2025 15:11:54 Africa/Cairo] processImage: Processing successful. Base64 length: 78674
+[01-Jun-2025 15:12:41 Africa/Cairo] 2025-06-01 15:12:41 - Starting image fetch process
+[01-Jun-2025 15:12:41 Africa/Cairo] 2025-06-01 15:12:41 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: imagepng successful. Output length: 30591
+[01-Jun-2025 15:12:42 Africa/Cairo] processImage: Processing successful. Base64 length: 40810
+[01-Jun-2025 15:12:43 Africa/Cairo] 2025-06-01 15:12:43 - Starting image fetch process
+[01-Jun-2025 15:12:43 Africa/Cairo] 2025-06-01 15:12:43 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: imagepng successful. Output length: 34048
+[01-Jun-2025 15:12:44 Africa/Cairo] processImage: Processing successful. Base64 length: 45422
+[01-Jun-2025 15:12:44 Africa/Cairo] 2025-06-01 15:12:44 - Starting image fetch process
+[01-Jun-2025 15:12:44 Africa/Cairo] 2025-06-01 15:12:44 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: imagepng successful. Output length: 46184
+[01-Jun-2025 15:12:45 Africa/Cairo] processImage: Processing successful. Base64 length: 61602
+[01-Jun-2025 15:12:46 Africa/Cairo] 2025-06-01 15:12:46 - Starting image fetch process
+[01-Jun-2025 15:12:46 Africa/Cairo] 2025-06-01 15:12:46 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Original dimensions: 620x553
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Cropping to 553x553 at (33.5, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: imagepng successful. Output length: 72445
+[01-Jun-2025 15:12:47 Africa/Cairo] processImage: Processing successful. Base64 length: 96618
+[01-Jun-2025 15:12:47 Africa/Cairo] 2025-06-01 15:12:47 - Starting image fetch process
+[01-Jun-2025 15:12:47 Africa/Cairo] 2025-06-01 15:12:47 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: imagepng successful. Output length: 40923
+[01-Jun-2025 15:12:48 Africa/Cairo] processImage: Processing successful. Base64 length: 54586
+[01-Jun-2025 15:12:49 Africa/Cairo] 2025-06-01 15:12:49 - Starting image fetch process
+[01-Jun-2025 15:12:49 Africa/Cairo] 2025-06-01 15:12:49 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: imagepng successful. Output length: 34102
+[01-Jun-2025 15:12:49 Africa/Cairo] processImage: Processing successful. Base64 length: 45494
+[01-Jun-2025 15:12:50 Africa/Cairo] 2025-06-01 15:12:50 - Starting image fetch process
+[01-Jun-2025 15:12:50 Africa/Cairo] 2025-06-01 15:12:50 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: imagepng successful. Output length: 61685
+[01-Jun-2025 15:12:50 Africa/Cairo] processImage: Processing successful. Base64 length: 82270
+[01-Jun-2025 15:12:51 Africa/Cairo] 2025-06-01 15:12:51 - Starting image fetch process
+[01-Jun-2025 15:12:51 Africa/Cairo] 2025-06-01 15:12:51 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: imagepng successful. Output length: 37287
+[01-Jun-2025 15:12:52 Africa/Cairo] processImage: Processing successful. Base64 length: 49738
+[01-Jun-2025 15:12:53 Africa/Cairo] 2025-06-01 15:12:53 - Starting image fetch process
+[01-Jun-2025 15:12:53 Africa/Cairo] 2025-06-01 15:12:53 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: imagepng successful. Output length: 30027
+[01-Jun-2025 15:12:53 Africa/Cairo] processImage: Processing successful. Base64 length: 40058
+[01-Jun-2025 15:12:54 Africa/Cairo] 2025-06-01 15:12:54 - Starting image fetch process
+[01-Jun-2025 15:12:54 Africa/Cairo] 2025-06-01 15:12:54 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: imagepng successful. Output length: 45567
+[01-Jun-2025 15:12:55 Africa/Cairo] processImage: Processing successful. Base64 length: 60778
+[01-Jun-2025 15:13:01 Africa/Cairo] 2025-06-01 15:13:01 - Starting image fetch process
+[01-Jun-2025 15:13:01 Africa/Cairo] 2025-06-01 15:13:01 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: imagepng successful. Output length: 61685
+[01-Jun-2025 15:13:01 Africa/Cairo] processImage: Processing successful. Base64 length: 82270
+[01-Jun-2025 15:13:02 Africa/Cairo] 2025-06-01 15:13:02 - Starting image fetch process
+[01-Jun-2025 15:13:02 Africa/Cairo] 2025-06-01 15:13:02 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: imagepng successful. Output length: 58989
+[01-Jun-2025 15:13:02 Africa/Cairo] processImage: Processing successful. Base64 length: 78674
+[01-Jun-2025 15:13:03 Africa/Cairo] 2025-06-01 15:13:03 - Starting image fetch process
+[01-Jun-2025 15:13:03 Africa/Cairo] 2025-06-01 15:13:03 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: imagepng successful. Output length: 62338
+[01-Jun-2025 15:13:04 Africa/Cairo] processImage: Processing successful. Base64 length: 83142
+[01-Jun-2025 15:13:06 Africa/Cairo] 2025-06-01 15:13:06 - Starting image fetch process
+[01-Jun-2025 15:13:06 Africa/Cairo] 2025-06-01 15:13:06 - Processing query - Data: "HairCut"
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: imagepng successful. Output length: 39902
+[01-Jun-2025 15:13:07 Africa/Cairo] processImage: Processing successful. Base64 length: 53226
+[01-Jun-2025 15:22:01 Africa/Cairo] 2025-06-01 15:22:01 - Starting image fetch process
+[01-Jun-2025 15:22:01 Africa/Cairo] 2025-06-01 15:22:01 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:02 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:03 Africa/Cairo] processImage: imagepng successful. Output length: 28029
+[01-Jun-2025 15:22:03 Africa/Cairo] processImage: Processing successful. Base64 length: 37394
+[01-Jun-2025 15:22:05 Africa/Cairo] 2025-06-01 15:22:05 - Starting image fetch process
+[01-Jun-2025 15:22:05 Africa/Cairo] 2025-06-01 15:22:05 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: imagepng successful. Output length: 22835
+[01-Jun-2025 15:22:06 Africa/Cairo] processImage: Processing successful. Base64 length: 30470
+[01-Jun-2025 15:22:07 Africa/Cairo] 2025-06-01 15:22:07 - Starting image fetch process
+[01-Jun-2025 15:22:07 Africa/Cairo] 2025-06-01 15:22:07 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: imagepng successful. Output length: 94671
+[01-Jun-2025 15:22:07 Africa/Cairo] processImage: Processing successful. Base64 length: 126250
+[01-Jun-2025 15:22:08 Africa/Cairo] 2025-06-01 15:22:08 - Starting image fetch process
+[01-Jun-2025 15:22:08 Africa/Cairo] 2025-06-01 15:22:08 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: imagepng successful. Output length: 16357
+[01-Jun-2025 15:22:10 Africa/Cairo] processImage: Processing successful. Base64 length: 21834
+[01-Jun-2025 15:22:11 Africa/Cairo] 2025-06-01 15:22:11 - Starting image fetch process
+[01-Jun-2025 15:22:11 Africa/Cairo] 2025-06-01 15:22:11 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: imagepng successful. Output length: 16180
+[01-Jun-2025 15:22:11 Africa/Cairo] processImage: Processing successful. Base64 length: 21598
+[01-Jun-2025 15:22:13 Africa/Cairo] 2025-06-01 15:22:13 - Starting image fetch process
+[01-Jun-2025 15:22:13 Africa/Cairo] 2025-06-01 15:22:13 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: imagepng successful. Output length: 81422
+[01-Jun-2025 15:22:14 Africa/Cairo] processImage: Processing successful. Base64 length: 108586
+[01-Jun-2025 15:22:17 Africa/Cairo] 2025-06-01 15:22:17 - Starting image fetch process
+[01-Jun-2025 15:22:17 Africa/Cairo] 2025-06-01 15:22:17 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: imagepng successful. Output length: 64956
+[01-Jun-2025 15:22:17 Africa/Cairo] processImage: Processing successful. Base64 length: 86630
+[01-Jun-2025 15:22:18 Africa/Cairo] 2025-06-01 15:22:18 - Starting image fetch process
+[01-Jun-2025 15:22:18 Africa/Cairo] 2025-06-01 15:22:18 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: imagepng successful. Output length: 94671
+[01-Jun-2025 15:22:18 Africa/Cairo] processImage: Processing successful. Base64 length: 126250
+[01-Jun-2025 15:22:19 Africa/Cairo] 2025-06-01 15:22:19 - Starting image fetch process
+[01-Jun-2025 15:22:19 Africa/Cairo] 2025-06-01 15:22:19 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: imagepng successful. Output length: 203231
+[01-Jun-2025 15:22:20 Africa/Cairo] processImage: Processing successful. Base64 length: 270998
+[01-Jun-2025 15:22:21 Africa/Cairo] 2025-06-01 15:22:21 - Starting image fetch process
+[01-Jun-2025 15:22:21 Africa/Cairo] 2025-06-01 15:22:21 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: imagepng successful. Output length: 16752
+[01-Jun-2025 15:22:22 Africa/Cairo] processImage: Processing successful. Base64 length: 22358
+[01-Jun-2025 15:22:23 Africa/Cairo] 2025-06-01 15:22:23 - Starting image fetch process
+[01-Jun-2025 15:22:23 Africa/Cairo] 2025-06-01 15:22:23 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: imagepng successful. Output length: 22835
+[01-Jun-2025 15:22:24 Africa/Cairo] processImage: Processing successful. Base64 length: 30470
+[01-Jun-2025 15:22:25 Africa/Cairo] 2025-06-01 15:22:25 - Starting image fetch process
+[01-Jun-2025 15:22:25 Africa/Cairo] 2025-06-01 15:22:25 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: imagepng successful. Output length: 64956
+[01-Jun-2025 15:22:25 Africa/Cairo] processImage: Processing successful. Base64 length: 86630
+[01-Jun-2025 15:22:26 Africa/Cairo] 2025-06-01 15:22:26 - Starting image fetch process
+[01-Jun-2025 15:22:26 Africa/Cairo] 2025-06-01 15:22:26 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: imagepng successful. Output length: 44430
+[01-Jun-2025 15:22:26 Africa/Cairo] processImage: Processing successful. Base64 length: 59262
+[01-Jun-2025 15:22:27 Africa/Cairo] 2025-06-01 15:22:27 - Starting image fetch process
+[01-Jun-2025 15:22:27 Africa/Cairo] 2025-06-01 15:22:27 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: imagepng successful. Output length: 19452
+[01-Jun-2025 15:22:28 Africa/Cairo] processImage: Processing successful. Base64 length: 25958
+[01-Jun-2025 15:22:28 Africa/Cairo] 2025-06-01 15:22:28 - Starting image fetch process
+[01-Jun-2025 15:22:28 Africa/Cairo] 2025-06-01 15:22:28 - Processing query - Data: "Large Food"
+[01-Jun-2025 15:22:33 Africa/Cairo] 2025-06-01 15:22:33 - Starting image fetch process
+[01-Jun-2025 15:22:33 Africa/Cairo] 2025-06-01 15:22:33 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Original dimensions: 600x293
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Cropping to 293x293 at (153.5, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: imagepng successful. Output length: 69730
+[01-Jun-2025 15:22:33 Africa/Cairo] processImage: Processing successful. Base64 length: 92998
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: imagepng successful. Output length: 24169
+[01-Jun-2025 15:22:34 Africa/Cairo] processImage: Processing successful. Base64 length: 32250
+[01-Jun-2025 15:22:34 Africa/Cairo] 2025-06-01 15:22:34 - Starting image fetch process
+[01-Jun-2025 15:22:34 Africa/Cairo] 2025-06-01 15:22:34 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: imagepng successful. Output length: 162647
+[01-Jun-2025 15:22:35 Africa/Cairo] processImage: Processing successful. Base64 length: 216886
+[01-Jun-2025 15:22:38 Africa/Cairo] 2025-06-01 15:22:38 - Starting image fetch process
+[01-Jun-2025 15:22:38 Africa/Cairo] 2025-06-01 15:22:38 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:38 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:38 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:38 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[01-Jun-2025 15:22:38 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[01-Jun-2025 15:22:40 Africa/Cairo] 2025-06-01 15:22:40 - Starting image fetch process
+[01-Jun-2025 15:22:40 Africa/Cairo] 2025-06-01 15:22:40 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: imagepng successful. Output length: 34424
+[01-Jun-2025 15:22:41 Africa/Cairo] processImage: Processing successful. Base64 length: 45922
+[01-Jun-2025 15:22:42 Africa/Cairo] 2025-06-01 15:22:42 - Starting image fetch process
+[01-Jun-2025 15:22:42 Africa/Cairo] 2025-06-01 15:22:42 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: imagepng successful. Output length: 54563
+[01-Jun-2025 15:22:43 Africa/Cairo] processImage: Processing successful. Base64 length: 72774
+[01-Jun-2025 15:22:46 Africa/Cairo] 2025-06-01 15:22:46 - Starting image fetch process
+[01-Jun-2025 15:22:46 Africa/Cairo] 2025-06-01 15:22:46 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: imagepng successful. Output length: 55119
+[01-Jun-2025 15:22:47 Africa/Cairo] processImage: Processing successful. Base64 length: 73514
+[01-Jun-2025 15:22:48 Africa/Cairo] 2025-06-01 15:22:48 - Starting image fetch process
+[01-Jun-2025 15:22:48 Africa/Cairo] 2025-06-01 15:22:48 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: imagepng successful. Output length: 14536
+[01-Jun-2025 15:22:49 Africa/Cairo] processImage: Processing successful. Base64 length: 19406
+[01-Jun-2025 15:22:49 Africa/Cairo] 2025-06-01 15:22:49 - Starting image fetch process
+[01-Jun-2025 15:22:49 Africa/Cairo] 2025-06-01 15:22:49 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: imagepng successful. Output length: 24319
+[01-Jun-2025 15:22:50 Africa/Cairo] processImage: Processing successful. Base64 length: 32450
+[01-Jun-2025 15:22:51 Africa/Cairo] 2025-06-01 15:22:51 - Starting image fetch process
+[01-Jun-2025 15:22:51 Africa/Cairo] 2025-06-01 15:22:51 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: imagepng successful. Output length: 24319
+[01-Jun-2025 15:22:51 Africa/Cairo] processImage: Processing successful. Base64 length: 32450
+[01-Jun-2025 15:22:53 Africa/Cairo] 2025-06-01 15:22:53 - Starting image fetch process
+[01-Jun-2025 15:22:53 Africa/Cairo] 2025-06-01 15:22:53 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: imagepng successful. Output length: 162647
+[01-Jun-2025 15:22:54 Africa/Cairo] processImage: Processing successful. Base64 length: 216886
+[01-Jun-2025 15:22:55 Africa/Cairo] 2025-06-01 15:22:55 - Starting image fetch process
+[01-Jun-2025 15:22:55 Africa/Cairo] 2025-06-01 15:22:55 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: imagepng successful. Output length: 21892
+[01-Jun-2025 15:22:56 Africa/Cairo] processImage: Processing successful. Base64 length: 29214
+[01-Jun-2025 15:22:57 Africa/Cairo] 2025-06-01 15:22:57 - Starting image fetch process
+[01-Jun-2025 15:22:57 Africa/Cairo] 2025-06-01 15:22:57 - Processing query - Data: "Food"
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:22:57 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:22:58 Africa/Cairo] processImage: imagepng successful. Output length: 36266
+[01-Jun-2025 15:22:58 Africa/Cairo] processImage: Processing successful. Base64 length: 48378
+[01-Jun-2025 15:22:59 Africa/Cairo] 2025-06-01 15:22:59 - Starting image fetch process
+[01-Jun-2025 15:22:59 Africa/Cairo] 2025-06-01 15:22:59 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: imagepng successful. Output length: 61743
+[01-Jun-2025 15:23:00 Africa/Cairo] processImage: Processing successful. Base64 length: 82346
+[01-Jun-2025 15:23:01 Africa/Cairo] 2025-06-01 15:23:01 - Starting image fetch process
+[01-Jun-2025 15:23:01 Africa/Cairo] 2025-06-01 15:23:01 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: imagepng successful. Output length: 24169
+[01-Jun-2025 15:23:01 Africa/Cairo] processImage: Processing successful. Base64 length: 32250
+[01-Jun-2025 15:23:02 Africa/Cairo] 2025-06-01 15:23:02 - Starting image fetch process
+[01-Jun-2025 15:23:02 Africa/Cairo] 2025-06-01 15:23:02 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: imagepng successful. Output length: 34424
+[01-Jun-2025 15:23:02 Africa/Cairo] processImage: Processing successful. Base64 length: 45922
+[01-Jun-2025 15:23:03 Africa/Cairo] 2025-06-01 15:23:03 - Starting image fetch process
+[01-Jun-2025 15:23:03 Africa/Cairo] 2025-06-01 15:23:03 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: imagepng successful. Output length: 37776
+[01-Jun-2025 15:23:04 Africa/Cairo] processImage: Processing successful. Base64 length: 50390
+[01-Jun-2025 15:23:06 Africa/Cairo] 2025-06-01 15:23:06 - Starting image fetch process
+[01-Jun-2025 15:23:06 Africa/Cairo] 2025-06-01 15:23:06 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: imagepng successful. Output length: 18259
+[01-Jun-2025 15:23:07 Africa/Cairo] processImage: Processing successful. Base64 length: 24370
+[01-Jun-2025 15:23:08 Africa/Cairo] 2025-06-01 15:23:08 - Starting image fetch process
+[01-Jun-2025 15:23:08 Africa/Cairo] 2025-06-01 15:23:08 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: imagepng successful. Output length: 61743
+[01-Jun-2025 15:23:08 Africa/Cairo] processImage: Processing successful. Base64 length: 82346
+[01-Jun-2025 15:23:09 Africa/Cairo] 2025-06-01 15:23:09 - Starting image fetch process
+[01-Jun-2025 15:23:09 Africa/Cairo] 2025-06-01 15:23:09 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:10 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:10 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:10 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[01-Jun-2025 15:23:10 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[01-Jun-2025 15:23:11 Africa/Cairo] 2025-06-01 15:23:11 - Starting image fetch process
+[01-Jun-2025 15:23:11 Africa/Cairo] 2025-06-01 15:23:11 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: imagepng successful. Output length: 55119
+[01-Jun-2025 15:23:12 Africa/Cairo] processImage: Processing successful. Base64 length: 73514
+[01-Jun-2025 15:23:13 Africa/Cairo] 2025-06-01 15:23:13 - Starting image fetch process
+[01-Jun-2025 15:23:13 Africa/Cairo] 2025-06-01 15:23:13 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: imagepng successful. Output length: 21892
+[01-Jun-2025 15:23:13 Africa/Cairo] processImage: Processing successful. Base64 length: 29214
+[01-Jun-2025 15:23:19 Africa/Cairo] 2025-06-01 15:23:19 - Starting image fetch process
+[01-Jun-2025 15:23:19 Africa/Cairo] 2025-06-01 15:23:19 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: imagepng successful. Output length: 71408
+[01-Jun-2025 15:23:19 Africa/Cairo] processImage: Processing successful. Base64 length: 95234
+[01-Jun-2025 15:23:21 Africa/Cairo] 2025-06-01 15:23:21 - Starting image fetch process
+[01-Jun-2025 15:23:21 Africa/Cairo] 2025-06-01 15:23:21 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: imagepng successful. Output length: 28528
+[01-Jun-2025 15:23:22 Africa/Cairo] processImage: Processing successful. Base64 length: 38062
+[01-Jun-2025 15:23:23 Africa/Cairo] 2025-06-01 15:23:23 - Starting image fetch process
+[01-Jun-2025 15:23:23 Africa/Cairo] 2025-06-01 15:23:23 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: imagepng successful. Output length: 55119
+[01-Jun-2025 15:23:23 Africa/Cairo] processImage: Processing successful. Base64 length: 73514
+[01-Jun-2025 15:23:24 Africa/Cairo] 2025-06-01 15:23:24 - Starting image fetch process
+[01-Jun-2025 15:23:24 Africa/Cairo] 2025-06-01 15:23:24 - Processing query - Data: "Food"
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: imagepng successful. Output length: 24319
+[01-Jun-2025 15:23:25 Africa/Cairo] processImage: Processing successful. Base64 length: 32450
+[01-Jun-2025 15:24:11 Africa/Cairo] 2025-06-01 15:24:11 - Starting image fetch process
+[01-Jun-2025 15:24:11 Africa/Cairo] 2025-06-01 15:24:11 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:12 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:12 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:12 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[01-Jun-2025 15:24:12 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[01-Jun-2025 15:24:14 Africa/Cairo] 2025-06-01 15:24:14 - Starting image fetch process
+[01-Jun-2025 15:24:14 Africa/Cairo] 2025-06-01 15:24:14 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: imagepng successful. Output length: 79152
+[01-Jun-2025 15:24:15 Africa/Cairo] processImage: Processing successful. Base64 length: 105558
+[01-Jun-2025 15:24:17 Africa/Cairo] 2025-06-01 15:24:17 - Starting image fetch process
+[01-Jun-2025 15:24:17 Africa/Cairo] 2025-06-01 15:24:17 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: imagepng successful. Output length: 26415
+[01-Jun-2025 15:24:17 Africa/Cairo] processImage: Processing successful. Base64 length: 35242
+[01-Jun-2025 15:24:18 Africa/Cairo] 2025-06-01 15:24:18 - Starting image fetch process
+[01-Jun-2025 15:24:18 Africa/Cairo] 2025-06-01 15:24:18 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: imagepng successful. Output length: 67022
+[01-Jun-2025 15:24:18 Africa/Cairo] processImage: Processing successful. Base64 length: 89386
+[01-Jun-2025 15:24:19 Africa/Cairo] 2025-06-01 15:24:19 - Starting image fetch process
+[01-Jun-2025 15:24:19 Africa/Cairo] 2025-06-01 15:24:19 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: imagepng successful. Output length: 21634
+[01-Jun-2025 15:24:20 Africa/Cairo] processImage: Processing successful. Base64 length: 28870
+[01-Jun-2025 15:24:21 Africa/Cairo] 2025-06-01 15:24:21 - Starting image fetch process
+[01-Jun-2025 15:24:21 Africa/Cairo] 2025-06-01 15:24:21 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: imagepng successful. Output length: 87324
+[01-Jun-2025 15:24:21 Africa/Cairo] processImage: Processing successful. Base64 length: 116454
+[01-Jun-2025 15:24:23 Africa/Cairo] 2025-06-01 15:24:23 - Starting image fetch process
+[01-Jun-2025 15:24:23 Africa/Cairo] 2025-06-01 15:24:23 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: imagepng successful. Output length: 50290
+[01-Jun-2025 15:24:24 Africa/Cairo] processImage: Processing successful. Base64 length: 67078
+[01-Jun-2025 15:24:25 Africa/Cairo] 2025-06-01 15:24:25 - Starting image fetch process
+[01-Jun-2025 15:24:25 Africa/Cairo] 2025-06-01 15:24:25 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:25 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:25 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:25 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[01-Jun-2025 15:24:25 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[01-Jun-2025 15:24:27 Africa/Cairo] 2025-06-01 15:24:27 - Starting image fetch process
+[01-Jun-2025 15:24:27 Africa/Cairo] 2025-06-01 15:24:27 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Original dimensions: 360x360
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: imagepng successful. Output length: 63521
+[01-Jun-2025 15:24:27 Africa/Cairo] processImage: Processing successful. Base64 length: 84718
+[01-Jun-2025 15:24:28 Africa/Cairo] 2025-06-01 15:24:28 - Starting image fetch process
+[01-Jun-2025 15:24:28 Africa/Cairo] 2025-06-01 15:24:28 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: imagepng successful. Output length: 20586
+[01-Jun-2025 15:24:29 Africa/Cairo] processImage: Processing successful. Base64 length: 27470
+[01-Jun-2025 15:24:30 Africa/Cairo] 2025-06-01 15:24:30 - Starting image fetch process
+[01-Jun-2025 15:24:30 Africa/Cairo] 2025-06-01 15:24:30 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: imagepng successful. Output length: 23892
+[01-Jun-2025 15:24:30 Africa/Cairo] processImage: Processing successful. Base64 length: 31878
+[01-Jun-2025 15:24:31 Africa/Cairo] 2025-06-01 15:24:31 - Starting image fetch process
+[01-Jun-2025 15:24:31 Africa/Cairo] 2025-06-01 15:24:31 - Processing query - Data: "Food 2"
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Starting processing.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: imagecreatefromstring successful.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Original dimensions: 512x512
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Creating true color image 500x500.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Setting transparency.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: imagecopyresampled successful.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: imagepng successful. Output length: 58293
+[01-Jun-2025 15:24:32 Africa/Cairo] processImage: Processing successful. Base64 length: 77746
+[02-Jun-2025 10:44:12 Africa/Cairo] 2025-06-02 10:44:12 - Starting image fetch process
+[02-Jun-2025 10:44:12 Africa/Cairo] 2025-06-02 10:44:12 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Original dimensions: 360x360
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: imagepng successful. Output length: 73097
+[02-Jun-2025 10:44:14 Africa/Cairo] processImage: Processing successful. Base64 length: 97486
+[02-Jun-2025 10:44:15 Africa/Cairo] 2025-06-02 10:44:15 - Starting image fetch process
+[02-Jun-2025 10:44:15 Africa/Cairo] 2025-06-02 10:44:15 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: imagepng successful. Output length: 17195
+[02-Jun-2025 10:44:16 Africa/Cairo] processImage: Processing successful. Base64 length: 22950
+[02-Jun-2025 10:44:17 Africa/Cairo] 2025-06-02 10:44:17 - Starting image fetch process
+[02-Jun-2025 10:44:17 Africa/Cairo] 2025-06-02 10:44:17 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: imagepng successful. Output length: 38418
+[02-Jun-2025 10:44:18 Africa/Cairo] processImage: Processing successful. Base64 length: 51246
+[02-Jun-2025 10:44:19 Africa/Cairo] 2025-06-02 10:44:19 - Starting image fetch process
+[02-Jun-2025 10:44:19 Africa/Cairo] 2025-06-02 10:44:19 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: imagepng successful. Output length: 23368
+[02-Jun-2025 10:44:20 Africa/Cairo] processImage: Processing successful. Base64 length: 31182
+[02-Jun-2025 10:44:22 Africa/Cairo] 2025-06-02 10:44:22 - Starting image fetch process
+[02-Jun-2025 10:44:22 Africa/Cairo] 2025-06-02 10:44:22 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: imagepng successful. Output length: 14052
+[02-Jun-2025 10:44:22 Africa/Cairo] processImage: Processing successful. Base64 length: 18758
+[02-Jun-2025 10:44:24 Africa/Cairo] 2025-06-02 10:44:24 - Starting image fetch process
+[02-Jun-2025 10:44:24 Africa/Cairo] 2025-06-02 10:44:24 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: imagepng successful. Output length: 17534
+[02-Jun-2025 10:44:24 Africa/Cairo] processImage: Processing successful. Base64 length: 23402
+[02-Jun-2025 10:44:25 Africa/Cairo] 2025-06-02 10:44:25 - Starting image fetch process
+[02-Jun-2025 10:44:25 Africa/Cairo] 2025-06-02 10:44:25 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: imagepng successful. Output length: 17534
+[02-Jun-2025 10:44:26 Africa/Cairo] processImage: Processing successful. Base64 length: 23402
+[02-Jun-2025 10:44:27 Africa/Cairo] 2025-06-02 10:44:27 - Starting image fetch process
+[02-Jun-2025 10:44:27 Africa/Cairo] 2025-06-02 10:44:27 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: imagepng successful. Output length: 23310
+[02-Jun-2025 10:44:28 Africa/Cairo] processImage: Processing successful. Base64 length: 31102
+[02-Jun-2025 10:44:29 Africa/Cairo] 2025-06-02 10:44:29 - Starting image fetch process
+[02-Jun-2025 10:44:29 Africa/Cairo] 2025-06-02 10:44:29 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: imagepng successful. Output length: 19578
+[02-Jun-2025 10:44:30 Africa/Cairo] processImage: Processing successful. Base64 length: 26126
+[02-Jun-2025 10:44:32 Africa/Cairo] 2025-06-02 10:44:32 - Starting image fetch process
+[02-Jun-2025 10:44:32 Africa/Cairo] 2025-06-02 10:44:32 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: imagepng successful. Output length: 35172
+[02-Jun-2025 10:44:33 Africa/Cairo] processImage: Processing successful. Base64 length: 46918
+[02-Jun-2025 10:44:34 Africa/Cairo] 2025-06-02 10:44:34 - Starting image fetch process
+[02-Jun-2025 10:44:34 Africa/Cairo] 2025-06-02 10:44:34 - Processing query - Data: "Yogurt"
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Starting processing.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: imagecreatefromstring successful.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Original dimensions: 512x512
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Creating true color image 500x500.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Setting transparency.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: imagecopyresampled successful.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: imagepng successful. Output length: 11975
+[02-Jun-2025 10:44:34 Africa/Cairo] processImage: Processing successful. Base64 length: 15990
+[28-Jun-2025 03:57:58 Africa/Cairo] 2025-06-28 03:57:58 - Starting image fetch process
+[28-Jun-2025 03:57:58 Africa/Cairo] 2025-06-28 03:57:58 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:57:59 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:57:59 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:57:59 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[28-Jun-2025 03:57:59 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[28-Jun-2025 03:58:01 Africa/Cairo] 2025-06-28 03:58:01 - Starting image fetch process
+[28-Jun-2025 03:58:01 Africa/Cairo] 2025-06-28 03:58:01 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Original dimensions: 410x360
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Cropping to 360x360 at (25, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: imagepng successful. Output length: 69448
+[28-Jun-2025 03:58:02 Africa/Cairo] processImage: Processing successful. Base64 length: 92622
+[28-Jun-2025 03:58:04 Africa/Cairo] 2025-06-28 03:58:04 - Starting image fetch process
+[28-Jun-2025 03:58:04 Africa/Cairo] 2025-06-28 03:58:04 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Original dimensions: 800x450
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Cropping to 450x450 at (175, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: imagepng successful. Output length: 95237
+[28-Jun-2025 03:58:05 Africa/Cairo] processImage: Processing successful. Base64 length: 127006
+[28-Jun-2025 03:58:06 Africa/Cairo] 2025-06-28 03:58:06 - Starting image fetch process
+[28-Jun-2025 03:58:06 Africa/Cairo] 2025-06-28 03:58:06 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:07 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:07 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:07 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[28-Jun-2025 03:58:07 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[28-Jun-2025 03:58:08 Africa/Cairo] 2025-06-28 03:58:08 - Starting image fetch process
+[28-Jun-2025 03:58:08 Africa/Cairo] 2025-06-28 03:58:08 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:09 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:09 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:09 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[28-Jun-2025 03:58:09 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[28-Jun-2025 03:58:11 Africa/Cairo] 2025-06-28 03:58:11 - Starting image fetch process
+[28-Jun-2025 03:58:11 Africa/Cairo] 2025-06-28 03:58:11 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Original dimensions: 512x512
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: imagepng successful. Output length: 1813
+[28-Jun-2025 03:58:12 Africa/Cairo] processImage: Processing successful. Base64 length: 2442
+[28-Jun-2025 03:58:13 Africa/Cairo] 2025-06-28 03:58:13 - Starting image fetch process
+[28-Jun-2025 03:58:13 Africa/Cairo] 2025-06-28 03:58:13 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:13 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:13 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:13 Africa/Cairo] PHP Warning:  imagecreatefromstring(): Data is not in a recognized format in /home/mcgkxyz/jackpplmon.store/timer8/api/fetch_image.php on line 220
+[28-Jun-2025 03:58:13 Africa/Cairo] processImage Error: imagecreatefromstring failed. Possibly invalid image data or unsupported format.
+[28-Jun-2025 03:58:15 Africa/Cairo] 2025-06-28 03:58:15 - Starting image fetch process
+[28-Jun-2025 03:58:15 Africa/Cairo] 2025-06-28 03:58:15 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Original dimensions: 360x360
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: imagepng successful. Output length: 139489
+[28-Jun-2025 03:58:16 Africa/Cairo] processImage: Processing successful. Base64 length: 186010
+[28-Jun-2025 03:58:19 Africa/Cairo] 2025-06-28 03:58:19 - Starting image fetch process
+[28-Jun-2025 03:58:19 Africa/Cairo] 2025-06-28 03:58:19 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Original dimensions: 360x360
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: imagepng successful. Output length: 139489
+[28-Jun-2025 03:58:19 Africa/Cairo] processImage: Processing successful. Base64 length: 186010
+[28-Jun-2025 03:58:20 Africa/Cairo] 2025-06-28 03:58:20 - Starting image fetch process
+[28-Jun-2025 03:58:20 Africa/Cairo] 2025-06-28 03:58:20 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Original dimensions: 410x360
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Cropping to 360x360 at (25, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: imagepng successful. Output length: 69448
+[28-Jun-2025 03:58:20 Africa/Cairo] processImage: Processing successful. Base64 length: 92622
+[28-Jun-2025 03:58:21 Africa/Cairo] 2025-06-28 03:58:21 - Starting image fetch process
+[28-Jun-2025 03:58:21 Africa/Cairo] 2025-06-28 03:58:21 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Original dimensions: 800x450
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Cropping to 450x450 at (175, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: imagepng successful. Output length: 95237
+[28-Jun-2025 03:58:22 Africa/Cairo] processImage: Processing successful. Base64 length: 127006
+[28-Jun-2025 03:58:23 Africa/Cairo] 2025-06-28 03:58:23 - Starting image fetch process
+[28-Jun-2025 03:58:23 Africa/Cairo] 2025-06-28 03:58:23 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Original dimensions: 512x512
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Cropping to 512x512 at (0, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: imagepng successful. Output length: 42921
+[28-Jun-2025 03:58:23 Africa/Cairo] processImage: Processing successful. Base64 length: 57250
+[28-Jun-2025 03:58:24 Africa/Cairo] 2025-06-28 03:58:24 - Starting image fetch process
+[28-Jun-2025 03:58:24 Africa/Cairo] 2025-06-28 03:58:24 - Processing query - Data: "Paused Delayed Payment"
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Starting processing.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Attempting imagecreatefromstring.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: imagecreatefromstring successful.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Original dimensions: 360x360
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Cropping to 360x360 at (0, 0). Resizing to 500x500.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Creating true color image 500x500.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Setting transparency.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Attempting imagecopyresampled.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: imagecopyresampled successful.
+[28-Jun-2025 03:58:25 Africa/Cairo] processImage: Capturing PNG output with ob_start.
+[28-Jun-2025 03:58:26 Africa/Cairo] processImage: imagepng successful. Output length: 37598
+[28-Jun-2025 03:58:26 Africa/Cairo] processImage: Processing successful. Base64 length: 50154
